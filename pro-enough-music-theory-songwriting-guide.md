@@ -801,7 +801,7 @@ These are tendencies, not borders. Every genre here has thousands of exceptions,
 
 #### Three small case studies
 
-**The jazz sentence.** Here's ii–V–I with grown-up voicings. Watch how little the right hand moves. One note, or none, changes by more than a step.
+**The jazz sentence.** Here's ii–V–I with grown-up voicings. Watch how little the right hand moves: no voice travels more than a whole step.
 
 ![Engraved D minor 9, G13 and C major 9 over bass notes D, G and C. Upper voices move by step or stay.](figures/mus_twofive.svg)
 
@@ -812,4 +812,279 @@ These are tendencies, not borders. Every genre here has thousands of exceptions,
 **One chord, no progression.** Funk, trap and techno can sit on a single chord for minutes. When harmony stands still, rhythm, timbre and arrangement have to do the developing. If you're a chord person, spend an afternoon with a one-chord groove. It's humbling.
 
 > **Try It Yourself (20 mins):** Take I–vi–IV–V in C and dress it three ways: as folk (triads, one bar each), as neo-soul (7ths and 9ths, with one chord arriving early), and as house (loop only the vi and IV as minor 7th and major 7th stabs). Which notes are in the neo-soul versions, Am9 and Fmaj9?
+
+## Part 4: Melody, Groove and Words
+
+### 21. Melody: Motifs and Contour
+
+#### What people take home
+
+Nobody leaves a concert humming the voice leading. The melody is what survives, so it deserves the most time and usually gets the least, because it feels like it ought to simply arrive. Sometimes it does. The rest of the time, there's craft.
+
+#### Small ideas, reused
+
+Memorable melodies are nearly always built from a **motif**: a short, recognizable scrap of two to five notes with a clear rhythm. The skill isn't inventing lots of them. It's inventing one and then squeezing it.
+
+![Engraved motif development in C. The motif G A C, then an exact repeat, a sequence a step higher A B D, a backward version C A G, a stretched version in longer notes, and an extended version G A C D E.](figures/mus_motif.svg)
+
+*Example 16. One three-note motif and five things to do with it. MIDI: `motif.mid`*
+
+- **Repeat** it. Once is an accident; twice is an idea.
+- **Sequence** it: same shape, different starting note.
+- **Reverse** it, or turn it upside down.
+- **Stretch or squash** the rhythm.
+- **Extend** it, so that a familiar start leads somewhere new.
+
+A dependable phrase plan is **same, same, different**: state the motif, repeat it (perhaps shifted), then break the pattern with a longer line. Listeners get the pleasure of being right, then the pleasure of being wrong.
+
+**Keep the rhythm and change the notes** before you do the reverse. A motif survives nearly any change of pitch if its rhythm is intact.
+
+#### Contour
+
+Squint at a melody and it has a silhouette, its **contour**.
+
+![Six melodic contours drawn as dots joined by lines, with a square marking the single highest note: arch, rising, falling, wave, leap and fill, and hover.](figures/fig_contours.svg)
+
+*Figure 8. Six common shapes. The square marks the peak.*
+
+Some habits that work often enough to try first:
+
+- **Move mostly by step,** with a few leaps. All steps is a scale; all leaps is a ringtone.
+- **After a big leap, turn around** and fill in some of the gap by step.
+- **Have one highest note** per section, and save the song's highest for the chorus. If the peak appears four times in the verse, it isn't a peak.
+- **Leave holes.** Singers breathe, and listeners need a moment to catch up. A rest after a phrase is part of the phrase.
+
+#### Contrast between sections
+
+The most common reason a chorus doesn't feel like one: its melody lives in the same place as the verse's. Change at least two of these four.
+
+| | A typical verse | A typical chorus |
+|---|---|---|
+| **Height** | Low to middle | Higher |
+| **Note length** | Short, talky | Longer, sung |
+| **Where phrases start** | After the beat, with pickups | On the beat, or pushed just ahead of it |
+| **Density** | Many words | Fewer words, repeated |
+
+It works reversed too: a tumbling, wordy chorus after a spacious verse. What matters is the difference.
+
+> **Try It Yourself (20 mins):** Invent a four-note motif by tapping a rhythm first and adding pitches second. Write or record it, then make a "same, same, different" phrase from it. Then make a chorus version by changing height and note length only. In Example 16, by what interval does the sequence shift the motif?
+
+### 22. Melody Over Chords: Rest, Tension and Release
+
+#### Two kinds of notes
+
+At any moment, a melody note is either in the chord (a **chord tone**) or it isn't. Chord tones sound settled. Outside notes sound like they're on their way somewhere. A melody of only chord tones is a bugle call. A melody of only outside notes is an argument. You want a conversation between them.
+
+As a default, put chord tones on strong beats and outside notes on weak ones. Then break that default where you want something to ache.
+
+![Engraved four-bar melody over C, C, G, C. Bar 1: E, D, C with D as a passing note. Bar 2: G, A, G with A as a neighbor. Bar 3: a C held over from bar 2 against a G chord, falling to B, a suspension. Bar 4: F on the downbeat falling to E over C, a leaning note.](figures/mus_tension.svg)
+
+*Example 17. Four kinds of outside note. MIDI: `tension.mid`*
+
+- A **passing tone** walks between two chord tones. Barely noticed; keeps things moving.
+- A **neighbor tone** steps off a chord tone and comes back.
+- A **suspension** is a note held over from the last chord after the harmony has changed under it. Then it gives in and falls by step.
+- A **leaning note** (the formal term is **appoggiatura**) lands right on the strong beat, clashing, then resolves by step. This is the one that hurts, in the good way. Put it on the most important word.
+
+There's one more: an **anticipation** arrives at the next chord's note early. It's the melodic half of the push from Section 8.
+
+#### The same note means different things
+
+Hold a G and change the chords underneath: over C it's the fifth, over E♭ it's the third, over F it's the ninth, over A7 it's the seventh. The note didn't change, and its meaning did. This is why "write a simple melody and re-harmonize it" is such a productive move for second verses and final choruses.
+
+#### Which chord tone?
+
+Landing on the **root** sounds final. Landing on the **fifth** sounds open. Landing on the **third** sounds sweet, and tells the listener whether the chord is major or minor. Landing on the **seventh or ninth** sounds modern and unfinished. Check the last note of each of your phrases; if they're all roots, you've written four full stops in a row.
+
+> [!TIP]
+> **Stuck on a melody?** Mute the chords and sing against a drum loop and a single bass note. Chords suggest their own notes so strongly that melodies written on top of them tend to outline them.
+
+> **Try It Yourself (15 mins):** Write a four-bar melody over C–Am–F–G using only chord tones. Now add one passing tone, one neighbor and one leaning note. Which version would you hum? On paper: over a Dm chord, is the note B a chord tone? What about F? And in bar 4 of Example 17, what interval is F above the bass note C?
+
+### 23. Bass Lines
+
+#### The most powerful note in the room
+
+The bass does two jobs at once: it tells the listener which chord this is, and it joins the drums. If the bass player changes one note, everyone else's chord changes name. It's the best seat in the band and the least photographed.
+
+![Engraved bass lines over C, A minor, F and G. A: whole-note roots. B: roots and fifths in quarters. C: a walking line that ends each bar next door to the next root. D: a syncopated line with rests. E: repeated low C under the changing chords, then B under G.](figures/mus_bass.svg)
+
+*Example 18. One progression, five bass lines. MIDI: `bass.mid`*
+
+- **A. Roots.** Never wrong. Perfect under a busy vocal.
+- **B. Root and fifth.** Country, folk, marches, a lot of Latin music. It bounces.
+- **C. Walking.** One note per beat, connecting chords. The trick is beat 4: aim for a note a half or whole step from the next root. In the example, the last note of bar 1 (G♯) leads to A, and the last of bar 2 (E) leads to F.
+- **D. Syncopated.** The holes make the groove. Notice the rest in the middle of each bar.
+- **E. Pedal.** Hold or repeat one note while the chords change above it. Tension builds for free. Loved by intros, pre-choruses and film scores.
+
+#### Four rules of thumb
+
+1. **Root on the downbeat** until you have a reason not to.
+2. **Agree with the kick drum.** They don't have to match on every hit, but they should look like they've met.
+3. **Decide how long notes last.** Short bass notes make a groove dance; long ones make it heavy. Note length changes the feel more than note choice.
+4. **Don't fight the tune.** When the vocal is busy, simplify. When it rests, that's your turn.
+
+In electronic and hip-hop production, the kick and bass may be a single instrument, a tuned low "808" note. In that case tune it to the key, watch that long notes don't overlap when the pitch changes, and check it on small speakers, where the lowest notes disappear and only the overtones are left.
+
+> **Try It Yourself (15 mins):** Loop four of your own chords and write three bass lines: roots only, one with a step-wise approach on beat 4, and one that leaves beat 3 empty. Play each against your melody. In Example 18, which chord tone of G is the bass note in the last bar of line E?
+
+### 24. Groove: Making It Move
+
+#### Groove is agreement
+
+A groove is a short rhythmic pattern, usually shared by drums, bass and something strummed or plucked, that people want to continue. It has less to do with complexity than with everybody agreeing on where the weight goes.
+
+![Four drum grids. Backbeat: hats on eighth notes, snare on 2 and 4, kick on 1, 3 and the and of 3. Four on the floor: kick on every beat, clap on 2 and 4, open hat on every and. Half-time: snare only on 3. 12/8 sway: hats on all twelve, snare on beats 2 and 4, kick on 1, just before 3, and on 3.](figures/fig_grooves.svg)
+
+*Figure 9. Four starting points. Squares are accented hits. MIDI: `grid_backbeat.mid`, `grid_four.mid`, `grid_halftime.mid`, `grid_twelve.mid`*
+
+| Groove | Tempo range to try | Feels like | Good for |
+|---|---|---|---|
+| **Backbeat** | 80–130 | Walking with purpose | Rock, pop, country, soul |
+| **Four on the floor** | 115–130 | Forward, communal | House, disco, dance-pop |
+| **Half-time** | 130–160 (feels half that) | Heavy, spacious | Trap, big choruses, metal breakdowns |
+| **12/8 sway** | 50–75 | Slow dance | Ballads, gospel, doo-wop, slow blues |
+
+A useful trick lives in that table: keep the tempo, move the snare from 2 and 4 to 3, and the song seems to slow to half speed without anybody changing the metronome. Switching between the two is a free section change.
+
+#### Build one from the bottom
+
+1. **Kick** on 1. Add one more kick somewhere that isn't obvious.
+2. **Snare or clap** on 2 and 4 (or on 3).
+3. **Something steady** on eighths or sixteenths: hat, shaker, strumming, your knuckles.
+4. **Bass** joins the kick.
+5. **Subtract.** Remove one hit at a time until it stops working, then put the last one back.
+
+#### Why programmed grooves feel stiff
+
+Usually it's volume, not timing. A human hits the off-beats softer. Before you nudge anything off the grid, vary the **velocity** of the hats: strong on the beat, weaker between. Then try a little swing. Then try moving the snare a few milliseconds late. The finger drumming guide covers playing it in by hand, which solves the whole problem at once.
+
+> [!IMPORTANT]
+> **Write to a groove from the start.** A melody written over silence often fights the drums later. Even a two-bar loop of kick, clap and shaker gives the words somewhere to sit.
+
+> **Try It Yourself (15 mins):** Program or tap groove A. Then remove the kick on 3 and move it to the "a" of 2. How does it change the way you want to sing? Now switch to half-time without changing the tempo. At 140 BPM, how many seconds pass between snare hits in groove A, and in groove C?
+
+### 25. Form and Hooks
+
+#### Form is a promise about repetition
+
+Music repeats far more than stories or films do, and listeners enjoy it. **Form** is the plan for what repeats, what changes and when. (*The "Pro Enough" Guide to Creating with AI* introduces the section names; here we're interested in what each is *for*.)
+
+![Bar diagrams of six song forms. Twelve-bar blues: A, A prime, B, four bars each. AABA with the B highlighted. Strophic: four verses. Verse-chorus with a bridge. The same with pre-choruses. Build and drop with the drops highlighted.](figures/fig_forms.svg)
+
+*Figure 10. Six shapes that have carried a great many songs.*
+
+| Section | Its job | Common length |
+|---|---|---|
+| **Intro** | Set tempo, key and mood; get out of the way | 2–8 bars |
+| **Verse** | New information, same tune | 8 or 16 |
+| **Pre-chorus** | Lean forward; make the chorus feel necessary | 4 or 8 |
+| **Chorus** | The point. Same words each time; usually the title | 8 or 16 |
+| **Bridge** | Say the thing nobody has said yet, over chords nobody has heard yet | 4 or 8 |
+| **Drop** | A chorus where the instruments sing | 8 or 16 |
+| **Outro / tag** | Leave on purpose | 2–8 |
+
+Two older shapes deserve more use. **AABA**, from the era of stage and film songs, puts the title at the start or end of each A and lets B wander off. **Strophic** form, the same music for every verse, is ideal for a real story; each verse just has to earn its place.
+
+#### Chasing the second verse
+
+The first verse and chorus get written in a rush of joy. Then comes verse two, where songs go to die. The usual cause is that verse one already said everything. Fixes: jump forward in time, look from another person's side, zoom in on one object, or make verse one your verse *two* and write a new opening.
+
+#### Hooks
+
+A **hook** is whatever people remember after one listen. It's often the title line, but it can be a riff, a rhythm, a sound, a silence or a single odd chord. Good ones tend to share some features:
+
+- **Short.** Three to seven notes, one or two bars.
+- **Singable** by someone who can't sing.
+- **One surprise.** A leap, a pushed rhythm, an outside note, a strange word. One, not four.
+- **Repeated,** with the title on it.
+- **Placed where the ear is waiting:** the first line of the chorus, the last, or both.
+
+Test it cruelly. Sing it once to a friend, talk about something else for ten minutes, and ask them to sing it back. What comes back is your hook. It may be better than what you wrote.
+
+> **Try It Yourself (15 mins):** Map a favorite song: section names, bar counts and when the title is first heard. Then write three different title hooks for the phrase "leave the light on," each with a different rhythm. How many bars is the "with a pre-chorus" form in Figure 10, if verses, choruses and the bridge are 8 bars and pre-choruses are 4?
+
+### 26. Lyrics: Ideas, Images and Point of View
+
+#### Lyrics aren't poems
+
+A poem can wait for you to reread it. A lyric goes by once, at the speed of the song, with drums on. So it needs to be clearer than a poem and can afford to be plainer, because the music supplies half the feeling. Read great lyrics on paper and they often look like nothing much. That's not a flaw. They were built to be sung.
+
+#### One song, one idea
+
+Before writing lines, finish this sentence: **"This song is about ___, and what it wants to say is ___."** If the second blank takes more than ten or so words, you have two songs. The title should be the shortest version of the second blank.
+
+"It's about my brother moving away" is a topic. "I kept your room but I'm using it" is an idea. Topics don't write themselves; ideas nearly do.
+
+#### Show the thing, skip the label
+
+"I miss you so much, my heart is broken" tells us the feeling and gives us nothing to look at. "I still buy the cereal you like" gives us a shelf, a habit and a whole relationship, and lets us arrive at the feeling ourselves. Feelings you arrive at are yours.
+
+Collect **sense details**: what's on the table, what the light's doing, what time it is, what the car smells like. Specific beats universal, strangely enough. People recognize themselves in *your* kitchen faster than in *a* kitchen.
+
+You can still say feelings outright. Choruses often do. The images in the verse are what make the plain statement in the chorus believable.
+
+#### Who's talking?
+
+| Point of view | Pronouns | Strength | Danger |
+|---|---|---|---|
+| **Direct address** | I → you | Intimate; the listener overhears or *is* "you" | Vague "you" |
+| **First person** | I, we | Confession, bragging, storytelling | Diary |
+| **Third person** | she, he, they, a name | Stories; hard subjects at a safe distance | Coldness |
+
+Pick one and stay in it. If "you" is an ex in verse one and the whole nation in verse two, the listener falls off the horse. Pick a tense as well. Also decide *when* the speaker is speaking: the night it happened, or ten years later? That single choice changes every line.
+
+#### Give the second verse a job
+
+Verses should move. Common engines: **past → present → future**; **me → you → us**; **outside the house → inside the house**; **what happened → what I pretended → what I know now**. The same chorus should mean slightly more each time it comes back. That's the magic trick of the whole form, and it's the verses that perform it.
+
+> **Try It Yourself (20 mins):** Choose an object within reach. Write for ten minutes, without stopping, about everything it has seen, using all five senses. Don't rhyme. Underline the three most specific phrases. One of them is a first line. Then fill in the "about ___ / wants to say ___" sentence for it.
+
+### 27. Lyrics: Rhyme, Rhythm and Prosody
+
+#### Prosody: the words should fit the music's body
+
+**Prosody** means that words and music agree: stressed syllables on strong beats, rising questions on rising lines, breathless words on breathless rhythms. Listeners never compliment it. They just call the other kind "awkward."
+
+English has built-in stresses. You say WIN-dow, not win-DOW. When the tune insists on win-DOW, the listener has to stop and decode it, and by then you're a line ahead.
+
+![Engraved setting of the words I left the window open for you, twice. In the first, the, dow and pen fall on strong beats. In the second, left, win, o and you fall on strong beats.](figures/mus_prosody.svg)
+
+*Example 19. Same words, two settings. Sing both. In the first, the strong beats land on "the," "dow" and "pen." In the second they land where you'd put them in speech. MIDI: `prosody.mid`*
+
+The method:
+
+1. **Say the line aloud** as if to a friend. Mark the syllables you lean on.
+2. **Put those on strong beats** (1 and 3 in 4/4, or a pushed version of them).
+3. **Squeeze the small words** (the, of, and, a) into weak spots and pickups.
+4. **Give long notes to open vowels.** "Home," "go," "you," "high" can be held. "Lists" and "strength" can't, without help.
+5. **Speak it in rhythm** before you sing it.
+
+If a line fights back, rewrite the line. There's nearly always another way to say it.
+
+#### Count stresses, not syllables
+
+Matching lines need the same number of *stresses*, but the unstressed syllables between can vary. "There's a NEW coat of BLUE on the OLD front DOOR" and "the COUCH you HATed went OUT in the RAIN" both have four stresses, so they fit one melody with small tweaks. (Those are from the song in Part 5.)
+
+#### Rhyme
+
+Rhyme makes a promise and then keeps it. The more exact the rhyme, the louder the click.
+
+| Type | Example | Effect |
+|---|---|---|
+| **Perfect** | rain / train | Strong closure; can sound jokey in bulk |
+| **Family** (same vowel, related consonants) | loud / house | Natural, modern |
+| **Vowel only** (assonance) | break / case | Conversational |
+| **Consonant only** | lock / look | Subtle; slightly uneasy |
+| **Internal** | rhyme inside a line | Speed and sparkle; a hip-hop essential |
+
+Common **schemes** for four lines are AABB (tidy, quick), ABAB (woven) and ABCB (loose, storytelling). Change the scheme between verse and chorus for a free contrast.
+
+Two warnings. Don't bend the sentence out of shape to reach a rhyme ("to the store I did go"). And if a rhyme arrives instantly, everyone else has already had it: *heart/apart, fire/desire, pain/rain*. Yes, one of those is in the table above. The Part 5 song uses rain/train with a dog in it, on the theory that the dog helps.
+
+#### Rewriting
+
+First drafts are for finding out what you mean. On the second pass, cut every line that repeats an idea without adding to it, every word that's there to fill a beat ("just," "really," "oh baby"), and the line you're proudest of if it belongs to a different song.
+
+> **Try It Yourself (20 mins):** Take the line "I forgot to tell you that the dog got out." Mark its natural stresses, then set it to a rhythm in 4/4 that respects them. Now write a second line with the same number of stresses that rhymes loosely with "out." How many stresses did you count?
 

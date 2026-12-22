@@ -1,0 +1,933 @@
+<svg width="690" height="262" viewBox="0 0 1560 592" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" id="vpgpnk4">
+   
+   <defs>
+      <path id="E050-vpgpnk4" transform="scale(1,-1)" d="M 441 -245 Q 407 -251 365 -251 Q 278 -251 235 -231 Q 103 -168 48 -77 Q 7 -8 0 99 Q 0 102 -0.5 108.5 Q -1 115 -1 118 Q -1 200 44 288 Q 88 374 154 436 Q 227 504 307 563 Q 300 601 294 655 Q 289 709 289 744 Q 289 831 303.5 884 Q 318 937 358 1001 Q 410 1083 447 1083 Q 477 1083 516 991 Q 554 901 557 832 L 557 817 Q 557 740 542 690 Q 527 640 490 576 Q 436 493 392 458 Q 379 449 355 429 L 386 248 Q 402 250 414 250 Q 500 250 547 215 Q 636 150 645 31 Q 646 24 646 9 Q 646 -78 594 -142.5 Q 542 -207 465 -239 Q 469 -264 473 -292 Q 477 -320 482 -351.5 Q 487 -383 490 -401 Q 496 -438 496 -481 Q 496 -525 482 -551 Q 429 -648 324 -654 Q 322 -654 316 -654.5 Q 310 -655 308 -655 Q 257 -655 200 -628 Q 124 -592 120 -523 L 120 -512 Q 120 -468 140 -436 Q 166 -395 219 -392 L 225 -392 Q 261 -392 290 -418.5 Q 319 -445 322 -479 L 322 -488 Q 322 -564 217 -594 Q 242 -630 319 -630 Q 363 -630 401 -604.5 Q 439 -579 459 -545 Q 472 -522 472 -471 Q 472 -435 467 -404 Q 463 -378 454 -325 Q 445 -272 441 -245 Z M 461 939 Q 427 939 400 910.5 Q 373 882 357.5 837.5 Q 342 793 334 745 Q 326 697 326 653 Q 326 620 331 582 Q 404 639 458 710 Q 518 790 518 850 L 518 858 Q 512 939 463 939 L 461 939 Z M 406 119 L 460 -207 Q 570 -169 570 -46 Q 570 -31 569 -23 Q 559 119 418 119 L 406 119 Z M 382 117 Q 326 115 290 82.5 Q 254 50 254 -3 L 254 -10 Q 255 -43 279 -77.5 Q 303 -112 329 -125 Q 322 -129 319 -135 Q 206 -82 196 37 L 196 48 Q 196 95 221.5 137 Q 247 179 284 207 Q 318 232 362 243 L 333 413 Q 298 391 241 340 Q 168 276 132 221 Q 65 118 65 39 L 65 26 Q 73 -78 158 -150 Q 244 -223 361 -223 Q 398 -223 436 -214 Q 425 -148 404.5 -23 Q 384 102 382 117 Z" />
+      <path id="E262-vpgpnk4" transform="scale(1,-1)" d="M 136 186 L 136 355 L 153 355 L 153 191 L 197 205 L 197 114 L 153 100 L 153 -65 L 197 -53 L 197 -144 L 153 -157 L 153 -312 L 136 -312 L 136 -162 L 60 -184 L 60 -339 L 43 -339 L 43 -190 L 0 -203 L 0 -113 L 43 -99 L 43 68 L 0 54 L 0 146 L 43 159 L 43 328 L 60 328 L 60 165 L 136 186 Z M 60 73 L 60 -94 L 136 -72 L 136 96 L 60 73 Z" />
+      <path id="E084-vpgpnk4" transform="scale(1,-1)" d="M 20 -78 Q 82 -7 110.5 64.5 Q 139 136 154 251 L 324 251 Q 315 229 277.5 173 Q 240 117 225 100 L 141 3 Q 88 -55 61 -78 L 223 -78 L 223 24 L 350 147 L 350 -78 L 407 -78 L 407 -117 L 350 -117 L 350 -151 Q 350 -216 407 -216 L 407 -250 L 163 -250 L 163 -214 Q 197 -214 210 -197 Q 223 -180 223 -144 L 223 -117 L 20 -117 L 20 -78 Z" />
+      <path id="E0A4-vpgpnk4" transform="scale(1,-1)" d="M 0 -39 Q 0 20 56 76.5 Q 112 133 200 133 Q 250 133 282 107 Q 314 81 314 38 Q 314 -26 246.5 -79.5 Q 179 -133 96 -133 Q 0 -133 0 -39 Z" />
+      <path id="E241-vpgpnk4" transform="scale(1,-1)" d="M 179 646 Q 177 649 173 657 Q 169 665 165 671.5 Q 161 678 161 679 L 157 689 Q 157 694 162 694 Q 167 694 175 687 Q 208 640 241 555 Q 276 464 276 392 Q 276 265 154 151 Q 99 100 93 95 Q 77 80 60.5 56 Q 44 32 34.5 16 Q 25 0 22 0 L 0 0 L 0 190 Q 79 204 87 206 Q 159 228 207 280 Q 255 332 255 406 Q 255 462 225 544 Q 209 587 179 646 Z" />
+      <path id="E0A3-vpgpnk4" transform="scale(1,-1)" d="M 278 64 Q 278 81 266 92 Q 254 103 235 103 Q 215 103 194 93 Q 29 10 29 -63 Q 33 -82 43 -88.5 Q 53 -95 78 -95 Q 134 -86 206 -33.5 Q 278 19 278 64 Z M 0 -36 Q 0 23 56 80.5 Q 112 138 200 138 Q 250 138 282 111 Q 314 84 314 41 Q 314 -23 246.5 -77.5 Q 179 -132 96 -132 Q 0 -132 0 -36 Z" />
+      <path id="E4E6-vpgpnk4" transform="scale(1,-1)" d="M 0 123 Q 5 148 23.5 164 Q 42 180 69 183 Q 110 179 122 154 Q 126 146 132 132 Q 132 108 121 97 Q 114 86 81 77 L 93 74 L 108 73 Q 140 73 175.5 89.5 Q 211 106 230 129 Q 244 144 254 171 Q 257 172 264.5 173 Q 272 174 276 174 L 136 -250 L 100 -250 L 211 80 Q 193 69 158 64 L 106 56 L 96 56 L 76 57 Q 76 57 73.5 58 Q 71 59 66 60.5 Q 61 62 55 63 Q 0 76 0 123 Z" />
+      <path id="E260-vpgpnk4" transform="scale(1,-1)" d="M 20 110 Q 74 137 113 137 Q 142 137 167 124 Q 190 112 194 86 L 198 61 Q 198 22 153 -28 Q 104 -81 88 -96 L 0 -175 L 0 469 L 20 469 L 20 110 Z M 90 106 Q 54 106 20 77 L 20 -117 Q 63 -74 91 -33 Q 123 16 123 51 Q 123 56 123.5 63 Q 124 70 124 71 Q 124 89 113 101 L 105 104 L 90 106 Z" />
+   </defs>
+   <style type="text/css">#vpgpnk4 g.ending, #vpgpnk4 g.fing, #vpgpnk4 g.reh, #vpgpnk4 g.tempo {font-weight:bold;}#vpgpnk4 g.dir, #vpgpnk4 g.dynam, #vpgpnk4 g.mNum {font-style:italic;}#vpgpnk4 g.label {font-weight:normal;}#vpgpnk4 ellipse, #vpgpnk4 path, #vpgpnk4 polygon, #vpgpnk4 polyline, #vpgpnk4 rect {stroke:currentColor}#vpgpnk4 g.cursor {fill:dodgerblue; color:dodgerblue;}#vpgpnk4 g.cursor.chord {fill:limegreen; color:limegreen;}#vpgpnk4 g.placeholder {visibility:hidden}</style>
+   <svg class="definition-scale" color="black" font-family="Times, Tinos, serif" viewBox="0 0 15600 5920">
+      <g class="page-margin" transform="translate(200, 300)">
+         <g id="w1um8x3s" class="mdiv pageMilestone" />
+         <g id="x12zialt" class="score pageMilestone" />
+         <g id="k1fz09oy" class="system">
+            <g id="m10ln93h" class="section placeholder systemMilestone">
+               <ellipse cx="0" cy="0" rx="90" ry="90" />
+            </g>
+            <g id="n1u6p32t" class="measure">
+               <g id="w7o4bju" class="staff">
+                  <path d="M0 540 L4723 540" stroke-width="13" />
+                  <path d="M0 720 L4723 720" stroke-width="13" />
+                  <path d="M0 900 L4723 900" stroke-width="13" />
+                  <path d="M0 1080 L4723 1080" stroke-width="13" />
+                  <path d="M0 1260 L4723 1260" stroke-width="13" />
+                  <g id="t26ynkq" class="clef">
+                     <use xlink:href="#E050-vpgpnk4" transform="translate(90, 1080) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="u8a1yub" class="keySig">
+                     <g id="v1y4n9rz" class="keyAccid">
+                        <use xlink:href="#E262-vpgpnk4" transform="translate(735, 540) scale(0.72, 0.72)" />
+                     </g>
+                  </g>
+                  <g id="w1xesajy" class="meterSig">
+                     <use xlink:href="#E084-vpgpnk4" transform="translate(1042, 720) scale(0.72, 0.72)" />
+                     <use xlink:href="#E084-vpgpnk4" transform="translate(1042, 1080) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="xhvjijq" class="layer">
+                     <g id="song_chorus-0-1-0n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(1607, 630) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="k5yop8g" class="dots">
+                           <ellipse cx="1923" cy="630" rx="36" ry="36" />
+                        </g>
+                        <g id="j8iyh6b" class="stem">
+                           <path d="M1616 658 L1616 1260" stroke-width="18" />
+                        </g>
+                        <g id="zawxisj" class="verse">
+                           <g id="avwf23u" class="syl">
+                              <text x="1523" y="2175" font-size="0px">
+                                 <tspan id="b1w1f8jl" class="text">
+                                    <tspan font-size="378px">Come</tspan>
+                                 </tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="song_chorus-0-1-1n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(2658, 720) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="l1f0b1tf" class="stem">
+                           <path d="M2667 748 L2667 1350" stroke-width="18" />
+                           <g id="myig3bj" class="flag">
+                              <use xlink:href="#E241-vpgpnk4" transform="translate(2658, 1350) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="d1cm4onv" class="verse">
+                           <g id="etns56m" class="syl">
+                              <text x="2574" y="2175" font-size="0px">
+                                 <tspan id="f5ughdx" class="text">
+                                    <tspan font-size="378px">home</tspan>
+                                 </tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="song_chorus-0-1-2n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A3-vpgpnk4" transform="translate(3645, 630) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="n1qo5pgl" class="stem">
+                           <path d="M3654 655 L3654 1260" stroke-width="18" />
+                        </g>
+                        <g id="humwmas" class="verse">
+                           <g id="iqdp42y" class="syl">
+                              <text x="3561" y="2175" font-size="0px">
+                                 <tspan id="ja6w47l" class="text">
+                                    <tspan font-size="378px">late,</tspan>
+                                 </tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="k747eiz" class="harm">
+                  <text x="1607" y="270" font-size="0px">
+                     <tspan id="lmo40cv" class="text">
+                        <tspan font-size="378px">C</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="m2h3yb0" class="dir">
+                  <text x="1607" y="1562" font-size="0px">
+                     <tspan id="n1hriysk" class="rend" font-style="normal">
+                        <tspan id="onefwlr" class="text">
+                           <tspan font-size="378px">IV</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="p1s3gdha" class="tempo">
+                  <text x="1045" y="495" font-size="0px" />
+               </g>
+               <g id="v1i7ptjx" class="barLine">
+                  <path d="M4710 540 L4710 1260" stroke-width="27" />
+               </g>
+            </g>
+            <g id="qqv40zm" class="measure">
+               <g id="z1bbwdml" class="staff">
+                  <path d="M4723 540 L7863 540" stroke-width="13" />
+                  <path d="M4723 720 L7863 720" stroke-width="13" />
+                  <path d="M4723 900 L7863 900" stroke-width="13" />
+                  <path d="M4723 1080 L7863 1080" stroke-width="13" />
+                  <path d="M4723 1260 L7863 1260" stroke-width="13" />
+                  <g id="a1bvvjlu" class="layer">
+                     <g id="song_chorus-1-1-0n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(4906, 720) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="pmom6a9" class="dots">
+                           <ellipse cx="5222" cy="630" rx="36" ry="36" />
+                        </g>
+                        <g id="o1du553l" class="stem">
+                           <path d="M4915 748 L4915 1350" stroke-width="18" />
+                        </g>
+                        <g id="c1iucove" class="verse">
+                           <g id="d5jsmgv" class="syl">
+                              <text x="4749" y="2175" font-size="0px">
+                                 <tspan id="e1sioae4" class="text">
+                                    <tspan font-size="378px">come</tspan>
+                                 </tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="song_chorus-1-1-1n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(5798, 810) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="qyzl42f" class="stem">
+                           <path d="M5807 838 L5807 1440" stroke-width="18" />
+                           <g id="rxu22qv" class="flag">
+                              <use xlink:href="#E241-vpgpnk4" transform="translate(5798, 1440) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="gdwklbn" class="verse">
+                           <g id="h1jhe91e" class="syl">
+                              <text x="5714" y="2175" font-size="0px">
+                                 <tspan id="i1opvx6v" class="text">
+                                    <tspan font-size="378px">home</tspan>
+                                 </tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="song_chorus-1-1-2n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A3-vpgpnk4" transform="translate(6785, 720) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="s1ah8edf" class="stem">
+                           <path d="M6794 745 L6794 1350" stroke-width="18" />
+                        </g>
+                        <g id="k1kpb7xd" class="verse">
+                           <g id="l1kpws2b" class="syl">
+                              <text x="6701" y="2175" font-size="0px">
+                                 <tspan id="m146vahf" class="text">
+                                    <tspan font-size="378px">loud,</tspan>
+                                 </tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="n11pi339" class="harm">
+                  <text x="4906" y="270" font-size="0px">
+                     <tspan id="oxcy4i7" class="text">
+                        <tspan font-size="378px">D</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="p16hvmen" class="dir">
+                  <text x="4906" y="1652" font-size="0px">
+                     <tspan id="qsj63m" class="rend" font-style="normal">
+                        <tspan id="r1ob29e6" class="text">
+                           <tspan font-size="378px">V</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="y1gpndkt" class="barLine">
+                  <path d="M7850 540 L7850 1260" stroke-width="27" />
+               </g>
+            </g>
+            <g id="s3oh6tv" class="measure">
+               <g id="b1qg513m" class="staff">
+                  <path d="M7863 540 L11996 540" stroke-width="13" />
+                  <path d="M7863 720 L11996 720" stroke-width="13" />
+                  <path d="M7863 900 L11996 900" stroke-width="13" />
+                  <path d="M7863 1080 L11996 1080" stroke-width="13" />
+                  <path d="M7863 1260 L11996 1260" stroke-width="13" />
+                  <g id="c1d98lm" class="layer">
+                     <g id="song_chorus-2-1-0n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(8046, 900) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="t1jos2ub" class="stem">
+                           <path d="M8055 928 L8055 1500" stroke-width="18" />
+                        </g>
+                        <g id="e2pm4km" class="verse">
+                           <g id="ft1ui7b" class="syl">
+                              <text x="7699" y="2175" font-size="0px">
+                                 <tspan id="g81czb8" class="text">
+                                    <tspan font-size="378px">come</tspan>
+                                 </tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="h10xa7z9" class="beam">
+                        <polygon points="8953,315 9789,405 9789,495 8953,405" />
+                        <g id="song_chorus-2-1-1n0" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-vpgpnk4" transform="translate(8745, 900) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="u1dm8mlf" class="stem">
+                              <path d="M8962 872 L8962 333" stroke-width="18" />
+                           </g>
+                           <g id="j1czleae" class="verse">
+                              <g id="k13970l1" class="syl">
+                                 <text x="8661" y="2175" font-size="0px">
+                                    <tspan id="l15jc8pq" class="text">
+                                       <tspan font-size="378px">with</tspan>
+                                    </tspan>
+                                 </text>
+                              </g>
+                           </g>
+                        </g>
+                        <g id="song_chorus-2-1-2n0" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-vpgpnk4" transform="translate(9563, 990) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="v29wbui" class="stem">
+                              <path d="M9780 962 L9780 423" stroke-width="18" />
+                           </g>
+                           <g id="ne7tf0s" class="verse">
+                              <g id="o9xios3" class="syl">
+                                 <text x="9479" y="2175" font-size="0px">
+                                    <tspan id="p1i5fp3z" class="text">
+                                       <tspan font-size="378px">the</tspan>
+                                    </tspan>
+                                 </text>
+                              </g>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="song_chorus-2-1-3n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(10168, 900) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="wvn1ghz" class="stem">
+                           <path d="M10177 928 L10177 1500" stroke-width="18" />
+                        </g>
+                        <g id="riz2c1f" class="verse">
+                           <g id="s9umfz2" class="syl">
+                              <text x="10084" y="2175" font-size="0px">
+                                 <tspan id="t110wp5y" class="text">
+                                    <tspan font-size="378px">win</tspan>
+                                 </tspan>
+                              </text>
+                              <text x="10747" y="2175" text-anchor="middle" font-size="0px">
+                                 <tspan font-size="378px">-</tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="ukvgosq" class="beam">
+                        <polygon points="11135,315 11693,360 11693,450 11135,405" />
+                        <g id="song_chorus-2-1-4n0" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-vpgpnk4" transform="translate(10927, 990) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="xhqggwg" class="stem">
+                              <path d="M11144 962 L11144 333" stroke-width="18" />
+                           </g>
+                           <g id="wg7j7da" class="verse">
+                              <g id="xxfbog4" class="syl">
+                                 <text x="10843" y="2175" font-size="0px">
+                                    <tspan id="y753ef6" class="text">
+                                       <tspan font-size="378px">ter</tspan>
+                                    </tspan>
+                                 </text>
+                              </g>
+                           </g>
+                        </g>
+                        <g id="song_chorus-2-1-5n0" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-vpgpnk4" transform="translate(11467, 1080) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="y1krkt8b" class="stem">
+                              <path d="M11684 1052 L11684 378" stroke-width="18" />
+                           </g>
+                           <g id="a1504uja" class="verse">
+                              <g id="bx7y6zx" class="syl">
+                                 <text x="11383" y="2175" font-size="0px">
+                                    <tspan id="cz2efo9" class="text">
+                                       <tspan font-size="378px">still</tspan>
+                                    </tspan>
+                                 </text>
+                              </g>
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="d1y5gc4r" class="harm">
+                  <text x="8046" y="270" font-size="0px">
+                     <tspan id="ea6j655" class="text">
+                        <tspan font-size="378px">G</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="fgfm2wq" class="dir">
+                  <text x="8046" y="1802" font-size="0px">
+                     <tspan id="g140h543" class="rend" font-style="normal">
+                        <tspan id="h1pksjfz" class="text">
+                           <tspan font-size="378px">I</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="av7ftgq" class="barLine">
+                  <path d="M11983 540 L11983 1260" stroke-width="27" />
+               </g>
+            </g>
+            <g id="i1wwaxdz" class="measure">
+               <g id="r181sz83" class="staff">
+                  <path d="M11996 540 L15203 540" stroke-width="13" />
+                  <path d="M11996 720 L15203 720" stroke-width="13" />
+                  <path d="M11996 900 L15203 900" stroke-width="13" />
+                  <path d="M11996 1080 L15203 1080" stroke-width="13" />
+                  <path d="M11996 1260 L15203 1260" stroke-width="13" />
+                  <g id="s1m2buuq" class="layer">
+                     <g id="song_chorus-3-1-0n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(12179, 1080) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="z13xndn2" class="stem">
+                           <path d="M12396 1052 L12396 450" stroke-width="18" />
+                        </g>
+                        <g id="ufx6k54" class="verse">
+                           <g id="vv3ybal" class="syl">
+                              <text x="12095" y="2175" font-size="0px">
+                                 <tspan id="wr3ezde" class="text">
+                                    <tspan font-size="378px">on</tspan>
+                                 </tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="song_chorus-3-1-1n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(12878, 990) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="abalyu" class="stem">
+                           <path d="M13095 962 L13095 360" stroke-width="18" />
+                        </g>
+                        <g id="yrw9qqg" class="verse">
+                           <g id="z1skz06g" class="syl">
+                              <text x="12657" y="2175" font-size="0px">
+                                 <tspan id="av4jm0z" class="text">
+                                    <tspan font-size="378px">your</tspan>
+                                 </tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="song_chorus-3-1-2n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(13578, 900) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="bo5ulgt" class="stem">
+                           <path d="M13587 928 L13587 1500" stroke-width="18" />
+                        </g>
+                        <g id="c16djurv" class="verse">
+                           <g id="d43deq7" class="syl">
+                              <text x="13494" y="2175" font-size="0px">
+                                 <tspan id="e1v2gvjv" class="text">
+                                    <tspan font-size="378px">shoes.</tspan>
+                                 </tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="song_chorus-3-1-3" class="rest">
+                        <use xlink:href="#E4E6-vpgpnk4" transform="translate(14277, 900) scale(0.72, 0.72)" />
+                     </g>
+                     <g id="song_chorus-3-1-4n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(14733, 900) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="cygarkc" class="stem">
+                           <path d="M14742 928 L14742 1500" stroke-width="18" />
+                           <g id="d19h89ql" class="flag">
+                              <use xlink:href="#E241-vpgpnk4" transform="translate(14733, 1500) scale(0.72, 0.72)" />
+                           </g>
+                        </g>
+                        <g id="hyvgc78" class="verse">
+                           <g id="iynoeq4" class="syl">
+                              <text x="14649" y="2175" font-size="0px">
+                                 <tspan id="jlki7rb" class="text">
+                                    <tspan font-size="378px">I</tspan>
+                                 </tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="k10iwui4" class="harm">
+                  <text x="12179" y="270" font-size="0px">
+                     <tspan id="l1wqgrok" class="text">
+                        <tspan font-size="378px">Em</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="m1xntbbe" class="dir">
+                  <text x="12179" y="1556" font-size="0px">
+                     <tspan id="npwsi9l" class="rend" font-style="normal">
+                        <tspan id="oxlff" class="text">
+                           <tspan font-size="378px">vi</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="q1klandy" class="barLine">
+                  <path d="M15190 540 L15190 1260" stroke-width="27" />
+               </g>
+            </g>
+         </g>
+         <g id="n157vgc8" class="system">
+            <g id="poqx785" class="sb placeholder">
+               <ellipse cx="0" cy="3065" rx="90" ry="90" />
+            </g>
+            <g id="q2ny6n4" class="measure">
+               <g id="ss8gwcr" class="mNum autogenerated">
+                  <text y="3379" text-anchor="middle" font-size="0px">
+                     <tspan id="t1hanu8q" class="text">
+                        <tspan font-size="302px">5</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="z1r4ylgk" class="staff">
+                  <path d="M0 3605 L5223 3605" stroke-width="13" />
+                  <path d="M0 3785 L5223 3785" stroke-width="13" />
+                  <path d="M0 3965 L5223 3965" stroke-width="13" />
+                  <path d="M0 4145 L5223 4145" stroke-width="13" />
+                  <path d="M0 4325 L5223 4325" stroke-width="13" />
+                  <g id="bquhi72" class="clef">
+                     <use xlink:href="#E050-vpgpnk4" transform="translate(90, 4145) scale(0.72, 0.72)" />
+                  </g>
+                  <g id="c4rjqqv" class="keySig">
+                     <g id="d86k6w4" class="keyAccid">
+                        <use xlink:href="#E262-vpgpnk4" transform="translate(735, 3605) scale(0.72, 0.72)" />
+                     </g>
+                  </g>
+                  <g id="a8y9xdu" class="layer">
+                     <g id="song_chorus-4-1-0n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(1148, 3695) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="et0ps9w" class="stem">
+                           <path d="M1157 3723 L1157 4325" stroke-width="18" />
+                        </g>
+                        <g id="cdq8pj" class="verse">
+                           <g id="dfwdo1w" class="syl">
+                              <text x="1064" y="5240" font-size="0px">
+                                 <tspan id="eoq7j21" class="text">
+                                    <tspan font-size="378px">changed</tspan>
+                                 </tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="f1uoxj4z" class="beam">
+                        <polygon points="2549,4415 3109,4505 3109,4415 2549,4325" />
+                        <g id="song_chorus-4-1-1n0" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-vpgpnk4" transform="translate(2549, 3785) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="f1bpujqt" class="stem">
+                              <path d="M2558 3813 L2558 4397" stroke-width="18" />
+                           </g>
+                           <g id="hsd6tk1" class="verse">
+                              <g id="itg8pjg" class="syl">
+                                 <text x="2465" y="5240" font-size="0px">
+                                    <tspan id="jhjpv5a" class="text">
+                                       <tspan font-size="378px">ev</tspan>
+                                    </tspan>
+                                 </text>
+                                 <text x="2914" y="5240" text-anchor="middle" font-size="0px">
+                                    <tspan font-size="378px">-</tspan>
+                                 </text>
+                              </g>
+                           </g>
+                        </g>
+                        <g id="song_chorus-4-1-2n0" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-vpgpnk4" transform="translate(3091, 3875) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="gahzlrw" class="stem">
+                              <path d="M3100 3903 L3100 4487" stroke-width="18" />
+                           </g>
+                           <g id="l1o5rrr8" class="verse">
+                              <g id="m73y1li" class="syl">
+                                 <text x="3007" y="5240" font-size="0px">
+                                    <tspan id="nm0phsj" class="text">
+                                       <tspan font-size="378px">'ry</tspan>
+                                    </tspan>
+                                 </text>
+                              </g>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="song_chorus-4-1-3n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(3611, 3695) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="h1n5qotq" class="stem">
+                           <path d="M3620 3723 L3620 4325" stroke-width="18" />
+                        </g>
+                        <g id="pe4p35m" class="verse">
+                           <g id="q14ef3w0" class="syl">
+                              <text x="3527" y="5240" font-size="0px">
+                                 <tspan id="r16p79gs" class="text">
+                                    <tspan font-size="378px">col</tspan>
+                                 </tspan>
+                              </text>
+                              <text x="4105" y="5240" text-anchor="middle" font-size="0px">
+                                 <tspan font-size="378px">-</tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="s11h5172" class="beam">
+                        <polygon points="4305,4505 4776,4550 4776,4460 4305,4415" />
+                        <g id="song_chorus-4-1-4n0" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-vpgpnk4" transform="translate(4305, 3785) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="iy4y9h2" class="stem">
+                              <path d="M4314 3813 L4314 4487" stroke-width="18" />
+                           </g>
+                           <g id="u1jd6w4b" class="verse">
+                              <g id="voourtg" class="syl">
+                                 <text x="4221" y="5240" font-size="0px">
+                                    <tspan id="wir0xvn" class="text">
+                                       <tspan font-size="378px">or</tspan>
+                                    </tspan>
+                                 </text>
+                              </g>
+                           </g>
+                        </g>
+                        <g id="song_chorus-4-1-5n0" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-vpgpnk4" transform="translate(4758, 3875) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="js1s6k2" class="stem">
+                              <path d="M4767 3903 L4767 4532" stroke-width="18" />
+                           </g>
+                           <g id="y1dlanyx" class="verse">
+                              <g id="z1fdwck7" class="syl">
+                                 <text x="4674" y="5240" font-size="0px">
+                                    <tspan id="a1ibvnoi" class="text">
+                                       <tspan font-size="378px">in</tspan>
+                                    </tspan>
+                                 </text>
+                                 <text x="5118" y="5240" text-anchor="middle" font-size="0px">
+                                    <tspan font-size="378px">-</tspan>
+                                 </text>
+                              </g>
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="bqbjxl4" class="harm">
+                  <text x="1148" y="3434" font-size="0px">
+                     <tspan id="c1t4zip4" class="text">
+                        <tspan font-size="378px">C</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="d1cpf3ur" class="dir">
+                  <text x="1148" y="4627" font-size="0px">
+                     <tspan id="e1rlyzi7" class="rend" font-style="normal">
+                        <tspan id="f3j5twe" class="text">
+                           <tspan font-size="378px">IV</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="y1u571hd" class="barLine">
+                  <path d="M5210 3605 L5210 4325" stroke-width="27" />
+               </g>
+            </g>
+            <g id="g19r9u0k" class="measure">
+               <g id="p3nhq6l" class="staff">
+                  <path d="M5223 3605 L8987 3605" stroke-width="13" />
+                  <path d="M5223 3785 L8987 3785" stroke-width="13" />
+                  <path d="M5223 3965 L8987 3965" stroke-width="13" />
+                  <path d="M5223 4145 L8987 4145" stroke-width="13" />
+                  <path d="M5223 4325 L8987 4325" stroke-width="13" />
+                  <g id="qpnaqic" class="layer">
+                     <g id="song_chorus-5-1-0n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(5405, 3785) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="kbyfws5" class="stem">
+                           <path d="M5414 3813 L5414 4415" stroke-width="18" />
+                        </g>
+                        <g id="s12easu7" class="verse">
+                           <g id="t9vtz7g" class="syl">
+                              <text x="5268" y="5240" font-size="0px">
+                                 <tspan id="uay7mkw" class="text">
+                                    <tspan font-size="378px">side</tspan>
+                                 </tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="song_chorus-5-1-1n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(6098, 3875) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="l1v2w3o9" class="stem">
+                           <path d="M6107 3903 L6107 4505" stroke-width="18" />
+                        </g>
+                        <g id="wtvsc4k" class="verse">
+                           <g id="x1djv9ir" class="syl">
+                              <text x="6014" y="5240" font-size="0px">
+                                 <tspan id="y2xuxff" class="text">
+                                    <tspan font-size="378px">this</tspan>
+                                 </tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="song_chorus-5-1-2n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(6792, 3785) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="mxb5lnk" class="stem">
+                           <path d="M6801 3813 L6801 4415" stroke-width="18" />
+                        </g>
+                        <g id="a3s3j90" class="verse">
+                           <g id="bxkfl06" class="syl">
+                              <text x="6699" y="5240" font-size="0px">
+                                 <tspan id="ca2mu3b" class="text">
+                                    <tspan font-size="378px">house,</tspan>
+                                 </tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="dgn2ajh" class="beam">
+                        <polygon points="8108,3425 8748,3425 8748,3515 8108,3515" />
+                        <g id="song_chorus-5-1-3n0" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-vpgpnk4" transform="translate(7900, 4055) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="n1q4mc02" class="stem">
+                              <path d="M8117 4027 L8117 3443" stroke-width="18" />
+                           </g>
+                           <g id="f14h14e0" class="verse">
+                              <g id="grlue66" class="syl">
+                                 <text x="7816" y="5240" font-size="0px">
+                                    <tspan id="h84z8e4" class="text">
+                                       <tspan font-size="378px">but</tspan>
+                                    </tspan>
+                                 </text>
+                              </g>
+                           </g>
+                        </g>
+                        <g id="song_chorus-5-1-4n0" class="note">
+                           <g class="notehead">
+                              <use xlink:href="#E0A4-vpgpnk4" transform="translate(8522, 4055) scale(0.72, 0.72)" />
+                           </g>
+                           <g id="oz9mzsx" class="stem">
+                              <path d="M8739 4027 L8739 3443" stroke-width="18" />
+                           </g>
+                           <g id="jfwjyq4" class="verse">
+                              <g id="k10ow7d" class="syl">
+                                 <text x="8438" y="5240" font-size="0px">
+                                    <tspan id="lx6ocl8" class="text">
+                                       <tspan font-size="378px">I</tspan>
+                                    </tspan>
+                                 </text>
+                              </g>
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="m1osso2x" class="harm">
+                  <text x="5405" y="3434" font-size="0px">
+                     <tspan id="n1a3n62" class="text">
+                        <tspan font-size="378px">D</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="o4qe89r" class="dir">
+                  <text x="5405" y="4717" font-size="0px">
+                     <tspan id="p9zxcax" class="rend" font-style="normal">
+                        <tspan id="q19oztxd" class="text">
+                           <tspan font-size="378px">V</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="o14185m5" class="barLine">
+                  <path d="M8974 3605 L8974 4325" stroke-width="27" />
+               </g>
+            </g>
+            <g id="rsf7tux" class="measure">
+               <g id="a46puf2" class="staff">
+                  <path d="M8987 3605 L12401 3605" stroke-width="13" />
+                  <path d="M8987 3785 L12401 3785" stroke-width="13" />
+                  <path d="M8987 3965 L12401 3965" stroke-width="13" />
+                  <path d="M8987 4145 L12401 4145" stroke-width="13" />
+                  <path d="M8987 4325 L12401 4325" stroke-width="13" />
+                  <g id="b1fnhz6v" class="layer">
+                     <g id="song_chorus-6-1-0n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(9169, 3875) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="p1ejn8ue" class="stem">
+                           <path d="M9178 3903 L9178 4505" stroke-width="18" />
+                        </g>
+                        <g id="d29ver7" class="verse">
+                           <g id="eem41zh" class="syl">
+                              <text x="9047" y="5240" font-size="0px">
+                                 <tspan id="f1uyvj4b" class="text">
+                                    <tspan font-size="378px">nev</tspan>
+                                 </tspan>
+                              </text>
+                              <text x="9685" y="5240" text-anchor="middle" font-size="0px">
+                                 <tspan font-size="378px">-</tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="song_chorus-6-1-1n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(9862, 3785) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="q1370zs6" class="stem">
+                           <path d="M9871 3813 L9871 4415" stroke-width="18" />
+                        </g>
+                        <g id="hdm0xha" class="verse">
+                           <g id="ie3vc9j" class="syl">
+                              <text x="9778" y="5240" font-size="0px">
+                                 <tspan id="j1sftsxq" class="text">
+                                    <tspan font-size="378px">er</tspan>
+                                 </tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="song_chorus-6-1-2n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(10556, 3695) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="r1gdwrsr" class="stem">
+                           <path d="M10565 3723 L10565 4325" stroke-width="18" />
+                        </g>
+                        <g id="l14o88g" class="accid">
+                           <use xlink:href="#E260-vpgpnk4" transform="translate(10369, 3695) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="m1ege4hp" class="verse">
+                           <g id="nql7pjc" class="syl">
+                              <text x="10210" y="5240" font-size="0px">
+                                 <tspan id="o1020lld" class="text">
+                                    <tspan font-size="378px">changed</tspan>
+                                 </tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="song_chorus-6-1-3n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(11695, 3785) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="sjmm9ec" class="stem">
+                           <path d="M11704 3813 L11704 4415" stroke-width="18" />
+                        </g>
+                        <g id="q1xhv1fa" class="verse">
+                           <g id="rt9dfs9" class="syl">
+                              <text x="11611" y="5240" font-size="0px">
+                                 <tspan id="s1ej8x6s" class="text">
+                                    <tspan font-size="378px">the</tspan>
+                                 </tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="ti07jhz" class="harm">
+                  <text x="9169" y="3434" font-size="0px">
+                     <tspan id="uwauq6m" class="text">
+                        <tspan font-size="378px">Cm</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="vjf6g2i" class="dir">
+                  <text x="9169" y="4810" font-size="0px">
+                     <tspan id="w1rdxgb5" class="rend" font-style="normal">
+                        <tspan id="x8zf7ju" class="text">
+                           <tspan font-size="378px">iv</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="z5davul" class="barLine">
+                  <path d="M12388 3605 L12388 4325" stroke-width="27" />
+               </g>
+            </g>
+            <g id="y487h74" class="measure">
+               <g id="h1tk81tf" class="staff">
+                  <path d="M12401 3605 L15201 3605" stroke-width="13" />
+                  <path d="M12401 3785 L15201 3785" stroke-width="13" />
+                  <path d="M12401 3965 L15201 3965" stroke-width="13" />
+                  <path d="M12401 4145 L15201 4145" stroke-width="13" />
+                  <path d="M12401 4325 L15201 4325" stroke-width="13" />
+                  <g id="i1ba65kw" class="layer">
+                     <g id="song_chorus-7-1-0n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(12583, 3965) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="tzhhd6r" class="stem">
+                           <path d="M12592 3993 L12592 4565" stroke-width="18" />
+                        </g>
+                        <g id="kog9314" class="verse">
+                           <g id="l1lcdl2h" class="syl">
+                              <text x="12404" y="5240" font-size="0px">
+                                 <tspan id="mnlzh8d" class="text">
+                                    <tspan font-size="378px">lock</tspan>
+                                 </tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="song_chorus-7-1-1n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A4-vpgpnk4" transform="translate(13276, 4055) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="ufdr9jk" class="stem">
+                           <path d="M13493 4027 L13493 3425" stroke-width="18" />
+                        </g>
+                        <g id="o16y8243" class="verse">
+                           <g id="p1oev0r4" class="syl">
+                              <text x="13192" y="5240" font-size="0px">
+                                 <tspan id="q17thopu" class="text">
+                                    <tspan font-size="378px">on</tspan>
+                                 </tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                     <g id="song_chorus-7-1-2n0" class="note">
+                        <g class="notehead">
+                           <use xlink:href="#E0A3-vpgpnk4" transform="translate(13970, 4145) scale(0.72, 0.72)" />
+                        </g>
+                        <g id="v18kus27" class="stem">
+                           <path d="M14187 4116 L14187 3515" stroke-width="18" />
+                        </g>
+                        <g id="sj3ttd2" class="verse">
+                           <g id="t1s17h8g" class="syl">
+                              <text x="13886" y="5240" font-size="0px">
+                                 <tspan id="u1aqcfxw" class="text">
+                                    <tspan font-size="378px">you.</tspan>
+                                 </tspan>
+                              </text>
+                           </g>
+                        </g>
+                     </g>
+                  </g>
+               </g>
+               <g id="v1b73x6i" class="harm">
+                  <text x="12583" y="3434" font-size="0px">
+                     <tspan id="w1afxlxz" class="text">
+                        <tspan font-size="378px">G</tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="x1gr9ud0" class="dir">
+                  <text x="12583" y="4867" font-size="0px">
+                     <tspan id="y1vnm73" class="rend" font-style="normal">
+                        <tspan id="zjxo3vv" class="text">
+                           <tspan font-size="378px">I</tspan>
+                        </tspan>
+                     </tspan>
+                  </text>
+               </g>
+               <g id="gcylioe" class="barLine">
+                  <path d="M15026 3605 L15026 4325" stroke-width="27" />
+                  <path d="M15156 3605 L15156 4325" stroke-width="90" />
+               </g>
+            </g>
+            <g id="hszu3bj" class="systemMilestoneEnd m10ln93h" />
+         </g>
+         <g id="ig87y5w" class="pageMilestoneEnd x12zialt" />
+         <g id="j1l3h5kq" class="pageMilestoneEnd w1um8x3s" />
+      </g>
+   </svg>
+</svg>

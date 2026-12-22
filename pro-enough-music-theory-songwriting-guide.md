@@ -675,7 +675,7 @@ Chord progressions are common property. The U.S. Copyright Office lists standard
 | i–♭VII–♭VI–V | Cm–B♭–A♭–G | A descending staircase; dramatic. It's known as the Andalusian cadence |
 | I–iii–IV–iv | C–Em–F–Fm | Bittersweet; Section 18 explains the last chord |
 
-The two loops in the middle are one circle entered at different points: I–V–vi–IV in G is G–D–Em–C, and vi–IV–I–V in G is Em–C–G–D. Where you start decides which chord feels like home.
+Two of those loops are one circle entered at different points: I–V–vi–IV in G is G–D–Em–C, and vi–IV–I–V in G is Em–C–G–D. Where you start decides which chord feels like home.
 
 #### Building your own in four decisions
 
@@ -698,7 +698,7 @@ This is the skill people most want, and it's mostly a search:
 > [!NOTE]
 > **Four chords is not a flaw.** A loop is a floor. People don't go to a dance to look at the floor, but they notice if it's missing.
 
-> **Try It Yourself (20 mins):** Take the eight-note tune E–D–C–D–E–E–E– (rest), two notes per bar in C major over four bars. Write two different sets of chords for it, one bright and one shaded, one chord per bar. On paper: what are the chords of I–♭VII–IV–I in D, and of ii–V–I in B♭?
+> **Try It Yourself (20 mins):** Take the opening of "Mary Had a Little Lamb," E–D–C–D–E–E–E– (rest), two notes per bar in C major over four bars. Write two different sets of chords for it, one bright and one shaded, one chord per bar. On paper: what are the chords of I–♭VII–IV–I in D, and of ii–V–I in B♭?
 
 ### 18. Borrowed Chords and Secondary Dominants
 
@@ -1090,20 +1090,20 @@ First drafts are for finding out what you mean. On the second pass, cut every li
 
 ## Part 5: Running Scenario: One Song from a Blank Page
 
-This part follows one song from nothing to a finished lead sheet and arrangement. Our writer is **Alex**, who strums passable guitar and owns a laptop. **Jordan** is the friend who gets sent things. They're invented, but the song is real: it was written for this guide, the rejected drafts are actual earlier versions, and everything's in the repository. As Section 3 said, it hasn't been performed. Judgments below about how something "feels" are reasoning from Parts 1–4, not reports from an audience. Sing it yourself and disagree.
+This part follows one song from nothing to a finished lead sheet and arrangement. Our writer is **Alex**, who strums passable guitar and owns a laptop. **Jordan** is the friend who gets sent things. They're invented, but the song is real: it was written for this guide, along with weaker versions that show what gets rejected and why. The music for both is in the repository. As Section 3 said, it hasn't been performed. Judgments below about how something "feels" are reasoning from Parts 1–4, not reports from an audience. Sing it yourself and disagree.
 
 ```mermaid
 flowchart LR
-  A["28. Idea and title"] --> B["29. Groove and chords"]
-  B --> C["30. Chorus melody"]
-  C --> D["31. Verses, pre-chorus, bridge"]
-  D --> E["32. Arrangement"]
-  E --> F["33. Lead sheet, MIDI, checks"]
-  C -.->|"chorus doesn't lift"| B
-  D -.->|"words don't fit"| C
+  A["Idea, title"] --> B["Groove, chords"]
+  B --> C["Chorus tune"]
+  C --> D["Other words"]
+  D --> E["Arrange"]
+  E --> F["Lead sheet"]
+  C -.-> B
+  D -.-> C
 ```
 
-*Figure 11. The order of work. The dashed arrows get used more than the solid ones.*
+*Figure 11. The order of work, Sections 28 to 33. The dashed arrows are for when the chorus doesn't lift or the words don't fit. Expect to use them.*
 
 ### 28. The Blank Page: Idea, Title and Plan
 
@@ -1150,9 +1150,9 @@ Titles can't be copyrighted, and other songs may well share this one. A quick se
 
 Alex's first attempt came quickly:
 
-> *I miss you every single day*
-> *Since the day you went away*
-> *The house is quiet, the rooms are bare*
+> *I miss you every single day*  
+> *Since the day you went away*  
+> *The house is quiet, the rooms are bare*  
 > *I look for you, but you're not there*
 
 It rhymes and it scans. It's also about nobody. Every line states a feeling or a general fact, and there's not one object from the list. It goes in a file called "no," which every songwriter should keep. (Sometimes there's a good line in there. Not this time.)
@@ -1238,9 +1238,9 @@ An earlier version of the last line was "but I didn't change the lock on you." I
 
 Back to the list. Each line gets one changed thing, four stresses, and small words tucked into the gaps:
 
-> There's a **new** coat of **blue** on the **old** front **door,**
-> and a **bell** that **works,** which it **did**n't be**fore.**
-> The **couch** you **hat**ed went **out** in the **rain,**
+> There's a **new** coat of **blue** on the **old** front **door,**  
+> and a **bell** that **works,** which it **did**n't be**fore.**  
+> The **couch** you **hat**ed went **out** in the **rain,**  
 > and the **dog** next **door** doesn't **bark** at the **train.**
 
 No feelings are mentioned. The speaker is giving a cheerful maintenance report, and what leaks out is that they've been keeping track of everything the other person missed. The tune starts each line on B, near the top of the verse's range, and falls. Every line sinks a bit, like the bass.
@@ -1249,7 +1249,7 @@ No feelings are mentioned. The speaker is giving a cheerful maintenance report, 
 
 Draft: *"I moved what would move, and I fixed what would break, / and I left one thing for old times' sake."* It rhymes perfectly. It's also a phrase everybody has heard a thousand times, and it explains too much. The final keeps the vowel and loses the greeting card:
 
-> I **moved** what would **move,** and I **fixed** what would **break,**
+> I **moved** what would **move,** and I **fixed** what would **break,**  
 > and I **left** one **thing** a**lone,** in **case.**
 
 "In case" of *what*? The chorus answers. A pre-chorus that ends on an unfinished thought, over an unfinished chord (D, the V), pulls the listener through the door.
@@ -1258,9 +1258,9 @@ Draft: *"I moved what would move, and I fixed what would break, / and I left one
 
 Verse one toured the outside: door, bell, curb, neighbor. Verse two comes indoors and gets closer to the truth:
 
-> Your **room's** got a **desk** and a **sew**ing ma**chine.**
-> The **post**ers are **rolled** where the **win**ter coats **lean.**
-> I **learned** how to **cook** for a **ta**ble of **one.**
+> Your **room's** got a **desk** and a **sew**ing ma**chine.**  
+> The **post**ers are **rolled** where the **win**ter coats **lean.**  
+> I **learned** how to **cook** for a **ta**ble of **one.**  
 > I **still** make too **much,** and it's **cold** when I'm **done.**
 
 By the last line the report has stopped being cheerful. So when the chorus returns with exactly the same words, it means more than it did.
@@ -1271,16 +1271,16 @@ These lines have more small syllables than verse one's. The stresses still match
 
 Up to now the speaker has only talked about *here*. The bridge finally looks at the other person's life:
 
-> **May**be there's a **door** with your **name** on the **bell,**
-> a **ta**ble for **two,** and you're **do**ing so **well.**
-> Then **keep** my old **key** at the **back** of a **drawer.**
+> **May**be there's a **door** with your **name** on the **bell,**  
+> a **ta**ble for **two,** and you're **do**ing so **well.**  
+> Then **keep** my old **key** at the **back** of a **drawer.**  
 > It **works** when you **want** it. That's **all** that it's **for.**
 
 It answers the verses object for object: a bell, a table, a door. It also changes the meaning of the offer, from "come back" to "you don't have to." Musically it's in a new place too. It starts on Em and Bm, chords that never open a section elsewhere, sits low, then climbs for four bars, Am, Bm, C, D, back up to the chorus's top note.
 
 #### Checking stress by machine
 
-The song file marks every stressed syllable, and a script confirms that each one falls on beat 1 or beat 3. On its first run through this process it's normal to find a line where "the" is sitting on a downbeat. You can do the same check with a pencil: underline the words you'd lean on, then count.
+The song file marks every stressed syllable, and a script confirms that each one falls on beat 1 or beat 3. It's an easy way to find a line where "the" is sitting on a downbeat. You can do the same check with a pencil: underline the words you'd lean on, then count.
 
 > **Try It Yourself (15 mins):** Write a third verse for this song that takes place outdoors, in winter, using four stresses per line and no word for a feeling. Then name the rhyme scheme of verse one, and say which type of rhyme "break / case" is.
 
@@ -1349,7 +1349,7 @@ The song has the guide's CC BY-SA 4.0 license. You can perform, record, rearrang
 
 #### What the checks caught, and what they can't
 
-The build script checks that every bar has exactly four beats (after a pickup), every syllable has a note, every marked stress is on beat 1 or 3, every melody note is between D4 and E5, every chord symbol matches its numeral, and the MIDI matches the page. It caught a pickup bar with only seven eighth notes in it, for one.
+The build script checks that every bar has exactly four beats (after a pickup), every syllable has a note, every marked stress is on beat 1 or 3, every melody note is between D4 and E5, every chord symbol matches its numeral, and the MIDI matches the page. It didn't notice missing hyphens and crowded words in an early engraving of the lead sheet. Looking at the page did.
 
 It can't tell you whether the song is any *good*. For that, use the oldest test there is: play it for somebody, watch their face, and notice where they look at their phone.
 
@@ -1544,6 +1544,7 @@ Titles, short phrases, scales, common chord progressions, basic rhythms and "the
 What *is* protected is your original expression: a melody, a lyric, a distinctive combination. There's no "four bars are free" rule and no "change three notes" rule. If you find you've rebuilt somebody's tune, change it properly or ask permission.
 
 **Using other people's work:**
+
 - **Sampling** normally needs permission from both sides, song and master.
 - **Covers** are allowed under a license. For downloads and physical copies in the US, that's a **mechanical license**, which your distributor or a licensing service can help you get. Audio streaming services are covered on the US side by a blanket license. Putting a cover in a **video** is a separate permission (**sync**).
 - **Public domain** songs are free to use, but modern arrangements and recordings of them may not be. On January 1, 2027, works published in 1931 join the US public domain, along with recordings from 1926. Other countries count differently.
@@ -1636,11 +1637,11 @@ Streams pay both a performance and a mechanical royalty, which is why you need b
 
 ```mermaid
 flowchart TD
-  A["Sing it with one instrument"] --> B{"Does it work?"}
+  A["Sing it with one instrument"] --> B["Does it work?"]
   B -->|"Yes"| C["Arrangement problem: remove parts, vary sections"]
-  B -->|"No"| D{"Speak the words. Do they hold up?"}
+  B -->|"No"| D["Speak the words. Do they hold up?"]
   D -->|"No"| E["Lyric problem: idea, images, stress"]
-  D -->|"Yes"| F{"Hum it with no words. Do you remember it?"}
+  D -->|"Yes"| F["Hum it with no words. Do you remember it?"]
   F -->|"No"| G["Melody problem: motif, contour, contrast"]
   F -->|"Yes"| H["Harmony, tempo or key: change one at a time"]
 ```
@@ -1810,8 +1811,8 @@ Flip an interval: numbers add to 9, major swaps with minor, perfect stays perfec
 - **Andalusian cadence:** The descending progression i–♭VII–♭VI–V.
 - **Anticipation:** A note or chord that arrives before its expected beat; a push.
 - **Appoggiatura:** A clashing note on a strong beat that resolves by step; a leaning note.
-- **Arrangement:** Who plays what, when.
 - **Arpeggio:** A chord played one note at a time.
+- **Arrangement:** Who plays what, when.
 - **ASCAP:** A US performing rights organization.
 - **Assonance:** Matching vowels without matching consonants.
 - **Augmented:** An interval one half step wider than major or perfect; also a triad of two major thirds.

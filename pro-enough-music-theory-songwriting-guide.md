@@ -497,3 +497,319 @@ The version here goes to IV in bar 2, a common variation called the **quick chan
 
 > **Try It Yourself (20 mins):** Write an AAB lyric about a minor domestic annoyance: one line, the same line again, then a punch line. Sing it over Example 7. Then: which bars of the twelve are on the IV chord, and what are the notes of G minor pentatonic?
 
+## Part 3: Harmony
+
+### 13. Triads, Sevenths and Chord Symbols
+
+#### The stack
+
+A **chord** is several notes heard as one thing. The basic kind, the **triad**, stacks two thirds: root, third, fifth. (The piano guide covers playing them; here's the working summary.) The two thirds can each be major (4 half steps) or minor (3), which gives four triads:
+
+| Triad | Stack | On C | Sound |
+|---|---|---|---|
+| **Major** | 4 + 3 | C (C–E–G) | Bright, settled |
+| **Minor** | 3 + 4 | Cm (C–E♭–G) | Darker, settled |
+| **Diminished** | 3 + 3 | Cdim (C–E♭–G♭) | Nervous |
+| **Augmented** | 4 + 4 | Caug (C–E–G♯) | Suspended in mid-air |
+
+Add another third and you have a **seventh chord**. Sevenths add color or pull, depending on type:
+
+| Seventh chord | Formula | On C | Job |
+|---|---|---|---|
+| **Major 7** | 1 3 5 7 | Cmaj7 (C–E–G–B) | Soft-focus home |
+| **Dominant 7** | 1 3 5 ♭7 | C7 (C–E–G–B♭) | Pulls down a fifth, or sits there being the blues |
+| **Minor 7** | 1 ♭3 5 ♭7 | Cm7 (C–E♭–G–B♭) | Relaxed minor |
+| **Half-diminished** | 1 ♭3 ♭5 ♭7 | Cm7♭5 (C–E♭–G♭–B♭) | Leads to V in a minor key |
+| **Diminished 7** | 1 ♭3 ♭5 𝄫7 | Cdim7 (C–E♭–G♭–B𝄫) | Silent-movie peril; also a smooth connector |
+
+(𝄫 is a double flat. B𝄫 is the same key as A, spelled that way because a seventh must be some kind of B.)
+
+#### The seven chords in a key
+
+Build a chord on each note of a scale, using only that scale's notes, and you get the key's **diatonic** chords. In any major key the pattern of qualities is always the same:
+
+![Engraved seventh chords on each degree of C major: Cmaj7, Dm7, Em7, Fmaj7, G7, Am7 and B minor 7 flat 5, labeled I maj 7, ii 7, iii 7, IV maj 7, V7, vi 7 and vii half-diminished 7.](figures/mus_sevenths.svg)
+
+*Example 8. The seven sevenths of C major. There's exactly one dominant seventh in there, on V, and that's why it's so good at pointing home. MIDI: `sevenths.mid`*
+
+**Roman numerals** name chords by scale degree: capitals for major, lowercase for minor, ° for diminished. In major that's **I ii iii IV V vi vii°**. In natural minor it's **i ii° III iv v VI VII**, and V is often made major for extra pull. Outside the key's own notes, a flat or sharp in front moves the root: ♭VII in C is a B♭ chord.
+
+Many working musicians, especially in Nashville, write the same thing in plain numbers, with a dash or lowercase "m" for minor: 1 4 5 6-. Same idea, less Latin.
+
+#### Reading symbols without panic
+
+A chord symbol is an ingredients list. Read it left to right: root, quality, extra notes, bass.
+
+- **F♯m7** is root F♯, minor, add the minor seventh.
+- **maj7** and **7** are different chords. "Maj" describes the seventh, not the triad. This is the most common misreading in the business.
+- **C/E** means a C chord with E as the lowest note.
+- **Bracketed or trailing numbers** (♭9, ♯11) are colors to add on top.
+- Different books write the same chord differently: Cmaj7, CM7 and C△7 are one chord. So are Cm7, C-7 and Cmin7.
+
+> **Try It Yourself (15 mins):** Spell these: (a) E♭maj7, (b) F♯m, (c) A7, (d) Bm7♭5. Then list the six major and minor triads of B♭ major using the I ii iii IV V vi pattern. Which one is the vi?
+
+### 14. Color: Suspensions, Added Notes and Extensions
+
+#### Same chord, different clothes
+
+Once the chord's *job* is clear, you can change its *mood* without changing the progression. This is the cheapest upgrade in songwriting: keep your four chords, and change their outfits.
+
+![Engraved chords over a low C and G: C, Csus2, Csus4, Cadd9, Cmaj7, Cmaj9 and C6/9.](figures/mus_colors.svg)
+
+*Example 9. One chord, seven outfits. MIDI: `colors.mid`*
+
+- **Sus chords** replace the third with its neighbor: Csus4 (C–F–G) or Csus2 (C–D–G). No third means neither major nor minor, so they hover. Sus4 traditionally falls back to the plain chord. These days it can also just hang there and look out of the window.
+- **Added notes** keep the third and drop in something extra: Cadd9 (C–E–G–D). It's warm, open and very friendly to guitars.
+- **Extensions** keep stacking thirds past the seventh, to 9, 11 and 13. Cmaj9 (C–E–G–B–D) is lush. Cm9 (C–E♭–G–B♭–D) is the sound of an expensive elevator, in a good way. G13 (G–B–D–F–A–E) is six notes, and nobody plays them all.
+- **Altered dominants** sharpen or flatten those colors: G7♭9 (G–B–D–F–A♭) pulls hard toward a C minor chord.
+
+#### What to leave out
+
+Big symbols don't mean big handfuls. The **third** and **seventh** define a chord, so keep those. The root belongs to the bass player. The plain fifth is the first thing to drop; it adds weight but little information. A three-note voicing of a 13th chord, with the bass covering the root, sounds richer than ten fingers' worth of mud.
+
+#### How much color?
+
+Color is a genre signal. Plain triads say folk, country, punk, hymn. Sevenths and ninths say R&B, jazz, lo-fi, bossa nova. Sus2 and add9 say big-sky pop and worship ballads. None of these is more advanced than the others. A ninth chord in a drinking song is a mistake of tone, not a promotion.
+
+> [!TIP]
+> **The one-note rule.** If you hold a single note, the same pitch, on top of several chords in a row, they turn into interesting colors automatically and the progression feels glued together. Guitarists do it by leaving the top two strings ringing. Try G over the chords C, Am and F: it's the 5th, then the ♭7, then the 9.
+
+> **Try It Yourself (15 mins):** Play a plain C–Am–F–G loop. Then make every chord a seventh. Then make each an add9 or sus2. Write down which version you'd use for a lullaby, which for a breakup and which for a car commercial. On paper: spell Fadd9 and Dm9.
+
+### 15. Inversions, Voicing and Voice Leading
+
+#### Think in voices, not blocks
+
+When you slide a fixed hand shape around, every note jumps in parallel and the harmony sounds like furniture being moved. Now imagine the chord as three or four *singers*. They'd rather not leap. Each looks for the nearest note in the next chord, and stays put if they can. That's **voice leading**, and it's the difference between a progression that plods and the same progression that glides.
+
+![Engraved C, A minor, F, G twice. First in root position with large jumps. Then with the right hand moving by at most a few half steps: E G C, E A C, F A C, D G B.](figures/mus_voices.svg)
+
+*Example 10. The same four chords. In bars 1–2 everything jumps. In bars 3–4, moving from C to Am changes one note. MIDI: `voices.mid`*
+
+The recipe:
+
+1. Find notes the two chords **share**. Keep them in the same voice.
+2. Move everything else to the **nearest** chord tone.
+3. If you can, move the bass the opposite way to the top. **Contrary motion** makes a small band sound bigger.
+
+The song in Part 5 uses a program that does step 2 by brute force: it tries every nearby arrangement of the next chord and picks the one with the least total movement. Your hand can learn to do the same.
+
+#### Inversions change the bass, and the bass changes everything
+
+A chord with its third in the bass is in **first inversion**; with its fifth in the bass, **second inversion**. Up top, inversions are a matter of convenience. In the bass, they're a compositional decision, because listeners hear the lowest note as the chord's foundation.
+
+- **First inversion** (C/E) sounds lighter and less final. It's perfect for *passing through*: C–G/B–Am gives a bass line that walks down C, B, A.
+- **Second inversion** (C/G) is unstable, and traditionally shows up just before a big arrival.
+- **Slash chords with outside notes** (F/G, say) put a foreign bass under a chord. F/G is close to G9sus4 and is a favorite gospel and soft-pop stand-in for V.
+
+#### Spacing
+
+Remember Section 4: close intervals get muddy when they're low. So leave gaps of a fifth or more at the bottom, and keep the thirds and close clusters above roughly the C below middle C. If your mix sounds like a blanket, check the voicings before you reach for an equalizer.
+
+#### The top note is a melody
+
+People hear the highest note of a chord part as a tune, whether you meant one or not. Play your progression, sing only the top notes, and ask whether that line is any good. It's a five-second test that fixes a lot of piano parts.
+
+> **Try It Yourself (15 mins):** Voice-lead G–Em–C–D in the right hand, starting from G–B–D (from low to high). Keep shared notes and move the rest as little as you can. How many notes change between G and Em? Then write a bass line that descends by step under a progression starting C, G/B, Am.
+
+### 16. Home, Away and Tension: Function and Cadences
+
+#### Three jobs
+
+A key has seven chords but only about three *jobs*. This is called **function**, and once you hear it, progressions stop being lists of letters.
+
+```mermaid
+flowchart LR
+  T["HOME (tonic): I, vi, iii"] -->|"leave"| S["AWAY (subdominant): IV, ii"]
+  S -->|"build"| D["TENSION (dominant): V, vii°"]
+  D -->|"resolve"| T
+  S -->|"soft landing"| T
+  T -->|"straight to it"| D
+```
+
+*Figure 7. The basic tour. Most progressions are some path around this loop.*
+
+- **Tonic** chords feel like home. I is the front door. vi and iii each share two notes with I and are more like the porch.
+- **Subdominant** chords feel like travel. IV and ii share two notes and often swap places.
+- **Dominant** chords feel like a question that needs answering. V contains the leading tone, 7, which itches to rise to 1. In V7, the 4 also wants to fall to 3. Between that 4 and 7 is a tritone, and its collapse inward or outward is the engine of tonal harmony.
+
+Because chords with the same job share notes, you can **substitute** within a job. Swap IV for ii, or I for vi, and the story stays the same in slightly different words.
+
+#### Cadences: harmonic punctuation
+
+A **cadence** is how a phrase ends.
+
+![Engraved cadences in C. First: F, G7, C. Second: C, F, C. Third: C, F, G. Fourth: F, G7, A minor.](figures/mus_cadences.svg)
+
+*Example 11. Four endings. MIDI: `cadences.mid`*
+
+| Cadence | Chords | Punctuation | Use it for |
+|---|---|---|---|
+| **Authentic** | V–I | A period. | The end of a chorus or a song |
+| **Plagal** | IV–I | A gentle period; the "amen" of hymns | Warm endings, rock and gospel |
+| **Half** | anything–V | A comma, or a question mark? | The end of a first phrase or a pre-chorus |
+| **Deceptive** | V–vi | A dash — | Dodging an ending so you can go round once more |
+
+Lots of current pop avoids strong cadences entirely. A four-chord loop that never quite lands keeps the energy circling, which suits music built for repeating. The cost is that nothing ever *arrives*, so arrangement and melody have to provide the arrivals. If your chorus feels like it isn't a chorus, check whether anything in it lands.
+
+#### Where the melody ends matters as much
+
+A V–I cadence with the tune landing on 1 is a slammed door. With the tune on 3 or 5, the door's left ajar. Verses usually want the second kind.
+
+> **Try It Yourself (10 mins):** In the key of G, write the chords for an authentic, a plagal, a half and a deceptive cadence, two chords each (use C as the "anything" chord before the half cadence). Then play a four-chord loop you like and find which chord does each job.
+
+### 17. Progressions That Work, and How to Build One
+
+#### The shared toolbox
+
+Chord progressions are common property. The U.S. Copyright Office lists standard progressions among the materials nobody can claim by themselves, along with scales and arpeggios. So take these. Everyone else has.
+
+| Progression | In C | Character |
+|---|---|---|
+| I–IV–V–I | C–F–G–C | Foundational; folk, country, early rock |
+| I–V–vi–IV | C–G–Am–F | The big pop loop; bright and endless |
+| vi–IV–I–V | Am–F–C–G | The same loop, starting in the shade |
+| I–vi–IV–V | C–Am–F–G | Slow-dance nostalgia |
+| ii–V–I | Dm–G–C | The jazz sentence |
+| I–♭VII–IV–I | C–B♭–F–C | Rock swagger, from Mixolydian |
+| i–♭VII–♭VI–V | Cm–B♭–A♭–G | A descending staircase; dramatic. It's known as the Andalusian cadence |
+| I–iii–IV–iv | C–Em–F–Fm | Bittersweet; Section 18 explains the last chord |
+
+The two loops in the middle are one circle entered at different points: I–V–vi–IV in G is G–D–Em–C, and vi–IV–I–V in G is Em–C–G–D. Where you start decides which chord feels like home.
+
+#### Building your own in four decisions
+
+1. **Where does it start?** On I, it's a statement. On vi or IV, it's already in motion.
+2. **Where does it end?** On V, it begs to repeat. On I, it stops. On IV, it floats.
+3. **How fast do chords change?** This is the **harmonic rhythm**, and it's underused. One chord every two bars feels spacious. Two per bar feels busy or urgent. Changing the *rate* between verse and chorus is often more effective than changing the *chords*.
+4. **What does the bass do?** A line that walks by step (use inversions) makes even plain chords feel inevitable.
+
+#### Fitting chords to a melody you already have
+
+This is the skill people most want, and it's mostly a search:
+
+1. Find the key (Section 9).
+2. Mark the notes on strong beats, plus any long ones.
+3. For each, list the chords in the key that contain it. The melody note G in C major is in C (its fifth), Em (its third) and G (its root).
+4. Choose among them by *function*: home at the start, tension before the end, home at the end.
+5. Try the last chord first. Endings limit your choices, which makes them easier.
+6. Sing it over the result. If a bar feels stuck, change *when* the chord moves before you change which chord it is.
+
+> [!NOTE]
+> **Four chords is not a flaw.** A loop is a floor. People don't go to a dance to look at the floor, but they notice if it's missing.
+
+> **Try It Yourself (20 mins):** Take the eight-note tune E–D–C–D–E–E–E– (rest), two notes per bar in C major over four bars. Write two different sets of chords for it, one bright and one shaded, one chord per bar. On paper: what are the chords of I–♭VII–IV–I in D, and of ii–V–I in B♭?
+
+### 18. Borrowed Chords and Secondary Dominants
+
+#### Two ways to leave the key without moving out
+
+Seven chords cover a lot, but the moment that makes listeners look up is often a chord that doesn't belong. The trick is that the good ones *almost* belong. There are two big families.
+
+#### Family one: borrow from the parallel minor
+
+You're in C major. Next door is C *minor*, with the same home and a darker set of chords: Cm, E♭, Fm, Gm, A♭, B♭. Take one, use it for a bar, and go home. This is **modal mixture**, or just "borrowing."
+
+![Engraved borrowed chords in C. First four bars: C, F, F minor, C. Next four: C, A flat, B flat, C.](figures/mus_borrowed.svg)
+
+*Example 12. Two borrowings. Bars 1–4: IV turns to iv. Bars 5–8: ♭VI–♭VII–I. MIDI: `borrowed.mid`*
+
+| Borrowed chord | In C | Effect |
+|---|---|---|
+| **iv** | Fm (F–A♭–C) | One note drops, A to A♭, and the light changes. Tender, regretful, nostalgic |
+| **♭VII** | B♭ (B♭–D–F) | Tough and open; a rock stand-in for V |
+| **♭VI** | A♭ (A♭–C–E♭) | Big and cinematic, especially leading to ♭VII and I |
+| **♭III** | E♭ (E♭–G–B♭) | Bold; blues-rock |
+| **i** | Cm (C–E♭–G) | Sudden cloud |
+
+The move from **IV to iv to I** is probably the best value in all of harmony. Inside it is a line that sinks by half steps: A, A♭, G. If you put that line somewhere audible, such as the top of the chord or the melody itself, it works even better. The song in Part 5 hangs its title on it.
+
+#### Family two: aim at something
+
+A V7 chord points down a fifth to its target. Nothing says the target has to be I. Pick *any* major or minor chord in the key, put its own dominant seventh in front, and it gets a grand entrance. That's a **secondary dominant**, written V7/ii ("five-seven of two") and so on.
+
+![Engraved secondary dominants in C: C, A7, D minor, G7, C, E7, A minor, D7, labeled I, V7 of ii, ii, V7, I, V7 of vi, vi, V7 of V.](figures/mus_secondary.svg)
+
+*Example 13. Each new dominant contains one note from outside C major, and that note leads up by half step into the next chord's root. The last chord is left pointing at G. MIDI: `secondary.mid`*
+
+| Target in C | Its dominant | The outside note |
+|---|---|---|
+| Dm (ii) | A7 (A–C♯–E–G) | C♯, rising to D |
+| Em (iii) | B7 (B–D♯–F♯–A) | D♯, rising to E |
+| F (IV) | C7 (C–E–G–B♭) | B♭, falling to A |
+| G (V) | D7 (D–F♯–A–C) | F♯, rising to G |
+| Am (vi) | E7 (E–G♯–B–D) | G♯, rising to A |
+
+You can chain them: E7–A7–D7–G7–C is a run around the circle of fifths that ragtime and early jazz never got tired of. (In numerals each is the V7 of the next.) B7 brings a second outside note, F♯, along for the ride.
+
+#### Not overdoing it
+
+One surprise per section is a surprise. Five is a mood board. Put your outside chord on the most important word, and keep the bars around it plain so that it shows.
+
+> **Try It Yourself (15 mins):** In the key of G: name the iv chord and its notes, the ♭VII chord, V7/vi and V7/V. Then take your favorite four-chord loop and replace *one* chord with a borrowed one. Try each position before you choose.
+
+### 19. Changing Key
+
+#### Why bother
+
+**Modulation** moves home itself. Done well, it's a change of scene. Done lazily, it's a truck changing gears uphill. Reasons to do it: to lift a final chorus, to give a bridge its own room, or to put verse and chorus in different singing ranges.
+
+#### Four ways across
+
+**1. The direct jump.** Finish a section, start the next one a half or whole step higher. No preparation. The effect is subtle as a brick, and crowds love it. It's gone in and out of fashion; if you use it, commit.
+
+**2. The new dominant.** Play the V7 of the key you're going to, then go. From C up to D: put an A7 in the last bar.
+
+**3. The pivot chord.** Use a chord that lives in both keys, and let it change jobs halfway across.
+
+![Engraved chords C, A minor, D7, G, labeled in the key of G as IV, ii, V7 and I.](figures/mus_pivot.svg)
+
+*Example 14. From C to G. Read in C, the first two chords are I and vi. Read in G, they're IV and ii. The listener doesn't notice crossing the border until D7. MIDI: `pivot.mid`*
+
+**4. The relative swap.** Verse in A minor, chorus in C major (or the reverse). No new notes, so it's hardly a modulation at all, but it's one of the most dependable ways to make a chorus open up.
+
+#### How far is far?
+
+Count steps on the circle of fifths. One step (C to G or F) sounds natural. Three steps, such as C to A or C to E♭, sounds bright or cinematic. Six steps, C to G♭, sounds like a door opening onto a different house.
+
+#### The singer's veto
+
+Check the top note before you fall in love. A song that peaks at a singer's limit in the second chorus can't go up in the third. If you're planning a lift, write the earlier choruses a step lower than feels natural, and save the room.
+
+> **Try It Yourself (15 mins):** Name every major and minor triad shared by C major and G major. Then plan a move from F major to C major using a pivot chord and a dominant seventh, four chords in total. Which key is four steps clockwise from C?
+
+### 20. Harmony by Genre: What People Actually Play
+
+#### Read this as a map of habits
+
+These are tendencies, not borders. Every genre here has thousands of exceptions, and the exceptions are often the famous ones. Use the table to speak each dialect politely, then to borrow across the lines, which is how new genres happen.
+
+| Genre | Typical chords | Typical colors | What carries the song |
+|---|---|---|---|
+| **Folk and singer-songwriter** | I, IV, V, vi | Triads, sus2, add9, ringing open strings | Words and melody |
+| **Country** | I, IV, V, secondary dominants | Triads and dominant 7ths; numbers on the chart | The story and its title |
+| **Blues** | I7, IV7, V7 | Dominant 7ths and 9ths | Voice, phrasing, call and response |
+| **Rock** | I, ♭VII, IV; i, ♭VI, ♭VII | Power chords, sus4 | Riff and energy |
+| **Pop** | Four-chord loops, often starting on vi or IV | Triads, light add9 | Hook, vocal, sound design |
+| **R&B and neo-soul** | ii, V, iii, vi, chromatic passing chords | 9ths, 11ths, 13ths, slash chords | Groove, vocal lines, voicings |
+| **Gospel** | Secondary dominants everywhere, IV–iv, passing diminished chords | Rich extensions, F/G-style slashes | Buildup, reharmonizing as it repeats |
+| **Jazz** | ii–V–I chains through several keys | 7ths as the minimum; altered dominants | Harmony itself, improvisation |
+| **Hip-hop and trap** | One or two minor chords, a loop, sometimes only a bass note | Minor 9ths, bell-like single notes, ♭2 for menace | Drums, bass, voice, space |
+| **House and techno** | Minor-key loops, parallel chord stabs, or one chord | Minor 7ths and 9ths | Groove, texture, slow change |
+| **Bossa nova and samba-derived pop** | ii–V–I, gentle chromatic moves | Major 7ths, 6/9 | Rhythm of the guitar, understated voice |
+| **Film and game cues** | i–♭VI, chords a third apart, drones, Lydian | Open fifths, added notes | Color and pacing |
+
+#### Three small case studies
+
+**The jazz sentence.** Here's ii–V–I with grown-up voicings. Watch how little the right hand moves. One note, or none, changes by more than a step.
+
+![Engraved D minor 9, G13 and C major 9 over bass notes D, G and C. Upper voices move by step or stay.](figures/mus_twofive.svg)
+
+*Example 15. ii–V–I in C. From Dm9 to G13 in the right hand, only C moves, down to B. MIDI: `twofive.mid`*
+
+**Parallel stabs.** Early house producers sampled one minor chord and played it at different pitches. Every note moves in parallel, which is exactly what Section 15 told you to avoid. Here it's the style. The rule was never "parallel is bad"; it was "know what it sounds like."
+
+**One chord, no progression.** Funk, trap and techno can sit on a single chord for minutes. When harmony stands still, rhythm, timbre and arrangement have to do the developing. If you're a chord person, spend an afternoon with a one-chord groove. It's humbling.
+
+> **Try It Yourself (20 mins):** Take I–vi–IV–V in C and dress it three ways: as folk (triads, one bar each), as neo-soul (7ths and 9ths, with one chord arriving early), and as house (loop only the vi and IV as minor 7th and major 7th stabs). Which notes are in the neo-soul versions, Am9 and Fmaj9?
+

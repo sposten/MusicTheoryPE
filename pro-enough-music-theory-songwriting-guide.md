@@ -1,0 +1,499 @@
+# The "Pro Enough" Guide to Music Theory & Songwriting
+
+**By Sam Posten, ProEnough LLC** · [proenough.com](https://proenough.com) · Edition 1.0 (December 2026) · Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+Welcome! This guide is for people who already make some music and would like to know why it works. Maybe you strum six chords and suspect that four of them are the same trick. Maybe you make beats and pick notes by poking keys until one doesn't hurt. Maybe you have a phone full of eight-second voice memos, each titled "new idea," and none of them has ever met a second verse.
+
+Music theory has a reputation as a rulebook, handed down by people in wigs, that tells you what you did wrong. It isn't one. Theory is a set of names for things that already happen in music, plus some good guesses about why listeners react to them. Knowing that a chord is called "the four minor" won't make it sadder. It will let you find it again on Tuesday, in a different key, when the second verse needs it.
+
+You don't need a music degree. You need to be **pro enough**: able to work out what chords fit a tune, know why a chorus lifts or doesn't, fix a line that sings badly, explain your song to a guitarist without humming at them for ten minutes, and finish things. That last one matters most. Theory won't write songs for you, but it's very good at getting you out of bar five.
+
+Here's the plan. **Part 1** covers what theory is, whose theory it is, and what sound itself does. **Part 2** is rhythm, scales and keys. **Part 3** is harmony, from three-note chords to borrowed chords and key changes. **Part 4** turns to melody, bass, groove, form and lyrics. **Part 5** is the running scenario: **one complete original song, written from a blank page**, with the rejected drafts left in. **Part 6** covers writing for real instruments, ear training, co-writing, demos, copyright and money, AI, and a **"My song isn't working, now what?"** playbook. The appendices have a cheat sheet, a glossary, places to learn more, and answers.
+
+You'll get the most from it with an instrument within reach. Any instrument will do, including the free piano app on your phone. If you've never found middle C, start with *The "Pro Enough" Guide to Beginner Piano*, which teaches reading, basic scales and first chords from zero; this guide recaps those quickly and moves on.
+
+*Last updated: December 2026. The latest edition always lives at [proenough.com/guides](https://proenough.com/guides/). Chords don't go out of date. Copyright fees, royalty rates, software versions and AI rules do, and some of them change in January 2027, so check Sections 38 and 39 against the official pages before you act on them.*
+
+---
+
+## Part 1: What Theory Is, and What Sound Does
+
+<style>p:has(> img:only-child) { break-after: avoid; } .mermaid-figure:has(+ p > em:first-child) { break-after: avoid; }</style>
+
+### 1. What Music Theory Is (and the 90-Second History)
+
+#### Description, not law
+
+Think of theory as grammar. Toddlers speak in sentences years before anybody mentions verbs, and nobody ever consulted a grammar book before shouting "ow." Grammar came second, as a description of what speakers were already doing. It's still useful: it helps you fix a sentence that isn't landing, learn a second language and talk to an editor.
+
+Music theory works the same way. People sang for a very long time, then other people noticed patterns and named them. So when a book says "the leading tone resolves up," read it as "in this style, it usually does, and listeners have come to expect it." You're free to disappoint them. It just helps to do it on purpose.
+
+There are three honest uses for theory:
+
+1. **Memory.** "One, five, six, four" is easier to remember than sixteen finger positions, and it works in every key.
+2. **Communication.** "Go to the four chord, but minor" takes two seconds in a rehearsal.
+3. **Getting unstuck.** When the ear runs out of ideas, theory hands you a short list of things worth trying.
+
+And one dishonest use: winning arguments about whether a song is good. Theory can't do that. Plenty of dull music follows every rule, and some songs that people have loved for decades are two chords and a feeling.
+
+#### The 90-second history
+
+**Long ago, everywhere:** people make music. No one asks for a chart.
+
+**Ancient Greece and elsewhere:** thinkers notice that strings with simple length ratios, like 2 to 1 and 3 to 2, sound good together. Tradition credits Pythagoras, though the stories were written down long after him. Scholars in China, India and the Islamic world work on tuning and scales too, with their own systems and their own arguments.
+
+**Around 1025, Italy:** a monk named **Guido of Arezzo** gets tired of singers taking years to memorize chants. He promotes notes written on a staff of lines, and teaches pitch with syllables taken from a hymn: *ut, re, mi, fa, sol, la*. That's where "do re mi" comes from.
+
+**1584, China:** the prince and scholar **Zhu Zaiyu** calculates a scale of twelve equal steps with remarkable precision. In the Low Countries, **Simon Stevin** works on the same problem at around the same time. Section 5 explains why anybody would want that.
+
+**1722, Paris:** the composer **Jean-Philippe Rameau** publishes his *Treatise on Harmony*. It treats a chord as one thing with a root, even when its notes are shuffled into a different order. Most of what you'll learn in Part 3 descends from that idea.
+
+**The 1900s:** Black American musicians build blues, jazz, gospel, R&B and, later, hip-hop. The old European theory describes some of that music and trips over the rest, and new vocabulary grows up in bands and on bandstands rather than in universities. Recording, synthesizers and then the MIDI standard of 1983 let people write music without writing it *down*.
+
+**Now:** a teenager with a laptop can stack a chord in one click and hear it played by an imaginary orchestra. The names are still handy.
+
+> **Try It Yourself (5 mins):** Pick a song you know by heart and describe its chorus to an imaginary bandmate in words, without singing. Say how fast it is, whether it feels bright or dark, whether the melody goes up or down on the title, and whether it sounds finished at the end. Notice where you ran out of words. Those gaps are what the rest of this guide is for.
+
+### 2. Whose Theory Is This?
+
+#### Saying it plainly
+
+This guide teaches **Western tonal theory**: twelve notes to the octave, major and minor keys, chords built in thirds. It comes mainly from European church and concert music, reshaped by a century of mostly Black American popular music. It's the best fit for most songs in English-language pop, rock, country, folk, gospel, R&B and film, which is why it's here.
+
+It is *a* theory of music. It isn't *the* theory of music, and schools have often forgotten to mention that. In 2020 the music theorist Philip Ewell published a widely discussed article, "Music Theory and the White Racial Frame," arguing that the field in the United States had been built around a narrow set of white European composers and presented as if it were universal. People argued loudly about the details. The basic observation is hard to dodge: open a standard textbook and count whose music is in it.
+
+#### Other systems, briefly and respectfully
+
+Each of these takes years to learn. One paragraph can only tell you that the door exists.
+
+- **Raga (India).** A *raga* is a framework for melody and improvisation. It's much more than a scale: two ragas can use the same notes and differ in which notes are emphasized, which phrases are typical, how notes are approached and ornamented, and what mood they carry. North Indian (Hindustani) and South Indian (Carnatic) music organize ragas differently. Rhythm has its own system, *tala*. Harmony in the chord-progression sense isn't the point, and nothing is missing without it.
+- **Maqam (the Arab world, with close relatives in Turkish and Persian music).** A *maqam* sets out a scale along with where melodies begin, rest and travel. Some of its intervals fall between the piano's keys. Modern notation often rounds them to quarter tones, 24 to the octave, but players learn the real tuning by ear, and it varies by region and by maqam.
+- **Gamelan (Indonesia).** These bronze-dominated ensembles use tuning systems such as *sléndro*, with five tones to the octave, and *pélog*, with seven. Instruments are made as a set, and each set has its own tuning. Two gamelans may not match each other, and that's part of their character.
+- **Timeline patterns (West and Central Africa and the diaspora).** A short repeating bell or clave pattern acts as the reference that every other part is heard against. If your idea of rhythm is "which beat of the bar am I on," these traditions will improve it. Section 8 has two examples.
+
+#### What to do with this
+
+If you grew up in one of these traditions, you already have a second musical language, and Western theory is an addition to it, not a correction. If you didn't, listen widely, credit what you learn, and work with people who know a tradition rather than sprinkling its scale on top like seasoning.
+
+> [!NOTE]
+> **"Wrong note" always means "wrong for this style."** A flat third over a major chord is an error in a Bach-style harmony exercise and the entire point of a blues solo.
+
+> **Try It Yourself (15 mins):** Listen to one full performance each of a raga, a maqam-based piece and a gamelan piece, chosen by searching for those words plus "live performance." For each, write one sentence about what repeats and one about what changes. Skip "exotic" as a description; it only says where you're standing.
+
+### 3. How the Music in This Guide Works
+
+#### Reading the examples
+
+There are 23 engraved examples and ten drum grids. Engraved examples are ordinary notation with chord symbols above and, often, Roman numerals below. If you read slowly, that's fine: the chord names and the explanation carry the idea, and you can always listen instead.
+
+#### Listening to them
+
+Every example has a **MIDI file**, a tiny file that tells software which notes to play. They're in the guide's repository, [github.com/sposten/MusicTheoryPE](https://github.com/sposten/MusicTheoryPE), under `code/midi/`, and each caption names its file. Drag one into any of these:
+
+| Tool | What it is | Cost (December 2026) |
+|---|---|---|
+| **MuseScore Studio** 4.7.8 | Notation editor for Windows, Mac and Linux; opens MIDI and shows it as sheet music | Free, open source |
+| **GarageBand** | Apple's beginner-friendly recording studio, for Mac and iPhone/iPad | Free |
+| **REAPER** 7 | Full DAW for Windows, Mac and Linux | 60-day evaluation, then \$60 for personal and small-business use |
+| Any other DAW | Logic, Ableton Live, FL Studio, Cubase, Pro Tools, Studio One and friends all import MIDI | Varies; most have a trial or a lite edition |
+
+A **DAW** (digital audio workstation) is the software people record and arrange in. MIDI playback is stiff and emotionless. Use it to check the notes, not to judge the music.
+
+#### How it was checked, and what wasn't
+
+The music was written as plain text and built with a small Python toolchain that's in the repository under `code/`. It checks that every bar adds up, that the engraved notes match the MIDI file, that each chord on the staff contains the notes its symbol promises, and that each Roman numeral matches its chord. A second script reads this guide's text and checks the chord spellings, scales, intervals and progressions named in it.
+
+**What nobody has done is perform it.** No human has sung or played the examples or the Part 5 song for this edition. A computer can confirm that a chord is spelled correctly. It can't tell you whether the chord gives anyone goosebumps, so that part's your job.
+
+#### Where the tunes come from
+
+Everything is either original to this guide or a traditional tune old enough to be in the **public domain** in the United States:
+
+| Tune | Origin |
+|---|---|
+| "Joy to the World" (opening) | Words by Isaac Watts, 1719. The tune, called "Antioch," was arranged by Lowell Mason in the 1830s |
+| "Drunken Sailor" (opening) | Traditional sailors' work song, described in print by 1841 |
+| "Auld Lang Syne" (opening) | Old Scottish song; Robert Burns's words were printed with this tune in 1799 |
+
+Modern songs get no quotes here, not even a famous riff. You'll be asked to supply your own instead, which teaches more anyway.
+
+> **Try It Yourself (10 mins):** Download one MIDI file from the repository, open it in any app from the table, and change the tempo and the instrument. Then move one note and listen to what breaks. You now have everything you need for the rest of the exercises.
+
+### 4. Pitch, Overtones and Why Some Notes Get Along
+
+#### Pitch is repetition
+
+A sound is air pressure wobbling. If the wobble repeats steadily, you hear a **pitch**, and the number of repeats per second is its **frequency**, in hertz (Hz). The A above middle C is usually set at **440 Hz**, a standard agreed at an international meeting in London in 1939 and later published as ISO 16. Orchestras drift a little higher, and early-music groups often tune a good deal lower. It's a convention, not a law of nature.
+
+Double the frequency and you go up an **octave**. A at 440 and A at 880 are so alike that nearly everyone gives them the same name. Hearing is about *ratios*, not differences: 110 to 220 sounds like the same jump as 440 to 880.
+
+#### One note is a crowd
+
+Pluck a low A string at 110 Hz and it doesn't only wobble at 110. It also vibrates in halves, thirds, quarters and so on, all at once, producing quieter pitches at 220, 330, 440 and up. These are its **partials**, and the ones that fall on whole-number multiples are **harmonics**. The lowest is the **fundamental**. Everything above it is an **overtone**.
+
+![Bar chart of the first ten partials of a low A at 110 hertz. Partials 1, 2, 3, 4, 6, 8 and 9 are filled and fall within 10 cents of piano keys A2, A3, E4, A4, E5, A5 and B5. Partials 5, 7 and 10 are outlined: C sharp is 14 cents flat, G is 31 cents flat, and the higher C sharp is 14 cents flat.](figures/fig_overtones.svg)
+
+*Figure 1. The first ten partials of a low A. The nearest piano key is named under each, with how far off it is in cents (hundredths of a half step).*
+
+Two useful things fall out of this picture:
+
+- **Timbre.** A clarinet and a violin playing the same A have different mixes of partials (and different starts and wobbles). That mix is a big part of why they don't sound alike.
+- **A free chord.** Partials 4, 5 and 6 are A, C♯ and E, near enough. That's an A major chord. Any single low note carries a faint major chord above it, which is one common explanation for why major chords sound so settled. It's part of the story, not all of it: minor chords sound settled too, and people learn what to expect from the music around them.
+
+#### Consonance and roughness
+
+When two notes share many partials, they blend. Take A at 220 Hz and E at 330: the A's partials are 220, 440, 660, 880, 1100, 1320, and the E's are 330, 660, 990, 1320. They meet at 660 and again at 1320. The ratio is 3 to 2, and it sounds smooth.
+
+When partials land *close but not together*, they beat against each other and sound rough. Play two neighboring piano keys down low for a dramatic demonstration. That roughness is physical. Whether you *like* it is cultural, and depends on where it shows up: the same crunch that's a mistake in a lullaby is the best moment in a horror score.
+
+Notice also that low notes get muddy sooner. The same interval played two octaves down has partials crowded closer together, in Hz, where the ear has trouble separating them. That's why good arrangers spread out the bottom and bunch up the top, just like the overtone series does. You'll use this in Section 15.
+
+> **Try It Yourself (5 mins):** On a real piano, silently hold down the A above middle C (press so slowly it makes no sound). Now strike the A one octave *below* it, hard and short, and let go of only that lower key. The upper string is ringing, because it matched one of the lower note's harmonics. On guitar, lightly touch a string over the 12th fret and pluck: that's the second partial on its own. What frequency should you hear over the 12th fret of the 110 Hz A string?
+
+### 5. Tuning and Equal Temperament
+
+#### The problem nobody can solve
+
+Here is an annoying fact about the universe. Tune upward by pure fifths, multiplying by 3/2 each time: C, G, D, A, and on. After twelve fifths you've visited all twelve note names and returned to C, seven octaves up. Or you should have.
+
+$$
+\left(\tfrac{3}{2}\right)^{12} \approx 129.75 \qquad\text{but}\qquad 2^{7} = 128
+$$
+
+You overshot by about 23.5 cents, a quarter of a half step. No stack of pure fifths ever lands exactly on an octave, because no power of 3 is ever a power of 2. Every tuning system is a decision about where to hide the leftover bit.
+
+#### The compromise in your keyboard
+
+**Twelve-tone equal temperament** spreads the error evenly. The octave is split into twelve identical ratios, so each half step multiplies the frequency by
+
+$$
+\sqrt[12]{2} \approx 1.05946
+$$
+
+To find any note, count half steps $n$ from A440:
+
+$$
+f = 440 \times 2^{\,n/12}
+$$
+
+Middle C is nine half steps below, so $440 \times 2^{-9/12} \approx 261.63$ Hz. For fine measurements, each half step is divided into 100 **cents**, so an octave is 1,200.
+
+How good is the compromise? Compare each piano interval with its pure ratio:
+
+![Chart of how far six piano intervals are from pure ratios. Perfect fourth 4 to 3 is 2.0 cents wide and perfect fifth 3 to 2 is 2.0 cents narrow, drawn as short solid lines. Minor third 6 to 5 is 15.6 cents narrow, major third 5 to 4 is 13.7 cents wide, minor sixth 8 to 5 is 13.7 cents narrow and major sixth 5 to 3 is 15.6 cents wide, drawn as long dashed lines.](figures/fig_tuning.svg)
+
+*Figure 2. Fourths and fifths are nearly perfect. Thirds and sixths are noticeably off, and almost everyone is used to it.*
+
+The fifths are superb. The major thirds are about 14 cents too wide. Play A3 and C♯4 together and one pair of partials sits at 1100 and 1108.7 Hz, which makes a shimmer of nearly nine beats per second. You've heard that shimmer your whole life and probably filed it under "piano."
+
+What you get in exchange is freedom: every key is equally good, so you can move a song up two half steps for the singer and nothing changes but the height. In older tunings, some keys were sweet and others were sour.
+
+#### Why a songwriter should care
+
+- **Singers and string players bend toward pure.** A tight vocal group will narrow its major thirds without thinking about it. If you pitch-correct every voice to the exact center of the grid, you can lose some of that blend.
+- **Distortion loves simple ratios.** Overdrive creates new tones from the ones you feed it. A pure-ish fifth stays clean; an equal-tempered third turns to gravel. That's the real reason for the **power chord** (root and fifth, no third).
+- **Guitars are only approximately in tune, everywhere.** Frets are an equal-tempered compromise, and pressing a string bends it slightly. Tune with a tuner, then stop chasing it.
+- **"432 Hz is healing" isn't supported by good evidence.** It's 32 cents lower than 440. Tune there if you like how it sits for your voice.
+
+> **Try It Yourself (10 mins):** With a calculator, find the frequency of the E above middle C (five half steps below A440). Compare it with the pure fifth above A at 220 Hz, which is $220 \times 3/2$. How many beats per second would you hear between the two E's?
+
+### 6. Intervals: The Distance Between Two Notes
+
+#### Why intervals come first
+
+Melodies are intervals in a row. Chords are intervals in a stack. Get comfortable with these and everything later is assembly.
+
+An interval's name has two parts. The **number** counts letter names, including both ends: C to E is C, D, E, so it's some kind of third. The **quality** (major, minor, perfect, augmented, diminished) says exactly how wide it is, in half steps. A **half step** is one piano key or one guitar fret, counting black and white keys alike; a **whole step** is two.
+
+![Engraved half-note intervals above middle C, two per bar: minor second D flat, major second D, minor third E flat, major third E, perfect fourth F, tritone F sharp, perfect fifth G, minor sixth A flat, major sixth A, minor seventh B flat, major seventh B, octave C.](figures/mus_intervals.svg)
+
+*Example 1. The twelve intervals above middle C. MIDI: `intervals.mid`*
+
+| Half steps | Name | Example | One way to describe it |
+|---|---|---|---|
+| 1 | minor second (m2) | C–D♭ | Tense, close, prickly |
+| 2 | major second (M2) | C–D | A plain step |
+| 3 | minor third (m3) | C–E♭ | The dark third |
+| 4 | major third (M3) | C–E | The bright third |
+| 5 | perfect fourth (P4) | C–F | Open, a bit formal |
+| 6 | tritone (A4 or d5) | C–F♯ | Unstable; wants to move |
+| 7 | perfect fifth (P5) | C–G | Solid, hollow |
+| 8 | minor sixth (m6) | C–A♭ | Yearning |
+| 9 | major sixth (M6) | C–A | Warm, wide |
+| 10 | minor seventh (m7) | C–B♭ | Relaxed tension; bluesy |
+| 11 | major seventh (M7) | C–B | Glassy; dreamy or sharp, depending |
+| 12 | octave (P8) | C–C | The same, but more |
+
+Those moods are common associations, not facts. Context beats all of them.
+
+#### Spelling matters more than it should
+
+C to E♭ and C to D♯ are the same two piano keys. The first is a minor third, because C to E is three letters. The second is an *augmented second*, because C to D is two. Notes that share a key but not a name are **enharmonic**. Spelling tells the reader what job a note is doing, the way "there" and "their" do. Your DAW will get it wrong constantly, because it only knows key numbers. If you hand a chart to a human, fix it.
+
+#### Flipping intervals
+
+Turn an interval upside down by moving the bottom note up an octave, and you get its **inversion**. The numbers always add to nine, major swaps with minor, and perfect stays perfect. So C–E (major third) flips to E–C (minor sixth), and C–G (perfect fifth) flips to G–C (perfect fourth). This halves the memorizing: if you know the small intervals, you know the big ones.
+
+> [!TIP]
+> **Learn intervals by *function* as well as by size.** Knowing "that's a perfect fourth" helps in a test. Knowing "that's 5 going up to 1, and it sounds like an announcement" helps in a song. Section 35 has a training plan built around the second kind.
+
+> **Try It Yourself (10 mins):** Name these intervals, going up: (a) D–F, (b) F–B, (c) E♭–G, (d) A–F♯, (e) B–C. Then find a perfect fifth above F♯, and say what D–F becomes when you flip it.
+
+## Part 2: Rhythm, Scales and Keys
+
+### 7. Beat, Meter and the Grid
+
+#### Start here, not with chords
+
+Clap the rhythm of a famous tune with no pitches at all and people will often name it. Play the right pitches in a random rhythm and they usually won't. Rhythm carries more of a song's identity than its notes do, and it's where most home-made songs are weakest, because it's the part people do without thinking.
+
+#### The layers
+
+- The **beat** (or **pulse**) is what your foot does.
+- **Tempo** is how fast it does it, in beats per minute (**BPM**).
+- **Meter** is how beats group: in fours, threes, sixes. One group is a **bar** or **measure**.
+- **Subdivision** is how each beat splits: in two, three or four.
+
+A **time signature** writes down the meter. The top number says how many, the bottom says which note value is being counted.
+
+| Meter | Count it | Feels like |
+|---|---|---|
+| **4/4** | **1** 2 **3** 4 | Almost everything on the radio |
+| **3/4** | **1** 2 3 | A waltz, one big swing per bar |
+| **2/4** | **1** 2 | Marches, polkas, sea songs |
+| **6/8** | **1** 2 3 **4** 5 6 | Two big beats, each split in three: rocking, lilting |
+| **12/8** | **1** 2 3 **4** 5 6 **7** 8 9 **10** 11 12 | Four big beats split in three: slow blues, doo-wop, gospel ballads |
+| **5/4, 7/8** | 3+2, or 2+2+3 | A pleasant limp |
+
+3/4 and 6/8 hold the same amount of music and aren't the same. 3/4 is three beats that split in two. 6/8 is two beats that split in three. Meters whose beats split in two are called **simple**; those whose beats split in three are **compound**.
+
+#### Strong and weak
+
+Within a bar, some positions feel heavier. In 4/4 it goes roughly: beat 1 strongest, then 3, then 2 and 4, then the "ands," then the sixteenths between. Listeners feel this even when no drum marks it, and Sections 22 and 27 both depend on it: important notes and important syllables like strong positions.
+
+Then popular music does something clever. It puts the *loudest drum* on 2 and 4, the weak beats. That's the **backbeat**. The harmony and the kick say "one," the snare says "two," and the argument between them is what makes you move.
+
+#### The grid
+
+Producers see all this as boxes. One bar of 4/4 divided into sixteenths is sixteen boxes, counted "1 e & a, 2 e & a, 3 e & a, 4 e & a." *The "Pro Enough" Guide to Finger Drumming* lives inside this grid and is the place to train your hands on it. Here we only need the arithmetic:
+
+$$
+\text{one beat in milliseconds} = \frac{60{,}000}{\text{BPM}}
+$$
+
+At 120 BPM a beat is 500 ms, an eighth note 250 ms and a sixteenth 125 ms. Set a delay effect to one of those numbers and its echoes land on the grid.
+
+#### Choosing a tempo
+
+Tempo is an emotional decision, and a physical one: singers need time to pronounce words and breathe. When a verse feels breathless or sleepy, the tempo is often the problem, not the melody. Move it by 4 BPM at a time and keep singing.
+
+> [!TIP]
+> **Find the tempo with your body, then read the number.** Sing the chorus while walking around the room. When it feels right, tap along in a metronome app and write the number at the top of the page. Ideas recorded without a tempo have a way of being faster tomorrow.
+
+> **Try It Yourself (5 mins):** (a) How long, in seconds, is an eight-bar section in 4/4 at 92 BPM? (b) How many milliseconds is one sixteenth note at 100 BPM? (c) A song's beats each split into three, and there are two beats per bar. What's the likeliest time signature?
+
+### 8. Syncopation, Swing and Polyrhythm
+
+#### Syncopation: arriving early on purpose
+
+**Syncopation** is putting weight where the listener doesn't expect it, usually just before a strong beat or in the gap between beats. The strong beats don't go away. You feel them, and you feel the accent disagreeing with them.
+
+![Four rhythm strips. Straight: hits on 1, 2, 3 and 4. Off-beats: hits on every and. Pushed: hits on 1, the a of 1, the and of 2, the and of 3 and the e of 4. Swing: straight eighth notes sit halfway between beats, swung ones two thirds of the way.](figures/fig_grid.svg)
+
+*Figure 3. The same bar, four ways. In the swing strip, outlined dots are the off-beats that moved. MIDI: `grid_pulse.mid` plays the first three, four bars each.*
+
+The most useful syncopation in songwriting is the **push** (or **anticipation**): a chord or a sung word lands an eighth note *before* the bar line and holds over it. Take a melody whose title lands on beat 1, move it half a beat earlier, and it stops sounding like a nursery rhyme.
+
+You need something steady for a push to push against. If every part is syncopated, nothing is.
+
+#### Swing: uneven on purpose
+
+In **straight** time, the "and" is exactly halfway between beats. In **swing**, it's late. A common textbook version puts it two thirds of the way through, as if each beat were a triplet with the middle note missing: long-short, long-short. Real players vary. The ratio usually gets closer to even as the tempo goes up, and every drummer has their own.
+
+Many DAWs have a swing knob that slides those off-beats later by a percentage. In most of them 50% means straight and about 66% means full triplet swing. A little, somewhere in the mid-50s, can loosen a stiff loop. Hip-hop and neo-soul producers push individual drums slightly early or late by hand, which is a cousin of swing with worse manners.
+
+#### Polyrhythm: two clocks
+
+A **polyrhythm** is two different even divisions of the same span. The simplest is **three against two**. Count six boxes: one hand hits every second box, the other every third.
+
+![Three rhythm grids. Three against two: high hits on boxes 1, 3 and 5 of six, low hits on 1 and 4. Seven-stroke bell pattern in twelve boxes: strokes on boxes 1, 3, 5, 6, 8, 10 and 12, over four main beats. Son clave across two bars: hits on 1, the and of 2, and 4 of the first bar, then 2 and 3 of the second.](figures/fig_poly.svg)
+
+*Figure 4. Two clocks, and two timelines. MIDI: `grid_three_two.mid`, `grid_bell.mid`, `grid_clave.mid`*
+
+To learn it, say the phrase "not difficult": *not* is both hands, *diff* is the three-hand, *i* is the two-hand, *cult* is the three-hand. In songwriting, a three-note melodic shape repeated over a four-beat bar gives the same delicious slipping feeling. It's all over pop melodies.
+
+The other two strips are **timelines**, the patterns from Section 2 that a whole ensemble listens to. The seven-stroke bell pattern is widespread in West and Central African music and its descendants in the Caribbean. **Son clave** is the backbone of a great deal of Afro-Cuban music. If you write in a clave-based style, the melody and the bass should agree with the clave's direction (three-side then two-side, or the reverse). Ask someone who plays the music whether yours does.
+
+Here's a lovely coincidence. Count the gaps between bell strokes and you get 2-2-1-2-2-2-1. Hold on to that until the next section.
+
+> **Try It Yourself (10 mins):** Tap 3 against 2 on a table until it stops feeling like a math problem. Then take any melody of yours that starts on beat 1 and sing it starting an eighth note early, then an eighth note late. Which boxes (1–12) does the bell pattern leave silent?
+
+### 9. The Major Scale and Keys
+
+#### One recipe
+
+A **scale** is a set of notes in order. The **major scale** is a specific pattern of whole steps (2) and half steps (1): **2-2-1-2-2-2-1**. (There it is.) Start from any note, follow the recipe, use each letter once, and you have that note's major scale.
+
+![Engraved opening of Joy to the World in D major: D, C sharp, B, A, G, F sharp, E, D, with scale degrees 8 down to 1 below the notes.](figures/mus_joy.svg)
+
+*Example 2. The opening of "Joy to the World" is a D major scale coming downstairs. The notes are all there; the rhythm makes it a tune. MIDI: `joy.mid`*
+
+| Major scale | Notes |
+|---|---|
+| C major | C D E F G A B |
+| G major | G A B C D E F♯ |
+| D major | D E F♯ G A B C♯ |
+| A major | A B C♯ D E F♯ G♯ |
+| E major | E F♯ G♯ A B C♯ D♯ |
+| F major | F G A B♭ C D E |
+| B♭ major | B♭ C D E♭ F G A |
+| E♭ major | E♭ F G A♭ B♭ C D |
+
+#### Degrees have personalities
+
+Number the notes 1 to 7 and call them **scale degrees**. The number tells you how a note behaves in any key:
+
+- **1, the tonic:** home. Sounds finished.
+- **3 and 5:** at rest, but less final. Good places to pause.
+- **2 and 6:** easygoing. They lean toward a neighbor.
+- **4:** wants to fall to 3.
+- **7, the leading tone:** wants very much to rise to 1. Stop a melody on it and people will finish it for you, possibly out loud.
+
+This is the most practical idea in Part 2. A melody isn't a row of letters. It's a series of leanings and landings.
+
+#### What a key is
+
+A piece is **in a key** when one note feels like home and the others are heard in relation to it. A key isn't a fence. Songs borrow outside notes constantly and stay in the same key, because home hasn't moved.
+
+To find a song's key by ear, hum along until you find the note you could end on. That's 1. Then sing up the scale from it: if the third step is bright it's major; if it's dark, minor. This works better than reading the first chord, which is quite often not home at all.
+
+#### The circle of fifths
+
+Go up a perfect fifth from any key and you add one sharp (or lose a flat). Keep going and you visit all twelve.
+
+![Circle of fifths. Outer ring clockwise from the top: C, G, D, A, E, B, G flat, D flat, A flat, E flat, B flat, F. Inner ring: relative minors A minor, E minor, B minor and so on. F, C and G are filled circles and D minor, A minor and E minor are outlined boxes, marking the chords of C major.](figures/fig_circle.svg)
+
+*Figure 5. The circle of fifths. Neighbors share all but one note.*
+
+Songwriters use it for two things. First, the six everyday chords of any key sit together in one wedge: for C, that's F, C, G and, just inside, Dm, Am and Em. Rotate the wedge for any other key. Second, keys that are close on the circle share most of their notes, so moving between them is smooth, and keys on opposite sides are as foreign as it gets.
+
+*The "Pro Enough" Guide to Beginner Piano* covers how to read key signatures and gives fingerings; nothing here requires them.
+
+> **Try It Yourself (10 mins):** Write out A♭ major using the recipe, one letter each. Then use the circle to name the six everyday chords in the key of D. Finally, sing any major scale going up and stop on 7. Try to walk away.
+
+### 10. Minor, Three Ways
+
+#### Same notes, different home
+
+Take the notes of C major and treat A as home: A B C D E F G. That's **A natural minor**, the **relative minor** of C major. Every major key has one, on its sixth degree. Same notes, new center of gravity.
+
+Now compare A minor with A *major*. They share a home but not a mood, and three notes are lower: 3, 6 and 7. These are **parallel** keys. Relative keys share notes; parallel keys share a tonic. Section 18 gets a whole toolbox out of that second relationship.
+
+#### Why there's more than one
+
+Natural minor has a gap in its armor. Its seventh degree sits a whole step below home, so it doesn't pull upward very hard. Composers wanted that pull, so they raised it.
+
+![Engraved A minor scales, three bars. Natural: A B C D E F G A. Harmonic: the G becomes G sharp. Melodic: the F becomes F sharp and the G becomes G sharp.](figures/mus_minors.svg)
+
+*Example 3. Natural, harmonic and melodic minor on A. MIDI: `minors.mid`*
+
+| Minor scale | Notes | What it's for |
+|---|---|---|
+| A natural minor | A B C D E F G | The default in rock, folk and pop |
+| A harmonic minor | A B C D E F G♯ | Gives you a major V chord (E or E7) that pulls home hard |
+| A melodic minor | A B C D E F♯ G♯ | Smooths out the climb to home in a melody; also a jazz favorite |
+
+Between F and G♯ in the harmonic version there's a gap of three half steps, which has a strong flavor of its own. Melodic minor raises F to F♯ to fill it in. Traditional practice uses the raised notes going up and the natural ones coming down. Jazz players use the raised version in both directions and don't apologize.
+
+In practice you rarely "choose a scale." You write in minor, and when you want a strong pull to home, you sharpen the 7 for that chord. The rest of the time you leave it alone.
+
+#### Is minor sad?
+
+In Western music minor is often used for sadness, and also for anger, mystery, cool, menace and a very good time at a wedding. Tempo and rhythm outvote it. A fast minor dance tune isn't sad, and a slow major ballad can take your legs out. Pick minor for *weight*, then let the groove say what kind.
+
+> **Try It Yourself (10 mins):** Write E natural minor and E harmonic minor. Then take any four-bar major melody of yours and lower every 3, 6 and 7 by a half step. What's the relative minor of G major?
+
+### 11. Modes: Seven Moods from One Set of Notes
+
+#### The idea, without the mystique
+
+Modes scare people because they're usually taught as "the C scale starting on D," which is true and useless. A better way: a **mode** is a major or minor scale with one note changed, and that one note is the whole flavor.
+
+| Mode | Think of it as | Notes from C | The flavor note |
+|---|---|---|---|
+| **Lydian** | major with a raised 4 | C Lydian: C D E F♯ G A B | ♯4: floating, wide-eyed |
+| **Ionian** | plain major | C Ionian: C D E F G A B | none |
+| **Mixolydian** | major with a lowered 7 | C Mixolydian: C D E F G A B♭ | ♭7: easygoing, rock, fiddle tunes |
+| **Dorian** | minor with a raised 6 | C Dorian: C D E♭ F G A B♭ | natural 6: cool, minor without the gloom |
+| **Aeolian** | plain natural minor | C Aeolian: C D E♭ F G A♭ B♭ | none |
+| **Phrygian** | minor with a lowered 2 | C Phrygian: C D♭ E♭ F G A♭ B♭ | ♭2: dark, tense |
+| **Locrian** | minor with lowered 2 and 5 | C Locrian: C D♭ E♭ F G♭ A♭ B♭ | ♭5: barely stands up |
+
+![Chart of nine scales across twelve half steps. Lydian has one altered note, sharp 4. Major has none. Mixolydian lowers 7. Dorian lowers 3 and 7. Natural minor lowers 3, 6 and 7. Phrygian lowers 2, 3, 6 and 7. Below them: major pentatonic uses 1, 2, 3, 5, 6; minor pentatonic uses 1, flat 3, 4, 5, flat 7; minor blues adds flat 5.](figures/fig_ladders.svg)
+
+*Figure 6. Reading down the first six rows, one note drops at each step, and the mood darkens with it.*
+
+Here's one little tune put through four of them. The left hand never moves. Listen to how much two or three notes can do.
+
+![Engraved two-bar tune over a C and G drone, four times: in Ionian with E and B natural, Mixolydian with B flat, Dorian with E flat and B flat, and Aeolian with E flat, A flat and B flat.](figures/mus_modes.svg)
+
+*Example 4. One tune, four modes. MIDI: `modes.mid`*
+
+And here's Dorian out in the wild. The tune is in D minor, but bar 6 has a B natural where plain D minor would have B♭. That one note keeps it from moping, which is useful when you're hauling rope.
+
+![Engraved opening of Drunken Sailor in D Dorian, eight bars of 2/4, over D minor and C chords, with a B natural in bar 6.](figures/mus_sailor.svg)
+
+*Example 5. "Drunken Sailor," traditional. Two chords, i and ♭VII, do the whole job. MIDI: `sailor.mid`*
+
+#### How to actually write in one
+
+1. **Pin down home.** Repeat the tonic in the bass, or the tune will slide back to its relative major.
+2. **Use the flavor note early,** in the melody or a chord. C Dorian without an A natural is only C minor.
+3. **Keep the chords few.** Modal songs often rock between two. Dorian likes i–IV. Mixolydian likes I–♭VII–IV. Lydian likes I–II. Phrygian likes i–♭II.
+
+In the same key signature, D Dorian, G Mixolydian and A Aeolian all use the white keys. What separates them is which note you treat as home, and that's decided by bass, repetition and phrase endings, not by the notes on the page.
+
+> **Try It Yourself (15 mins):** Loop a low D. Improvise over it with white keys only for a minute (D Dorian). Then change every B to B♭ (D Aeolian). Describe the difference in one word. On paper: write G Mixolydian, and name the mode with these notes and home on F: F G A B C D E.
+
+### 12. Pentatonics and the Blues
+
+#### Five notes that behave
+
+Take the major scale and remove 4 and 7, the two notes with the strongest itch. What's left is the **major pentatonic**: 1, 2, 3, 5, 6. There are no half steps in it at all, so almost any order sounds reasonable over almost any chord in the key. Versions of five-note scales turn up in traditions all over the world.
+
+![Engraved opening of Auld Lang Syne in F major with words. The melody uses only C, D, F, G and A, over chords F, D minor, G minor, C7, F, F7 and B flat.](figures/mus_auld.svg)
+
+*Example 6. "Auld Lang Syne": five notes, 1-2-3-5-6 of F, sung by millions of people who'd tell you they can't sing. That isn't an accident. MIDI: `auld.mid`*
+
+| Pentatonic and blues scales | Notes |
+|---|---|
+| C major pentatonic | C D E G A |
+| A minor pentatonic | A C D E G |
+| C minor pentatonic | C E♭ F G B♭ |
+| C minor blues | C E♭ F G♭ G B♭ |
+| C major blues | C D E♭ E G A |
+
+C major pentatonic and A minor pentatonic are the same five notes with different homes, just as with full scales. For singable hooks, pentatonic is the first thing to try. It also travels well: it's hard to hum a tune wrong when the hard notes aren't in it.
+
+#### The blues bends the rules
+
+The **blues** is a Black American tradition that grew in the South after slavery out of work songs, field hollers, spirituals and ballads. A great deal of popular music since then rests on it. Two of its habits confuse textbooks:
+
+**Blue notes.** The third, seventh and sometimes fifth are sung or bent somewhere *between* major and minor. A piano can't play the exact pitch, so it fakes one by hitting both or sliding. The "minor blues scale" is a keyboard-shaped approximation of something singers do more subtly.
+
+**Minor melody over major chords.** Classical training calls E♭ over a C major chord a clash. In blues it's the sound itself.
+
+**Dominant sevenths that don't resolve.** In European-style harmony a chord like C7 is a pointing finger. In blues it's a chair. All three main chords are dominant sevenths and nobody's in a hurry.
+
+#### Twelve bars
+
+The most common blues form is twelve bars long, in three lines of four. The first line says something. The second says it again over a new chord. The third answers. That's the traditional lyric shape too: **AAB**.
+
+![Engraved twelve-bar blues in C. Chords: C7, F7, C7, C7, F7, F7, C7, C7, G7, F7, C7, G7. The melody states a phrase, repeats it over F7, then answers it.](figures/mus_blues.svg)
+
+*Example 7. "Kitchen Light Blues," original. The right hand uses the C minor blues family over major-type chords. The MIDI swings the eighth notes. MIDI: `blues.mid`*
+
+The version here goes to IV in bar 2, a common variation called the **quick change**; plenty of blues stay on I for all four bars. The V chord in bar 12 is the **turnaround**, which throws you back to the top. Notice the holes in the melody, bars 4 and 8. That's where the guitar answers the singer. **Call and response** needs somebody to stop talking.
+
+> **Try It Yourself (20 mins):** Write an AAB lyric about a minor domestic annoyance: one line, the same line again, then a punch line. Sing it over Example 7. Then: which bars of the twelve are on the IV chord, and what are the notes of G minor pentatonic?
+

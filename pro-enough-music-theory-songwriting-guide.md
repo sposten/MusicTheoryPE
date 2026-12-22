@@ -1134,7 +1134,7 @@ Good. That second half also hands Alex a structure: **verses list what changed; 
 | "Come Home" | Clear, and vague. Could be any song |
 | "Your Old Room" | A place, not an idea |
 | "Spare Key" | Nice object, but the lock is the better story |
-| **"Never Changed the Lock"** | The idea in four words. Six syllables, with stresses on NEV, CHANGED and LOCK |
+| **"Never Changed the Lock"** | The idea in four words. Five syllables, with stresses on NEV, CHANGED and LOCK |
 
 Titles can't be copyrighted, and other songs may well share this one. A quick search is still worth doing, so you aren't confused with somebody famous.
 
@@ -1177,7 +1177,7 @@ First idea: G–D–Em–C, the I–V–vi–IV loop, all the way through. It wo
 
 So Alex gives each section its own direction, using the bass line:
 
-- **Verse:** G, D/F♯, Em, C. Same chords as the loop, but with F♯ in the bass, the line *walks down*: G, F♯, E, then drops to C. Falling suits a list of things that are gone.
+- **Verse:** G, D/F♯, Em, C. Same chords as the loop, but with F♯ in the bass, the line *walks down*: G, F♯, E, before settling on C. Falling suits a list of things that are gone.
 - **Pre-chorus:** Am, G/B, C, D. Now the bass *climbs* one step per bar: A, B, C, D. It ends on V, a half cadence, leaning forward.
 - **Chorus:** starts on C, the IV chord. The verse began at home on G; the chorus begins already in the air.
 
@@ -1243,7 +1243,7 @@ Back to the list. Each line gets one changed thing, four stresses, and small wor
 > The **couch** you **hat**ed went **out** in the **rain,**
 > and the **dog** next **door** doesn't **bark** at the **train.**
 
-No feelings are mentioned. The speaker is giving a cheerful maintenance report, and what leaks out is that they've been keeping track of everything the other person missed. The tune starts each line on B, the third of the chord, and falls. Every line sinks a bit, like the bass.
+No feelings are mentioned. The speaker is giving a cheerful maintenance report, and what leaks out is that they've been keeping track of everything the other person missed. The tune starts each line on B, near the top of the verse's range, and falls. Every line sinks a bit, like the bass.
 
 #### The pre-chorus, and a cliché caught
 
@@ -1300,9 +1300,9 @@ Instead, start with the *fullest* moment, the final chorus. Then remove things w
 |---|---|---|---|
 | Intro | 4 | Piano and picked guitar | – |
 | Verse 1 | 8 | Voice | – |
-| Pre-chorus 1 | 4 | Bass, kick, shaker | – |
-| Chorus 1 | 8 | Snare on 2 and 4, pad, piano on every beat | – |
-| Verse 2 | 8 | (Keeps the bass and shaker) | Pad, snare |
+| Pre-chorus 1 | 4 | Bass, and the groove from Figure 12 | – |
+| Chorus 1 | 8 | Pad, piano on every beat, full snare | Rim click |
+| Verse 2 | 8 | Keeps the bass and groove; rim click returns | Pad, snare |
 | Pre-chorus 2, chorus 2 | 12 | As before | – |
 | Bridge | 8 | – | Everything but voice and piano |
 | Chorus 3, first half | 4 | – | Still only voice and piano |
@@ -1314,7 +1314,7 @@ That's 64 bars, which at 92 BPM comes to 2 minutes 47 seconds.
 #### Choices worth stealing
 
 - **The last chorus starts small.** After a quiet bridge, the usual move is to explode at once. Holding back for four bars, on "come home late, come home loud," makes the words sound nearly private. The band comes in on "I changed every color."
-- **Verse two isn't verse one.** Something new has to stay from the chorus (here, bass and shaker) or the song feels as if it reset.
+- **Verse two isn't verse one.** Something new has to stay from the chorus (here, bass and drums) or the song feels as if it reset.
 - **Dynamics come from the number of parts and how they play,** not only from volume. Longer notes, higher register and more notes all read as "bigger." A mastering plug-in can't add a crescendo you didn't write.
 - **One part moves at a time.** While the voice is busy, the guitar keeps a simple picking pattern. When the voice holds a long note, that's the slot for a fill.
 
@@ -1354,4 +1354,330 @@ The build script checks that every bar has exactly four beats (after a pickup), 
 It can't tell you whether the song is any *good*. For that, use the oldest test there is: play it for somebody, watch their face, and notice where they look at their phone.
 
 > **Try It Yourself (30 mins):** Learn the chorus on any instrument, or sing it with the MIDI file. Change one thing you'd have done differently, and write down why. Then transpose the chorus chords (C, D, G, Em, C, D, Cm, G) into the key of D.
+
+## Part 6: Out in the Real World
+
+### 34. Writing for Guitar, Keys, Voice and the Grid
+
+#### Your instrument writes half the song
+
+Everything you write is shaped by where your hands fall. Piano players write songs in C and F with wide chords. Guitarists write in G, D, E and A with ringing open strings. Producers write four-bar loops because that's what the screen shows. None of that is bad, but knowing your tool's habits lets you borrow someone else's.
+
+![Range chart. Soprano C4 to A5, alto G3 to D5, tenor C3 to G4, bass voice E2 to C4, group singalong A3 to D5, the Part 5 song D4 to E5, guitar E2 to E5 up to the 12th fret, four-string bass E1 to G3 to the 12th fret, piano A0 to C8.](figures/fig_ranges.svg)
+
+*Figure 14. Sounding ranges, approximately. Choir ranges are the traditional written ones; real people vary a lot.*
+
+#### Voice
+
+- **Find the singer's range first.** Have them sing down to the lowest comfortable note and up to the highest they could do twice. Then put most of the melody in the middle and visit the edges on purpose.
+- **Loud and high go together** for most untrained singers, as do low and quiet. Don't write the intimate whisper on the top note.
+- **Breathing spots** go every two to four bars. Sing it standing up, twice in a row, and see where you run out.
+- For a **crowd**, keep it near an octave and mostly stepwise.
+
+#### Guitar
+
+- **Open chords ring.** G, D, Em, C, A, E, Am and Dm shapes use open strings; a **capo** lets you keep those shapes in any key. With a capo at fret 3, the shapes G–D–Em–C sound as B♭–F–Gm–E♭. Write down both on the chart, and say which is which.
+- **A guitar can't play every keyboard voicing.** Six strings, four fingers. Close clusters are hard; wide, open voicings are easy. Send a guitarist a chord symbol, not a stack of notes.
+- Guitar music is written an octave higher than it sounds. So is bass.
+
+#### Keys
+
+- **Right hand: voices. Left hand: bass and rhythm.** If there's a bass player, move your left hand up or give it a rest.
+- Pads and organ hold notes with no effort, so plan where they *stop*. A pad that never breathes turns into fog.
+
+#### The grid
+
+- **Vary the loop on purpose.** A common rhythm of change: something small every 4 bars, something noticeable every 8, a new section at 16.
+- **Print the chords into the track name or a marker.** "Loop_final_3" won't tell you anything in March.
+- **Play it in, even badly.** One take recorded from a keyboard and then lightly tidied usually beats an hour of mouse clicks.
+- **Use the scale lock or chord tools if your DAW has them,** and use them as a sketchpad. The notes *outside* the lock are where Section 18 lives, so learn to switch it off.
+
+#### Swapping instruments to get unstuck
+
+Move an unfinished song to an instrument you play badly. Your hands lose their habits, and you're forced to choose notes by ear. A one-finger keyboard version of a guitar song often reveals the real melody, or the fact that there isn't one yet.
+
+> **Try It Yourself (20 mins):** Find your own singing range, lowest and highest comfortable notes, using a tuner app. Then transpose one song so its top note sits a whole step below your ceiling. On paper: a guitarist with a capo at fret 2 plays the shapes D–A–Bm–G. Which chords does the audience hear?
+
+### 35. Training Your Ear: A Plan That Fits a Commute
+
+#### The skill underneath all the others
+
+Ear training sounds like homework for conservatory students. For a songwriter it's simpler: it shortens the distance between what you imagine and what you can play. It's slow, it's cumulative, and ten minutes a day does far more than an hour on Sunday.
+
+#### Learn degrees, not only distances
+
+Many apps drill intervals: is that a fourth or a fifth? Fine as a warm-up. But in real music you hear notes *in relation to home*. So make **scale degrees** the main dish: play a chord or two to establish the key, then a note, and ask "which number is that?" You can do it with a piano app and honesty.
+
+#### Eight weeks
+
+| Week | Ten minutes a day | You've got it when |
+|---|---|---|
+| **1** | Find home. Play any song, hum the note it could end on, check it on an instrument | Right 8 times in 10 |
+| **2** | Degrees 1, 3, 5 over a C chord. Sing them, then recognize them | You can sing any of the three on request |
+| **3** | Add 2 and 7, the neighbors of home | You feel 7 pulling up |
+| **4** | Add 4 and 6. Work out simple tunes you know by number | "Joy to the World" writes itself: 8 7 6 5 4 3 2 1 |
+| **5** | Major or minor? Then the bass: sing *only* the lowest note of songs | You can hum a bass line on first listen |
+| **6** | I, IV and V by ear. Follow the bass and test your guess | A three-chord song takes under five minutes |
+| **7** | Add vi, then ii. Listen for loops | You can name the loop before the second chorus |
+| **8** | Transcribe eight bars: melody, chords, rhythm | You wrote it down without looking it up |
+
+#### Three habits that do the most
+
+- **Sing what you play and play what you sing.** Even quietly. Even badly. Singing is how you find out whether you really heard it.
+- **Transcribe something short every week.** A two-bar bass line counts. Slow the audio down if you have to. Working it out is the exercise; looking up the chords gives you the answer and skips the benefit.
+- **Listen to one part all the way through.** Bass on Monday, backing vocals on Tuesday, hi-hat on Wednesday. It's like getting six songs for the price of one.
+
+Rhythm needs ears too: tap a rhythm you hear, then write it on a sixteen-box grid.
+
+> [!CAUTION]
+> **Protect the equipment.** Long, loud headphone sessions can permanently damage your hearing. Turn it down, take breaks, and wear earplugs at rehearsals and gigs. If your ears ring afterward, it was too loud. *The "Pro Enough" Guide to Recording, Mixing & Spatial Audio* covers safe levels in detail.
+
+> **Try It Yourself (10 mins, daily):** Do week 1's exercise today with five songs. Then work out the scale degrees of the first line of a nursery rhyme by singing up from home. In "Auld Lang Syne" (Example 6, F major), which scale degree is the very first note?
+
+### 36. Co-Writing and Getting Unstuck
+
+#### Writing with other people
+
+A lot of commercial songwriting is done in rooms of two, three or four. It's faster, less lonely, and you can't hide from a bad line when someone's looking at you. It takes manners:
+
+1. **Agree on splits before you leave,** in writing. An equal split among everyone in the room is a common default precisely because it avoids counting lines. Section 38 has a form.
+2. **Bring something:** a title, a groove, a list of three ideas. Don't bring a finished song and call it co-writing.
+3. **"Yes, and" for the first hour.** Say the bad idea out loud; it's often next door to the good one. Save editing for later.
+4. **Critique the line, not the person.** "I got lost at 'nevertheless'" is useful. "That's weak" isn't.
+5. **Record everything on a phone,** with everyone's knowledge. The best version was always eleven minutes ago.
+6. **Roles help.** One person drives the track, one guards the lyric, one keeps singing nonsense until it's a melody.
+
+Working remotely? Send stems at an agreed tempo and key, put both in the file name, and nominate one person to hold the current version.
+
+#### When nothing comes
+
+"Writer's block" is a pile of different problems wearing one coat. Work out which you have.
+
+| What it feels like | What it usually is | Try |
+|---|---|---|
+| "I have no ideas" | Nothing going in | Read, walk, eavesdrop, learn someone else's song. Keep a title list all week |
+| "Everything I write is bad" | Editing while drafting | Set a timer, write a deliberately terrible song, finish it |
+| "I can't get past verse one" | The idea isn't clear | Do the "about ___ / wants to say ___" sentence again |
+| "It all sounds the same" | Habit | New instrument, new tempo, a mode you've never used, no I chord |
+| "I have 200 fragments" | Fear of finishing | Pick one by dice. Deadline Friday. No new ideas until then |
+| "I don't care about any of it" | You're tired | Rest. This one isn't a technique problem |
+
+#### Constraints beat freedom
+
+A blank page is hard because everything's possible. So shrink it. Try these: two chords only. Every line starts with the same word. The title is something you overheard. No word longer than two syllables. Write it from the dog's point of view. Finish in 30 minutes, whatever happens.
+
+Finishing is its own skill, and you only learn it by finishing. Ten complete mediocre songs will teach you more than one perfect verse polished for a year.
+
+> **Try It Yourself (45 mins):** Roll a die for each: key (1 C, 2 G, 3 D, 4 Am, 5 Em, 6 F), tempo (70, 84, 96, 108, 120, 140), and first word of the song (rain, Tuesday, kitchen, almost, mother, seven). Write one verse and one chorus in 40 minutes. Record it on your phone, however rough. Stop.
+
+### 37. From Song to Demo
+
+#### What a demo is for
+
+A **demo** shows the song to someone: a bandmate, a producer, a publisher, future you. It needs a clear vocal, the right chords, a tempo and a feeling. It doesn't need to be finished. Hours spent choosing a snare are often hours spent avoiding verse two.
+
+#### Three levels
+
+1. **The voice memo (5 minutes).** One take, one instrument, no stopping. Say the title, date, key and tempo at the start. Every song should have one, because it captures a feel that later versions lose.
+2. **The working demo (an afternoon).** Click track or drum loop, a guide instrument, a decent vocal, bass, maybe a harmony. This is where you find out that the second verse is too long.
+3. **The full production.** That's another craft, covered in *The "Pro Enough" Guide to Recording, Mixing & Spatial Audio*.
+
+#### An afternoon workflow
+
+1. Set tempo and key in the DAW. Drop in markers for each section of your form.
+2. Program eight bars of simple groove and copy it across the whole song. Ugly is fine.
+3. Record one guide instrument all the way through.
+4. Record the vocal all the way through, three times. Don't stop to fix things.
+5. Add bass. Then listen, once, **away from the screen**, and write notes on paper.
+6. Fix the *song* first: cut bars, change words, move the chorus earlier.
+7. Mute things until the verse is smaller than the chorus.
+8. Balance the levels so every word can be understood. Export. Stop.
+
+#### Naming and keeping
+
+Use names like `never-changed-the-lock_G_92bpm_v03_2026-12-22.wav`. Keep the voice memo, the lyric sheet with its crossings-out, and the project file together in one folder, and back it up somewhere else. Those drafts are also decent evidence of who wrote what and when.
+
+#### Getting useful feedback
+
+Ask specific questions: "Where did your attention wander?" "What was it about?" "Sing me the hook." Ask people who listen to that kind of music. Notice patterns: one person's dislike is taste, and three people stumbling at the same bar is a bug.
+
+> [!TIP]
+> **The car test, the kitchen test and the day-later test.** Listen on small speakers, from another room, then tomorrow. If you can still follow the words and the title from the next room, the demo's doing its job.
+
+> **Try It Yourself (one afternoon):** Take one finished lyric and tune to level 2 with a hard stop after three hours. Then write down the first thing you'd change about the *song*, not the sound.
+
+### 38. Copyright, Splits and Getting Paid
+
+> [!IMPORTANT]
+> **This isn't legal advice.** It's a plain-English map of the United States system as of December 2026, using official sources where possible. Rules differ elsewhere, fees change, and real disputes or contracts need a lawyer who does music. Many cities have volunteer lawyers' groups for artists.
+
+#### Two copyrights in every recording
+
+This is the idea that makes the rest make sense.
+
+- The **musical work** (the "composition" or "song"): melody, harmony, lyrics. Owned at first by the **songwriters**.
+- The **sound recording** (the "master"): one particular captured performance. Owned at first by whoever made it, often passed to a label.
+
+One song can have a hundred recordings. If you write and record your own, you start with both.
+
+#### When protection begins, and what registering adds
+
+In the US, copyright exists **the moment you fix the song** in some form: written down or recorded. You don't have to publish it, register it or add a ©. For a new song by named individuals it generally lasts for the life of the last surviving author plus 70 years.
+
+Registration with the **U.S. Copyright Office** is optional, and it buys real things. For a US work you need it before you can sue. And to be eligible for statutory damages and attorney's fees, you generally have to register before the infringement starts, or within **three months** of first publication. Mailing yourself a copy, the "poor man's copyright," is not a substitute; the Copyright Office says so outright.
+
+**Fees go up on January 5, 2027:**
+
+| Online application | Through January 4, 2027 | From January 5, 2027 |
+|---|---|---|
+| One work, one author who's also the owner, not made for hire | \$45 | \$55 |
+| Standard application (co-writes, most other cases) | \$65 | \$85 |
+| Group of unpublished works | \$85 | \$130 |
+| Group of musical works on one album | \$65 | \$85 |
+
+The group options have conditions on authorship and how many works you can include, so read the instructions first. They can bring the cost per song down a lot.
+
+#### What isn't protected
+
+Titles, short phrases, scales, common chord progressions, basic rhythms and "the vibe" as an idea aren't owned by anyone. In November 2024 a federal appeals court (*Structured Asset Sales v. Sheeran*, Second Circuit) rejected a claim built on a chord progression combined with its syncopated rhythm, treating them as building blocks that no one songwriter can monopolize. The Supreme Court declined to take the case in June 2025.
+
+What *is* protected is your original expression: a melody, a lyric, a distinctive combination. There's no "four bars are free" rule and no "change three notes" rule. If you find you've rebuilt somebody's tune, change it properly or ask permission.
+
+**Using other people's work:**
+- **Sampling** normally needs permission from both sides, song and master.
+- **Covers** are allowed under a license. For downloads and physical copies in the US, that's a **mechanical license**, which your distributor or a licensing service can help you get. Audio streaming services are covered on the US side by a blanket license. Putting a cover in a **video** is a separate permission (**sync**).
+- **Public domain** songs are free to use, but modern arrangements and recordings of them may not be. On January 1, 2027, works published in 1931 join the US public domain, along with recordings from 1926. Other countries count differently.
+
+#### Splits
+
+If two people write a song together intending one song, US law's default is that they own it jointly and **equally**, however unequal the work was, unless they agree otherwise. Any co-owner can generally license it non-exclusively, and owes the others their share of the money. If that isn't what you want, write it down.
+
+Fill in a **split sheet** the same day:
+
+| Split sheet | |
+|---|---|
+| Song title and date | |
+| Writer 1: legal name, share %, PRO and IPI number, publisher | |
+| Writer 2: legal name, share %, PRO and IPI number, publisher | |
+| Shares add up to 100%? | |
+| Samples or outside material used? | |
+| AI tools used, and for what? | |
+| Signatures of everyone in the room | |
+
+Songwriters split the *composition*. Producers and performers may also get a share of the *master*, under a separate deal. Say which one you're talking about.
+
+#### Where money comes from
+
+```mermaid
+flowchart TD
+  U["Your song gets used"] --> P["Played in public: radio, venues, TV, streams"]
+  U --> M["Copied: streams, downloads, vinyl, CDs"]
+  U --> S["Put in a film, ad or game"]
+  U --> D["Your RECORDING on internet or satellite radio"]
+  P --> PRO["PRO: ASCAP, BMI and others"]
+  M --> MLC["Streams and downloads: The MLC. Physical: the label"]
+  S --> SY["Direct negotiation: sync fee"]
+  D --> SX["SoundExchange"]
+```
+
+*Figure 15. Four streams of US royalties. The first three pay for the song; the last pays for the recording.*
+
+- **Performance royalties** are collected by a **PRO** (performing rights organization). In the US you pick one as a writer. **ASCAP** and **BMI** are the big two that take new members in general; **SESAC** and **GMR** are smaller and selective. As of this writing ASCAP is free for writers, with a \$50 fee for joining as a publisher alone. Check BMI's site for its current terms.
+- **Mechanical royalties** from US streams and downloads through digital services go through **The MLC** (Mechanical Licensing Collective), which is free to join. If you have no publisher or administrator, **nobody does this for you**, and your PRO doesn't cover it. This is the one people miss.
+- For downloads and physical copies, the government-set rate is 13.1 cents per copy in 2026 and **13.6 cents in 2027** for a song up to five minutes long, with a per-minute rate for longer ones.
+- **SoundExchange** collects for *recordings* on non-interactive digital radio: 50% to the owner of the recording, 45% to the featured artist, 5% to session players and singers. Registering is free.
+- **Sync** is negotiated each time. There's no set rate.
+
+Streams pay both a performance and a mechanical royalty, which is why you need both a PRO and The MLC. If you live outside the US, your national society may handle several of these together.
+
+#### A sensible order for a first release
+
+1. Split sheet signed.
+2. Join a PRO. Join The MLC, if you're self-published. Register with SoundExchange if you own or feature on the recording.
+3. Register the copyright, before release or within three months of it.
+4. Choose a distributor for the recording. Get an **ISRC** (a code for the recording) from them.
+5. Register the *song* with the PRO and The MLC, with splits that match the sheet exactly. It'll get an **ISWC** (a code for the song).
+6. Keep every document in one folder.
+
+> [!WARNING]
+> **Never pay to be "discovered."** Reputable publishers, labels and PROs don't charge you for a chance to be heard by "industry contacts." Be equally careful with anyone who wants your *copyright* in return for promotion, guarantees streams, or rushes your signature.
+
+> **Try It Yourself (20 mins):** Fill in a split sheet for a song of yours, even if you're the only name on it. Then answer: Alex and Jordan write a song together and agree nothing about shares, though Jordan wrote only one line. What does each own by default? Which organization would Alex join to collect mechanicals from US streaming? And from January 5, 2027, what does it cost to register one co-written song online?
+
+### 39. AI Tools and Authorship, Briefly
+
+#### Two very different uses
+
+**AI as an assistant:** suggesting rhymes, separating stems, tidying timing, transcribing your humming, giving you ten bad titles so you can write an eleventh. You're still making the choices.
+
+**AI as the writer:** you type a description and receive a song. It may be fun, and useful as a sketch. But the copyright situation is different, and so is what you learn.
+
+*The "Pro Enough" Guide to Creating with AI: Music, 3D Models & More* covers the tools, their license terms, disclosure rules and the lawsuits. For a songwriter, these four facts matter most, as of December 2026 in the US:
+
+1. **Copyright needs a human author.** The Copyright Office's January 2025 report says fully AI-generated material isn't protected, and that prompts alone generally don't make you its author. Your own lyrics, melody and arrangement choices remain yours, even when AI helps elsewhere in the song.
+2. **You have to say so.** When registering a work with more than a trivial amount of AI-generated material, disclose it and claim only the human parts.
+3. **The PROs draw a similar line.** In October 2025, ASCAP, BMI and SOCAN announced that they accept registrations of songs that are *partly* AI-generated and combined with human authorship, and don't accept songs that are entirely AI-generated.
+4. **Voices and styles belong to people.** Don't clone a singer without permission. Expect the rules here to tighten.
+
+#### Practical advice
+
+- **Keep the drafts.** Voice memos, lyric pages and project files show human authorship better than any argument.
+- **Tell your co-writers** before you use an AI tool in a shared song. It affects what everyone can claim. That's why there's a line for it on the split sheet.
+- **Ask for critique more than content.** "Which line is the vaguest?" teaches you something. "Write me a chorus" gives you an average of other choruses.
+- **Check its theory.** Chatbots can misspell chords and miscount bars with complete confidence. Test the answer on an instrument, or against a small script like the one in this repository.
+
+> **Try It Yourself (10 mins):** For your last three songs, list what a human did and what software decided. If a tool generated melody, words or audio, write the sentence you'd put on a registration form to disclose it.
+
+### 40. My Song Isn't Working, Now What? The Troubleshooting Playbook
+
+#### First, find out which kind of broken
+
+"It's just not working" is a feeling, not a diagnosis. Strip the song down to one voice and one instrument, and sing it. If it works like that, the problem is **arrangement or production**. If it doesn't, no amount of reverb will save it, and the problem is in the **song**.
+
+```mermaid
+flowchart TD
+  A["Sing it with one instrument"] --> B{"Does it work?"}
+  B -->|"Yes"| C["Arrangement problem: remove parts, vary sections"]
+  B -->|"No"| D{"Speak the words. Do they hold up?"}
+  D -->|"No"| E["Lyric problem: idea, images, stress"]
+  D -->|"Yes"| F{"Hum it with no words. Do you remember it?"}
+  F -->|"No"| G["Melody problem: motif, contour, contrast"]
+  F -->|"Yes"| H["Harmony, tempo or key: change one at a time"]
+```
+
+*Figure 16. Five minutes with this chart saves five hours of swapping snares.*
+
+#### Symptoms and first things to try
+
+| Symptom | Likely cause | First fix | See |
+|---|---|---|---|
+| **The chorus doesn't lift** | Same height, rhythm and chords as the verse | Raise it, lengthen the notes, start on a different chord | §21, §30 |
+| **It goes on forever** | Too long before the chorus; no contrast | Cut the intro in half. Cut a verse. Look for the chorus within the first minute | §25 |
+| **Verse two sags** | It repeats verse one's information | Move time, place or person. Or swap the verses | §25, §26 |
+| **The words feel awkward** | Stresses on the wrong beats | Speak it, mark the stresses, rewrite the line | §27 |
+| **It's all a bit vague** | Feelings with no objects | Add one thing you could photograph to each verse | §26 |
+| **It's boring but correct** | Everything's expected | One surprise: a borrowed chord, a bar of silence, a leap | §18, §25 |
+| **It's interesting but nobody remembers it** | Too many ideas | Choose one motif. Delete the other three | §21 |
+| **A chord sounds wrong** | Melody and chord disagree on a strong beat | Check the melody note against the chord. Change one of them | §17, §22 |
+| **The chords plod** | Root-position blocks; one speed | Inversions, voice leading, change the harmonic rhythm | §15, §17 |
+| **It's muddy** | Low, close voicings; two parts in one register | Move thirds up, thin the left hand | §15 |
+| **It doesn't groove** | Parts disagree, or no holes | Mute everything but kick and bass. Rebuild | §23, §24 |
+| **I can't sing it** | Wrong key, no breaths | Transpose; add rests | §34 |
+| **It sounds like another song** | It may well be | Compare melody and rhythm honestly. Change the tune, not the mix | §38 |
+| **The ending just stops** | No plan | Tag the title, or end on the first image | §16, §25 |
+| **I hate it** | It's 1 a.m. | Go to bed | – |
+
+#### Change one thing at a time
+
+The method is the same as fixing a bug or a car. Save a copy. Change *one* element. Compare the two, back to back. Keep the better one. If you change the tempo, key, snare and second verse together, you'll never know which one helped.
+
+When you've tried five fixes and it's still limping, there are two honorable exits. **Salvage:** take the best line, riff or chord and start a new song around it. **Ship:** decide it's finished, share it, and learn from what happens. Both of them beat a folder of 95%-done songs.
+
+#### And when it is working
+
+Leave it alone. Theory can keep suggesting improvements forever, and it has no idea when to stop. You do. If you sang it to somebody and they went quiet in the right place, it's done, even if it has parallel fifths.
+
+That's pro enough. Go and write the next one.
+
+> **Try It Yourself (30 mins):** Take the unfinished song you've avoided the longest. Run it through Figure 16, pick one row from the table, and make that one change. Then decide: salvage or ship.
 

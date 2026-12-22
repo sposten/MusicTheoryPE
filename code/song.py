@@ -89,7 +89,6 @@ def arrange():
                 if lv >= 3: trk["Pad"] += [(a, n + 12, ln, 44) for n in v]
             if lv >= 2:
                 pat = dict(G["lock_b"][4][0][1])
-                if lv == 2: pat.pop("Rim")
                 if lv >= 3: pat["Snare"] = pat.pop("Rim").replace("x", "X")
                 if lv >= 4: pat["Open hat"] = "..x...x...x...x."
                 trk["Drums"] += [(t + a, p, l, v) for a, p, l, v in hits(pat, 16)]

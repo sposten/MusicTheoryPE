@@ -1092,6 +1092,8 @@ First drafts are for finding out what you mean. On the second pass, cut every li
 
 This part follows one song from nothing to a finished lead sheet and arrangement. Our writer is **Alex**, who strums passable guitar and owns a laptop. **Jordan** is the friend who gets sent things. They're invented, but the song is real: it was written for this guide, along with weaker versions that show what gets rejected and why. The music for both is in the repository. As Section 3 said, it hasn't been performed. Judgments below about how something "feels" are reasoning from Parts 1–4, not reports from an audience. Sing it yourself and disagree.
 
+**AI credit:** Claude, an AI model, wrote this song's words, melody, chords and arrangement, along with the other original musical examples in this guide. Section 39 says to disclose that sort of thing, so here it is.
+
 ```mermaid
 flowchart LR
   A["Idea, title"] --> B["Groove, chords"]
@@ -1345,7 +1347,7 @@ The range is D4 to E5, a ninth. That suits many voices in *some* key, and possib
 
 #### Use it
 
-The song has the guide's CC BY-SA 4.0 license. You can perform, record, rearrange and share it, with credit to "Sam Posten, ProEnough LLC (proenough.com)" and the same license on adapted versions. If you make a better second verse, the repository takes suggestions.
+The song has the guide's CC BY-SA 4.0 license, as far as copyright applies: under the US rules in Section 39, material written by an AI may have no copyright to license. You can perform, record, rearrange and share it, with credit to "Sam Posten, ProEnough LLC (proenough.com)" and the same license on adapted versions. If you make a better second verse, the repository takes suggestions.
 
 #### What the checks caught, and what they can't
 

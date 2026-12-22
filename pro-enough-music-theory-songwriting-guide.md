@@ -1575,15 +1575,15 @@ flowchart TD
   U --> S["Put in a film, ad or game"]
   U --> D["Your RECORDING on internet or satellite radio"]
   P --> PRO["PRO: ASCAP, BMI and others"]
-  M --> MLC["Streams and downloads: The MLC. Physical: the label"]
+  M --> MLC["Streams: The MLC. Physical copies and many downloads: the label"]
   S --> SY["Direct negotiation: sync fee"]
   D --> SX["SoundExchange"]
 ```
 
 *Figure 15. Four streams of US royalties. The first three pay for the song; the last pays for the recording.*
 
-- **Performance royalties** are collected by a **PRO** (performing rights organization). In the US you pick one as a writer. **ASCAP** and **BMI** are the big two that take new members in general; **SESAC** and **GMR** are smaller and selective. As of this writing ASCAP is free for writers, with a \$50 fee for joining as a publisher alone. Check BMI's site for its current terms.
-- **Mechanical royalties** from US streams and downloads through digital services go through **The MLC** (Mechanical Licensing Collective), which is free to join. If you have no publisher or administrator, **nobody does this for you**, and your PRO doesn't cover it. This is the one people miss.
+- **Performance royalties** are collected by a **PRO** (performing rights organization). In the US you pick one as a writer. **ASCAP** and **BMI** are the big two that take new members in general; **SESAC** and **GMR** are smaller and selective. As of this writing both ASCAP and BMI are free for songwriters to join; setting up as a *publisher* can cost extra, so check their sites.
+- **Mechanical royalties** from US streaming go through **The MLC** (Mechanical Licensing Collective), which is free to join. If you have no publisher or administrator, **nobody does this for you**, and your PRO doesn't cover it. This is the one people miss.
 - For downloads and physical copies, the government-set rate is 13.1 cents per copy in 2026 and **13.6 cents in 2027** for a song up to five minutes long, with a per-minute rate for longer ones.
 - **SoundExchange** collects for *recordings* on non-interactive digital radio: 50% to the owner of the recording, 45% to the featured artist, 5% to session players and singers. Registering is free.
 - **Sync** is negotiated each time. There's no set rate.
@@ -1681,3 +1681,465 @@ That's pro enough. Go and write the next one.
 
 > **Try It Yourself (30 mins):** Take the unfinished song you've avoided the longest. Run it through Figure 16, pick one row from the table, and make that one change. Then decide: salvage or ship.
 
+## Appendix A: The "Pro Enough" Music Theory & Songwriting Cheat Sheet
+
+### Intervals by half steps
+
+| Half steps | Interval | From C | Half steps | Interval | From C |
+|---|---|---|---|---|---|
+| 1 | m2 | D♭ | 7 | P5 | G |
+| 2 | M2 | D | 8 | m6 | A♭ |
+| 3 | m3 | E♭ | 9 | M6 | A |
+| 4 | M3 | E | 10 | m7 | B♭ |
+| 5 | P4 | F | 11 | M7 | B |
+| 6 | tritone | F♯/G♭ | 12 | octave | C |
+
+Flip an interval: numbers add to 9, major swaps with minor, perfect stays perfect.
+
+### Scales from C
+
+| Scale | Notes | Try it for |
+|---|---|---|
+| C major | C D E F G A B | Default bright |
+| C natural minor | C D E♭ F G A♭ B♭ | Default dark |
+| C harmonic minor | C D E♭ F G A♭ B | A strong V in minor |
+| C Dorian | C D E♭ F G A B♭ | Cool minor |
+| C Mixolydian | C D E F G A B♭ | Rock, fiddle tunes |
+| C Lydian | C D E F♯ G A B | Wonder, film |
+| C Phrygian | C D♭ E♭ F G A♭ B♭ | Menace |
+| C major pentatonic | C D E G A | Hooks people can sing |
+| C minor pentatonic | C E♭ F G B♭ | Riffs, solos |
+| C minor blues | C E♭ F G♭ G B♭ | Blues, rock |
+
+### Chord spelling
+
+| Symbol | Formula | On C |
+|---|---|---|
+| C | 1 3 5 | C E G |
+| Cm | 1 ♭3 5 | C E♭ G |
+| Cdim | 1 ♭3 ♭5 | C E♭ G♭ |
+| Caug | 1 3 ♯5 | C E G♯ |
+| Csus2 | 1 2 5 | C D G |
+| Csus4 | 1 4 5 | C F G |
+| C6 | 1 3 5 6 | C E G A |
+| C7 | 1 3 5 ♭7 | C E G B♭ |
+| Cmaj7 | 1 3 5 7 | C E G B |
+| Cm7 | 1 ♭3 5 ♭7 | C E♭ G B♭ |
+| Cm7♭5 | 1 ♭3 ♭5 ♭7 | C E♭ G♭ B♭ |
+| Cadd9 | 1 3 5 9 | C E G D |
+| Cmaj9 | 1 3 5 7 9 | C E G B D |
+
+### Chords in common keys
+
+| Key | I | ii | iii | IV | V | vi | iv (borrowed) | ♭VII (borrowed) |
+|---|---|---|---|---|---|---|---|---|
+| **C** | C | Dm | Em | F | G | Am | Fm | B♭ |
+| **G** | G | Am | Bm | C | D | Em | Cm | F |
+| **D** | D | Em | F♯m | G | A | Bm | Gm | C |
+| **A** | A | Bm | C♯m | D | E | F♯m | Dm | G |
+| **E** | E | F♯m | G♯m | A | B | C♯m | Am | D |
+| **F** | F | Gm | Am | B♭ | C | Dm | B♭m | E♭ |
+| **B♭** | B♭ | Cm | Dm | E♭ | F | Gm | E♭m | A♭ |
+| **E♭** | E♭ | Fm | Gm | A♭ | B♭ | Cm | A♭m | D♭ |
+
+### Jobs and swaps
+
+| Job | Chords | You can swap | To leave |
+|---|---|---|---|
+| Home | I, vi, iii | I for vi | Go anywhere |
+| Away | IV, ii | IV for ii, IV for iv | To V, or gently home |
+| Tension | V, V7, vii° | V7 for ♭VII (rock) | To I; to vi for a dodge |
+
+### Rhythm numbers
+
+| BPM | Beat | Eighth | Sixteenth | 8 bars of 4/4 |
+|---|---|---|---|---|
+| 60 | 1000 ms | 500 ms | 250 ms | 32.0 s |
+| 80 | 750 ms | 375 ms | 188 ms | 24.0 s |
+| 92 | 652 ms | 326 ms | 163 ms | 20.9 s |
+| 100 | 600 ms | 300 ms | 150 ms | 19.2 s |
+| 120 | 500 ms | 250 ms | 125 ms | 16.0 s |
+| 140 | 429 ms | 214 ms | 107 ms | 13.7 s |
+
+### When you want…
+
+| You want | Reach for | Section |
+|---|---|---|
+| A bigger chorus | Higher, longer notes; a different first chord; fewer words | 21 |
+| Gentle heartbreak | IV–iv–I | 18 |
+| A grand entrance for a chord | Its own V7 | 18 |
+| Smoother chords | Keep shared notes, move the rest least | 15 |
+| More drive | Push the chord an eighth early | 8 |
+| Half the speed, same tempo | Snare on 3 only | 24 |
+| A second verse | Change time, place or person | 26 |
+| A line that sings well | Stresses on strong beats, open vowels on long notes | 27 |
+| To keep going at the end | V–vi | 16 |
+
+### The one-page song checklist
+
+| Check | Done? |
+|---|---|
+| I can say what it's about, and what it wants to say, in one sentence | |
+| The title is in the chorus and lands on a strong beat (or just ahead of it) | |
+| The chorus's top note is higher than the verse's (or there's another clear contrast) | |
+| Verse two adds something new | |
+| Every verse has something you could photograph | |
+| I can speak every line in rhythm without bending a word | |
+| There's exactly one surprise per section, or none | |
+| The singer can reach every note and breathe | |
+| It works with one voice and one instrument | |
+| Voice memo, lyric sheet and lead sheet saved in one place | |
+| Split sheet signed | |
+
+## Appendix B: The "Pro Enough" Glossary
+
+### Numbers
+
+- **12-bar blues:** A twelve-bar form in three four-bar lines, usually on the I, IV and V chords.
+- **4/4, 3/4, 6/8, 12/8:** Time signatures; how many of which note value fill a bar.
+- **808:** A deep, tuned bass-drum sound, named after a Roland drum machine; often used as the bass line.
+
+### A
+
+- **A440:** The convention that the A above middle C is 440 Hz; published as ISO 16.
+- **AABA:** A form with three similar sections and one contrasting one.
+- **Accent:** A note played stronger than its neighbors.
+- **Added note:** An extra tone on a chord that keeps its third, such as Cadd9.
+- **Aeolian:** The mode identical to natural minor.
+- **Altered dominant:** A dominant seventh with sharpened or flattened colors, such as G7♭9.
+- **Andalusian cadence:** The descending progression i–♭VII–♭VI–V.
+- **Anticipation:** A note or chord that arrives before its expected beat; a push.
+- **Appoggiatura:** A clashing note on a strong beat that resolves by step; a leaning note.
+- **Arrangement:** Who plays what, when.
+- **Arpeggio:** A chord played one note at a time.
+- **ASCAP:** A US performing rights organization.
+- **Assonance:** Matching vowels without matching consonants.
+- **Augmented:** An interval one half step wider than major or perfect; also a triad of two major thirds.
+
+### B
+
+- **Backbeat:** Strong accents on beats 2 and 4.
+- **Bar (measure):** One group of beats.
+- **Beat:** The steady pulse.
+- **Bell pattern:** A short repeating rhythm, often on a bell, that organizes an ensemble in many West and Central African traditions.
+- **Blue note:** A pitch bent between major and minor.
+- **Blues scale:** A keyboard approximation of blues melody: 1, ♭3, 4, ♭5, 5, ♭7.
+- **BMI (Broadcast Music, Inc.):** A US performing rights organization.
+- **Borrowed chord:** A chord taken from the parallel key.
+- **BPM (Beats per Minute):** The unit of tempo.
+- **Bridge:** A contrasting section, usually once, usually late.
+- **Build:** In dance music, the section that raises tension before a drop.
+
+### C
+
+- **Cadence:** The harmonic ending of a phrase: authentic (V–I), plagal (IV–I), half (ends on V), deceptive (V–vi).
+- **Call and response:** A phrase answered by another voice or instrument.
+- **Capo:** A clamp that raises all of a guitar's strings together.
+- **Cent:** One hundredth of an equal-tempered half step.
+- **Chord:** Several notes heard as a unit.
+- **Chord tone:** A melody note that belongs to the current chord.
+- **Chorus:** The repeated central section, usually holding the title.
+- **Circle of fifths:** The twelve keys arranged so neighbors are a fifth apart.
+- **Clave:** A pair of wooden sticks, and the timeline pattern they play in Afro-Cuban music.
+- **Compound meter:** A meter whose beats divide in three.
+- **Consonance:** Notes that blend smoothly.
+- **Contour:** The up-and-down shape of a melody.
+- **Contrary motion:** Two parts moving in opposite directions.
+- **Copyright:** The legal rights an author has in an original work.
+- **Cover:** A new recording of an existing song.
+
+### D
+
+- **DAW (Digital Audio Workstation):** Software for recording and arranging music.
+- **Degree (scale degree):** A note's number within its scale.
+- **Demo:** A recording made to show the song.
+- **Diatonic:** Using only the notes of the key.
+- **Diminished:** An interval one half step narrower than minor or perfect; also a triad of two minor thirds.
+- **Dissonance:** Notes that clash or sound unstable.
+- **Distributor:** A company that delivers recordings to streaming services and stores.
+- **Dominant:** The fifth degree, and the tension-making chords built around it.
+- **Dominant seventh:** A major triad with a minor seventh; C7.
+- **Dorian:** Natural minor with a raised sixth.
+- **Drop:** The instrumental high point of a dance track.
+
+### E
+
+- **Ear training:** Practice at recognizing notes, chords and rhythms by sound.
+- **Enharmonic:** Same key on the piano, different name, such as F♯ and G♭.
+- **Equal temperament:** Tuning with twelve identical half steps.
+- **Extension:** A chord tone beyond the seventh: 9, 11, 13.
+
+### F
+
+- **Family rhyme:** Same vowel with related consonants, such as loud and house.
+- **Fifth:** An interval spanning five letters; perfect is 7 half steps.
+- **Form:** The plan of sections.
+- **Four on the floor:** A kick drum on every beat.
+- **Frequency:** Vibrations per second, in hertz.
+- **Function:** A chord's job: home, away or tension.
+- **Fundamental:** The lowest partial of a sound.
+
+### G
+
+- **Gamelan:** Indonesian ensembles, mostly of bronze percussion, with their own tunings.
+- **GarageBand:** Apple's free recording app.
+- **GMR (Global Music Rights):** A small, selective US performing rights organization.
+- **Grid:** The bar drawn as equal boxes.
+- **Groove:** A repeating rhythmic pattern shared by the band that makes you want to move.
+
+### H
+
+- **Half step (semitone):** One piano key or guitar fret.
+- **Half-diminished:** The chord 1 ♭3 ♭5 ♭7, written m7♭5 or ø7.
+- **Half-time:** A groove that feels half as fast at the same tempo.
+- **Harmonic:** A partial at a whole-number multiple of the fundamental.
+- **Harmonic minor:** Natural minor with a raised seventh.
+- **Harmonic rhythm:** How often the chords change.
+- **Harmony:** Notes sounding together, and how chords follow each other.
+- **Hertz (Hz):** Cycles per second.
+- **Hook:** The part people remember.
+
+### I
+
+- **Interval:** The distance between two notes.
+- **Inversion:** A chord with a note other than the root in the bass; also an interval flipped over.
+- **Ionian:** The mode identical to the major scale.
+- **IPI number:** An international identifier for a songwriter or publisher.
+- **ISO 16:** The international standard that sets A at 440 Hz.
+- **ISRC (International Standard Recording Code):** The ID of a recording.
+- **ISWC (International Standard Musical Work Code):** The ID of a composition.
+
+### J
+
+- **Joint work:** A work by two or more authors who intend their parts to form one whole.
+
+### K
+
+- **Key:** The home note and scale a piece is organized around.
+- **Key signature:** Sharps or flats at the start of each staff.
+
+### L
+
+- **Lead sheet:** Melody, words and chord symbols.
+- **Leading tone:** The seventh degree, a half step below home.
+- **Locrian:** Natural minor with lowered second and fifth.
+- **Loop:** A passage that repeats.
+- **Lydian:** Major with a raised fourth.
+
+### M
+
+- **Major:** The brighter family of scales and chords, with a third of 4 half steps.
+- **Maqam:** The system of melodic modes in Arabic music.
+- **Master:** The sound recording, as property.
+- **Mechanical license, mechanical royalty:** Permission and payment for copying a song, including by streaming.
+- **MEI (Music Encoding Initiative):** An open text format for notation, used in the repository.
+- **Melodic minor:** Natural minor with raised sixth and seventh, traditionally when ascending.
+- **Meter:** How beats are grouped.
+- **MIDI (Musical Instrument Digital Interface):** A standard for sending and storing note instructions.
+- **Minor:** The darker family of scales and chords, with a third of 3 half steps.
+- **Mixolydian:** Major with a lowered seventh.
+- **MLC, The (Mechanical Licensing Collective):** Collects US streaming mechanical royalties for songwriters and publishers.
+- **Modal mixture:** Borrowing from the parallel major or minor.
+- **Mode:** A scale with its own home note and flavor.
+- **Modulation:** Changing key.
+- **Motif:** A short, recognizable musical idea.
+- **MuseScore Studio:** Free notation software.
+- **Musical work:** The composition, as property, separate from any recording.
+
+### N
+
+- **Nashville numbers:** Chord charts that use scale-degree numbers instead of names.
+- **Natural minor:** The scale 1 2 ♭3 4 5 ♭6 ♭7.
+- **Neighbor tone:** An outside note that steps away from a chord tone and back.
+
+### O
+
+- **Octave:** The distance between a pitch and its double.
+- **Outro:** The closing section.
+- **Overtone:** Any partial above the fundamental.
+
+### P
+
+- **Pad:** A soft, sustained keyboard sound.
+- **Parallel keys:** Major and minor with the same home note.
+- **Partial:** One component frequency of a sound.
+- **Passing tone:** An outside note that steps between two chord tones.
+- **Pedal (pedal point):** A held or repeated note under changing chords.
+- **Pentatonic:** A five-note scale.
+- **Phrase:** A musical sentence.
+- **Phrygian:** Natural minor with a lowered second.
+- **Pickup:** Notes before the first strong beat.
+- **Pitch:** How high or low a note sounds.
+- **Pivot chord:** A chord shared by two keys, used to cross between them.
+- **Point of view:** Who's speaking in a lyric, and to whom.
+- **Polyrhythm:** Two different even divisions at once.
+- **Power chord:** Root and fifth, no third.
+- **Pre-chorus:** A section that leads into the chorus.
+- **PRO (Performing Rights Organization):** Collects royalties when songs are played in public.
+- **Progression:** A series of chords.
+- **Prosody:** The agreement of words and music.
+- **Public domain:** Works nobody owns.
+- **Publisher:** A company (or you) that manages the business of songs.
+- **Push:** An anticipation.
+
+### Q
+
+- **Quality:** The type of an interval or chord: major, minor and so on.
+- **Quick change:** A blues that goes to IV in bar 2.
+
+### R
+
+- **Raga:** A melodic framework in Indian classical music.
+- **REAPER:** A full-featured DAW with a free evaluation period.
+- **Relative keys:** Major and minor with the same notes and different homes.
+- **Resolution:** Tension moving to rest.
+- **Rhyme scheme:** The pattern of line endings, such as ABAB.
+- **Riff:** A short, repeated instrumental figure.
+- **Roman numerals:** Chord names by scale degree.
+- **Root:** The note a chord is named after.
+- **Royalty:** A payment for use of a work.
+
+### S
+
+- **Sampling:** Reusing part of an existing recording.
+- **Scale:** An ordered set of notes.
+- **Secondary dominant:** The V or V7 of a chord other than I.
+- **Sequence:** A motif repeated at a different pitch.
+- **SESAC:** A small, selective US performing rights organization.
+- **Seventh chord:** A triad plus a seventh.
+- **Simple meter:** A meter whose beats divide in two.
+- **Slash chord:** A chord with a specified bass note, such as C/E.
+- **Sléndro and pélog:** Two Indonesian tuning systems, with five and seven tones.
+- **SOCAN:** Canada's performing rights organization.
+- **SoundExchange:** Collects US digital radio royalties for recordings.
+- **Split sheet:** A signed record of who owns what share of a song.
+- **Stem:** A separate audio file of one part or group of parts.
+- **Straight:** Even eighth notes; the opposite of swung.
+- **Strophic:** A form with the same music for every verse.
+- **Subdominant:** The fourth degree, and the "away" chords around it.
+- **Suspended chord (sus):** A chord whose third is replaced by a 2 or 4.
+- **Suspension:** A held note that becomes a clash when the chord changes, then resolves.
+- **Swing:** Late off-beats, in a long-short pattern.
+- **Sync (synchronization):** Licensing a song for use with moving pictures.
+- **Syncopation:** Accents where they aren't expected.
+
+### T
+
+- **Tag:** A short repeat of the last line to finish a song.
+- **Tala:** The system of rhythmic cycles in Indian classical music.
+- **Tempo:** Speed.
+- **Third:** An interval spanning three letters; the note that makes a chord major or minor.
+- **Timbre:** Tone color.
+- **Time signature:** The numbers that show the meter.
+- **Timeline:** A repeating pattern that other parts are heard against.
+- **Tonic:** Home; the first degree.
+- **Transpose:** Move everything up or down by the same distance.
+- **Triad:** A three-note chord in thirds.
+- **Triplet:** Three notes in the time of two.
+- **Tritone:** Six half steps; half an octave.
+- **Turnaround:** A short progression that leads back to the start.
+
+### V
+
+- **Velocity:** In MIDI, how hard a note is struck.
+- **Verovio:** The open-source library that engraved this guide's music.
+- **Verse:** A section whose words change each time.
+- **Voice leading:** Moving smoothly from chord to chord, note by note.
+- **Voicing:** How a chord's notes are arranged.
+
+### W
+
+- **Whole step:** Two half steps.
+- **Word painting:** Music that illustrates its words.
+
+## Appendix C: Where to Learn More
+
+Editions and prices change, and most of the books are in libraries.
+
+### Theory
+
+- **[Open Music Theory](https://viva.pressbooks.pub/openmusictheory/):** a free, openly licensed online textbook by a group of university teachers, with chapters on pop harmony and rhythm as well as the classical basics.
+- **[musictheory.net](https://www.musictheory.net) and [teoria](https://www.teoria.com):** short lessons plus free exercises for intervals, chords and ear training.
+- **Stefan Kostka, Dorothy Payne and Byron Almén, *Tonal Harmony*:** a standard college textbook. Thorough, classical in focus.
+- **Mark Levine, *The Jazz Theory Book*:** where to go when ii–V–I starts looking too simple.
+- **Philip Ewell, *On Music Theory, and Making Music More Welcoming for Everyone*:** the longer version of the argument in Section 2.
+
+### Beyond Western theory
+
+- **[Maqam World](https://www.maqamworld.com):** an online introduction to the Arabic maqam system, with recordings.
+- **Joep Bor (editor), *The Raga Guide*:** a survey of Hindustani ragas, with recordings.
+- **Godfried Toussaint, *The Geometry of Musical Rhythm*:** timelines and claves from around the world, seen as shapes. Fun for engineers.
+
+### Songwriting and lyrics
+
+- **Pat Pattison, *Writing Better Lyrics*:** practical, full of exercises; strong on rhyme and prosody.
+- **Jack Perricone, *Melody in Songwriting*:** one of the few books that takes tunes apart methodically.
+- **Jimmy Webb, *Tunesmith*:** a working songwriter thinking aloud, at length.
+- **Jeff Tweedy, *How to Write One Song*:** short, kind and very good for getting started.
+- **Paul Zollo, *Songwriters on Songwriting*:** long interviews with people who do it for a living.
+- **Dennis DeSantis, *Making Music: 74 Creative Strategies for Electronic Music Producers*:** how to get unstuck in front of a screen.
+
+### Hands-on tools
+
+- **[Ableton's Learning Music](https://learningmusic.ableton.com):** free interactive lessons in beats, melodies, bass lines and chords, in the browser.
+- **[Chrome Music Lab](https://musiclab.chromeexperiments.com):** playful experiments with harmonics, chords and rhythm. Good for kids, better for adults.
+- **[MuseScore Studio](https://musescore.org):** free notation editor. Get it from musescore.org.
+- **[Hooktheory](https://www.hooktheory.com):** chord-and-melody analyses of songs by scale degree. Its Hookpad sketching tool is paid, with a trial.
+
+### Video
+
+- **12tone, Adam Neely and David Bennett Piano** on YouTube: three different ways of explaining why songs do what they do.
+
+### Business and rights
+
+- **[U.S. Copyright Office](https://www.copyright.gov):** circulars on musical works and sound recordings, current fees, and its reports on AI.
+- **[The MLC](https://www.themlc.com), [ASCAP](https://www.ascap.com), [BMI](https://www.bmi.com) and [SoundExchange](https://www.soundexchange.com):** membership and plain-language help pages.
+- **Donald Passman, *All You Need to Know About the Music Business*:** the usual first book on contracts, regularly updated.
+- **[Nashville Songwriters Association International](https://www.nashvillesongwriters.com):** workshops, song evaluations and local chapters.
+
+### Communities
+
+- **Reddit's r/musictheory and r/Songwriting:** ask a narrow question, post a short clip, and give as much feedback as you ask for.
+
+### Sibling guides
+
+- *The "Pro Enough" Guide to Beginner Piano:* reading, technique and first pieces.
+- *The "Pro Enough" Guide to Finger Drumming:* rhythm in your hands.
+- *The "Pro Enough" Guide to Recording, Mixing & Spatial Audio:* turning the song into a recording.
+- *The "Pro Enough" Guide to Creating with AI: Music, 3D Models & More:* AI tools and their rules.
+
+## Appendix D: Answers to the Try It Yourself Problems
+
+Exercises that ask you to listen, write or record have no single right answer and aren't listed (Sections 1–3, 26, 28, 36, 37, 39 and 40). For the rest, here are the parts that can be checked.
+
+- **§4:** 220 Hz. Touching the string halfway leaves the second partial.
+- **§5:** E is about 329.63 Hz. The pure fifth is 330 Hz. The difference, about 0.37 Hz, is one slow beat every 2.7 seconds.
+- **§6:** (a) D–F (minor third). (b) F–B (tritone), spelled as an augmented fourth. (c) E♭–G (major third). (d) A–F♯ (major sixth). (e) B–C (minor second). A perfect fifth above F♯ is C♯. Flipped, D–F becomes F–D (major sixth).
+- **§7:** (a) 32 beats × 60 ÷ 92 ≈ 20.9 seconds. (b) 150 ms. (c) 6/8.
+- **§8:** Boxes 2, 4, 7, 9 and 11.
+- **§9:** A♭ B♭ C D♭ E♭ F G. In D: G, D and A, plus Em, Bm and F♯m.
+- **§10:** E natural minor is E F♯ G A B C D. Harmonic minor raises the D to D♯. The relative minor of G major is E minor.
+- **§11:** G A B C D E F. The mode on F is F Lydian.
+- **§12:** Bars 2, 5, 6 and 10. G minor pentatonic is G B♭ C D F.
+- **§13:** (a) E♭maj7 (E♭–G–B♭–D). (b) F♯m (F♯–A–C♯). (c) A7 (A–C♯–E–G). (d) Bm7♭5 (B–D–F–A). In B♭: B♭, Cm, Dm, E♭, F, Gm. The vi is Gm.
+- **§14:** Fadd9 (F–A–C–G). Dm9 (D–F–A–C–E).
+- **§15:** One note changes: D moves up to E. A smooth path, low to high, is G B D, then G B E, then G C E, then F♯ A D. The bass line is C, B, A, and could continue to G or F.
+- **§16:** Authentic D–G (or D7–G), plagal C–G, half C–D, deceptive D–Em.
+- **§17:** I–♭VII–IV–I in D is D–C–G–D. ii–V–I in B♭ is Cm–F–B♭.
+- **§18:** iv is Cm (C–E♭–G). ♭VII is F. V7/vi is B7 and V7/V is A7.
+- **§19:** Four: C, Em, G and Am. One plan is F–Dm–G7–C, where Dm is vi in F and ii in C. Four steps clockwise from C is E.
+- **§20:** Am9 (A–C–E–G–B) and Fmaj9 (F–A–C–E–G).
+- **§21:** Up a major second (a whole step).
+- **§22:** B isn't a chord tone of Dm (D–F–A). F is; it's the third. F above C is a perfect fourth.
+- **§23:** B, the third.
+- **§24:** At 140 BPM a beat is about 0.43 s. Groove A's snares are two beats apart, about 0.86 s. Groove C's are four beats apart, about 1.71 s.
+- **§25:** 56 bars.
+- **§27:** Four: "I for**GOT** to **TELL** you that the **DOG** got **OUT**." Other readings are possible; if yours sounds natural, it's right.
+- **§29:** G/B, in first inversion: its third is in the bass.
+- **§30:** With E natural, the last cadence is a plain IV–I, and the second "changed" is no longer different from the first. The verse peaks at B4 and the chorus at E5, five half steps (a perfect fourth) higher.
+- **§31:** AABB. "Break / case" is assonance: same vowel, different consonants.
+- **§32:** 20: all of choruses 1 and 2, and the second half of chorus 3.
+- **§33:** G, A, D, Bm, G, A, Gm, D.
+- **§34:** E, B, C♯m, A.
+- **§35:** 5. The pickup note C is the fifth degree of F major.
+- **§38:** Half each, by default. The MLC. \$85, the standard application.

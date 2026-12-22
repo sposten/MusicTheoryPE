@@ -1088,3 +1088,270 @@ First drafts are for finding out what you mean. On the second pass, cut every li
 
 > **Try It Yourself (20 mins):** Take the line "I forgot to tell you that the dog got out." Mark its natural stresses, then set it to a rhythm in 4/4 that respects them. Now write a second line with the same number of stresses that rhymes loosely with "out." How many stresses did you count?
 
+## Part 5: Running Scenario: One Song from a Blank Page
+
+This part follows one song from nothing to a finished lead sheet and arrangement. Our writer is **Alex**, who strums passable guitar and owns a laptop. **Jordan** is the friend who gets sent things. They're invented, but the song is real: it was written for this guide, the rejected drafts are actual earlier versions, and everything's in the repository. As Section 3 said, it hasn't been performed. Judgments below about how something "feels" are reasoning from Parts 1–4, not reports from an audience. Sing it yourself and disagree.
+
+```mermaid
+flowchart LR
+  A["28. Idea and title"] --> B["29. Groove and chords"]
+  B --> C["30. Chorus melody"]
+  C --> D["31. Verses, pre-chorus, bridge"]
+  D --> E["32. Arrangement"]
+  E --> F["33. Lead sheet, MIDI, checks"]
+  C -.->|"chorus doesn't lift"| B
+  D -.->|"words don't fit"| C
+```
+
+*Figure 11. The order of work. The dashed arrows get used more than the solid ones.*
+
+### 28. The Blank Page: Idea, Title and Plan
+
+#### Collecting before choosing
+
+Alex sets a 15-minute timer and lists things that are still true in the house since a younger sibling, once a permanent resident, moved away. No rhyming, no judging:
+
+- their room is a sewing room now
+- the couch they hated is gone
+- repainted the front door
+- the doorbell finally works
+- still cooks too much pasta
+- their posters are in the closet
+- **never changed the lock, so their key still works**
+
+The last one stops the pen. It has an object, an action not taken, and a feeling nobody has to announce. "Changing the locks on someone" is a familiar phrase for shutting them out, so *not* changing the lock says "you can come home" without saying it.
+
+#### The one-sentence test
+
+> This song is about **somebody whose sibling has moved out**, and what it wants to say is **everything here changed except that you can walk right in.**
+
+Good. That second half also hands Alex a structure: **verses list what changed; the chorus says what didn't.**
+
+#### Titles
+
+| Candidate | Verdict |
+|---|---|
+| "Come Home" | Clear, and vague. Could be any song |
+| "Your Old Room" | A place, not an idea |
+| "Spare Key" | Nice object, but the lock is the better story |
+| **"Never Changed the Lock"** | The idea in four words. Six syllables, with stresses on NEV, CHANGED and LOCK |
+
+Titles can't be copyrighted, and other songs may well share this one. A quick search is still worth doing, so you aren't confused with somebody famous.
+
+#### Decisions on one index card
+
+- **Point of view:** I → you. The "you" is never named or explained. It could be a sibling, a child, a friend or an ex, and leaving that open lets more people in.
+- **When:** now, some time after the move.
+- **Tone:** warm, dry, a bit funny. The speaker avoids saying "I miss you," because this kind of person would.
+- **Key and tempo:** G major, which is easy on guitar. 92 BPM, found by walking around the kitchen.
+- **Form:** verse, pre-chorus, chorus, twice; bridge; chorus; short tag.
+
+#### Rejected first verse
+
+Alex's first attempt came quickly:
+
+> *I miss you every single day*
+> *Since the day you went away*
+> *The house is quiet, the rooms are bare*
+> *I look for you, but you're not there*
+
+It rhymes and it scans. It's also about nobody. Every line states a feeling or a general fact, and there's not one object from the list. It goes in a file called "no," which every songwriter should keep. (Sometimes there's a good line in there. Not this time.)
+
+> **Try It Yourself (20 mins):** Make your own list of ten things that changed, or didn't, after someone or something left. Circle the one that shows a feeling without naming it. Write three titles for it and the "about ___ / wants to say ___" sentence.
+
+### 29. Groove and Chords
+
+#### Groove draft one: too much
+
+Alex opens the drum editor and, naturally, uses it.
+
+![Two drum grids. Draft 1: hats on all sixteen boxes, a snare part with six hits and a kick with six hits. Final: a shaker on eighths with accents on the ands, a rim click on 2 and 4, and kick on 1, the and of 2, and 3.](figures/fig_songgroove.svg)
+
+*Figure 12. The groove, before and after. MIDI: `grid_lock_a.mid`, `grid_lock_b.mid`*
+
+Draft 1 is fun by itself. Read a lyric over it, though, and every gap between words is already full of snare. This song has a talky verse with lots of small words, so the groove needs to *carry* them. The final version is a shaker, a soft rim click and three kicks. The kick on the "and" of 2 is the only syncopation, and it gives the bar a small forward lean.
+
+#### Chord draft one: one loop for everything
+
+First idea: G–D–Em–C, the I–V–vi–IV loop, all the way through. It works immediately, which is suspicious. The trouble shows up at the chorus. If verse and chorus have the same chords in the same order at the same speed, then the melody and arrangement have to do all the lifting.
+
+So Alex gives each section its own direction, using the bass line:
+
+- **Verse:** G, D/F♯, Em, C. Same chords as the loop, but with F♯ in the bass, the line *walks down*: G, F♯, E, then drops to C. Falling suits a list of things that are gone.
+- **Pre-chorus:** Am, G/B, C, D. Now the bass *climbs* one step per bar: A, B, C, D. It ends on V, a half cadence, leaning forward.
+- **Chorus:** starts on C, the IV chord. The verse began at home on G; the chorus begins already in the air.
+
+![Engraved piano part for the verse and pre-chorus. Verse chords G, D over F sharp, E minor, C, repeated with D added at the end; pre-chorus A minor, G over B, C, D. The right hand moves by small steps.](figures/mus_song_keys.svg)
+
+*Example 20. Verse (bars 1–8) and pre-chorus (bars 9–12). The right hand was voice-led by the least-movement rule from Section 15. MIDI: `song_keys.mid`*
+
+In numerals: the verse is I–V–vi–IV in G is G–D–Em–C, and the pre-chorus is ii–I–IV–V in G is Am–G–C–D. Nothing exotic. The interest is in which way the floor tilts.
+
+#### Saving the outside chord
+
+Alex wants one borrowed chord. The obvious candidate is iv, C minor in this key: Cm (C–E♭–G). Where should it go? Section 18 said to put the surprise on the most important word. That's the title, so it goes under the title and *nowhere else in the song*. The chorus ends C, D, **Cm**, G: just when D promises a big bright landing, the harmony turns soft and slips home by the side door.
+
+> **Try It Yourself (15 mins):** Take the loop from your own song idea and write a bass line for the verse that only goes down and one for the pre-chorus that only goes up, using inversions where you need them. In the pre-chorus above, which chord is an inversion, and which one?
+
+### 30. The Chorus Melody: Two Drafts
+
+#### Why the chorus comes first
+
+The chorus holds the title and the highest note. Write it first and the verse knows how much room to leave.
+
+#### Draft one
+
+![Engraved draft chorus over G, D, E minor, C. The melody stays between F sharp 4 and B4.](figures/mus_song_draft.svg)
+
+*Example 21. Chorus, draft 1. MIDI: `song_draft.mid`*
+
+It's tuneful enough. Now check it against Section 21's list. The planned verse sits between D4 and B4; this chorus sits between F♯4 and B4. Same height. It starts on the G chord, like the verse, and it's built from the same quarter-note rhythm. Nothing here says "chorus" except the label. Jordan's reply is one word: "Verse?"
+
+#### Draft two
+
+Alex changes three things at once:
+
+1. **Height.** Start on E5, higher than anything in the verse.
+2. **Rhythm.** Long notes. The verse chatters, so the chorus will *call*: a dotted quarter, an eighth and a half note.
+3. **Starting chord.** C instead of G.
+
+![Engraved final chorus with words and numerals. Come home late, come home loud, come with the winter still on your shoes. I changed every color inside this house, but I never changed the lock on you. Chords C, D, G, E minor, C, D, C minor, G: IV, V, I, vi, IV, V, iv, I.](figures/mus_song_chorus.svg)
+
+*Example 22. The chorus. MIDI: `song_chorus.mid`*
+
+Look at how it's made:
+
+- **A motif and a sequence.** "Come home late" is E–D–E. "Come home loud" is the same shape one step lower, D–C–D. Same, same, then different: the third line breaks into shorter notes.
+- **The two "changed"s.** In "I *changed* ev'ry color," the word sits on E natural, the bright third of the C chord. Two bars later, in "never *changed* the lock," the same word is on **E♭**, the third of C *minor*. The one thing that didn't change is sung on the one note that did. That's word painting, and no listener needs to spot it for it to work.
+- **The landing.** The tune walks B, A, G: 3, 2, 1. After all that air, the last three notes are the plainest in the song. "The lock on you" sounds like a fact.
+- **The cadence** is iv–I, a borrowed cousin of the "amen." A V–I here would sound triumphant, and this person isn't.
+
+#### One more fix
+
+An earlier version of the last line was "but I didn't change the lock on you." It fits the notes. But "never" has its stress up front, NEV-er, which lands square on beat 1, and "didn't" is a shrug where "never" is a decision. Small words do heavy work in a title line.
+
+> **Try It Yourself (20 mins):** Sing Example 22 with C major instead of C minor in bar 7, changing the E♭ to E. What's lost? Then check your own chorus against your verse: what's the highest note of each, and how many half steps apart are they? For this song, how far is the chorus's top note above the verse's?
+
+### 31. Verses, Pre-Chorus and Bridge: Making Words Fit
+
+#### Verse one
+
+Back to the list. Each line gets one changed thing, four stresses, and small words tucked into the gaps:
+
+> There's a **new** coat of **blue** on the **old** front **door,**
+> and a **bell** that **works,** which it **did**n't be**fore.**
+> The **couch** you **hat**ed went **out** in the **rain,**
+> and the **dog** next **door** doesn't **bark** at the **train.**
+
+No feelings are mentioned. The speaker is giving a cheerful maintenance report, and what leaks out is that they've been keeping track of everything the other person missed. The tune starts each line on B, the third of the chord, and falls. Every line sinks a bit, like the bass.
+
+#### The pre-chorus, and a cliché caught
+
+Draft: *"I moved what would move, and I fixed what would break, / and I left one thing for old times' sake."* It rhymes perfectly. It's also a phrase everybody has heard a thousand times, and it explains too much. The final keeps the vowel and loses the greeting card:
+
+> I **moved** what would **move,** and I **fixed** what would **break,**
+> and I **left** one **thing** a**lone,** in **case.**
+
+"In case" of *what*? The chorus answers. A pre-chorus that ends on an unfinished thought, over an unfinished chord (D, the V), pulls the listener through the door.
+
+#### Verse two's job
+
+Verse one toured the outside: door, bell, curb, neighbor. Verse two comes indoors and gets closer to the truth:
+
+> Your **room's** got a **desk** and a **sew**ing ma**chine.**
+> The **post**ers are **rolled** where the **win**ter coats **lean.**
+> I **learned** how to **cook** for a **ta**ble of **one.**
+> I **still** make too **much,** and it's **cold** when I'm **done.**
+
+By the last line the report has stopped being cheerful. So when the chorus returns with exactly the same words, it means more than it did.
+
+These lines have more small syllables than verse one's. The stresses still match, so the melody keeps its shape and splits or joins a few notes. Compare the two verses in the lead sheet in Section 33.
+
+#### The bridge: say the unsaid thing
+
+Up to now the speaker has only talked about *here*. The bridge finally looks at the other person's life:
+
+> **May**be there's a **door** with your **name** on the **bell,**
+> a **ta**ble for **two,** and you're **do**ing so **well.**
+> Then **keep** my old **key** at the **back** of a **drawer.**
+> It **works** when you **want** it. That's **all** that it's **for.**
+
+It answers the verses object for object: a bell, a table, a door. It also changes the meaning of the offer, from "come back" to "you don't have to." Musically it's in a new place too. It starts on Em and Bm, chords that never open a section elsewhere, sits low, then climbs for four bars, Am, Bm, C, D, back up to the chorus's top note.
+
+#### Checking stress by machine
+
+The song file marks every stressed syllable, and a script confirms that each one falls on beat 1 or beat 3. On its first run through this process it's normal to find a line where "the" is sitting on a downbeat. You can do the same check with a pencil: underline the words you'd lean on, then count.
+
+> **Try It Yourself (15 mins):** Write a third verse for this song that takes place outdoors, in winter, using four stresses per line and no word for a feeling. Then name the rhyme scheme of verse one, and say which type of rhyme "break / case" is.
+
+### 32. The Arrangement: Who Plays When
+
+#### Arranging is subtraction
+
+Alex's software has six tracks: voice, piano, guitar, bass, a soft pad and drums. The beginner's arrangement has all six playing all the time. The song then has one size, large, and the last chorus has nowhere to go.
+
+Instead, start with the *fullest* moment, the final chorus. Then remove things working backward, so each section has something the previous one didn't.
+
+![Arrangement map of 64 bars. Voice from verse 1 to the tag. Piano throughout. Guitar from the start until the bridge. Bass and drums enter at the first pre-chorus. Pad only in choruses. In the bridge and the first half of chorus 3 only voice and piano play; then everything returns for four bars. A line underneath shows notes per bar rising in choruses, falling in the bridge and peaking near bar 57.](figures/fig_arrangement.svg)
+
+*Figure 13. The song's map, drawn from the MIDI file. The line at the bottom counts notes per bar, a crude but handy measure of how full it is.*
+
+| Section | Bars | What's new | What's gone |
+|---|---|---|---|
+| Intro | 4 | Piano and picked guitar | – |
+| Verse 1 | 8 | Voice | – |
+| Pre-chorus 1 | 4 | Bass, kick, shaker | – |
+| Chorus 1 | 8 | Snare on 2 and 4, pad, piano on every beat | – |
+| Verse 2 | 8 | (Keeps the bass and shaker) | Pad, snare |
+| Pre-chorus 2, chorus 2 | 12 | As before | – |
+| Bridge | 8 | – | Everything but voice and piano |
+| Chorus 3, first half | 4 | – | Still only voice and piano |
+| Chorus 3, second half | 4 | All of it, plus an open hat | – |
+| Tag and outro | 4 | – | Everything but voice and piano, then piano |
+
+That's 64 bars, which at 92 BPM comes to 2 minutes 47 seconds.
+
+#### Choices worth stealing
+
+- **The last chorus starts small.** After a quiet bridge, the usual move is to explode at once. Holding back for four bars, on "come home late, come home loud," makes the words sound nearly private. The band comes in on "I changed every color."
+- **Verse two isn't verse one.** Something new has to stay from the chorus (here, bass and shaker) or the song feels as if it reset.
+- **Dynamics come from the number of parts and how they play,** not only from volume. Longer notes, higher register and more notes all read as "bigger." A mastering plug-in can't add a crescendo you didn't write.
+- **One part moves at a time.** While the voice is busy, the guitar keeps a simple picking pattern. When the voice holds a long note, that's the slot for a fill.
+
+> [!NOTE]
+> **This MIDI arrangement is a sketch.** It's a program following rules, at even volume. A human would play fewer notes, better. Its purpose is to show the shape and to be replaced.
+
+> **Try It Yourself (20 mins):** Open `song_full.mid` in a DAW. Mute tracks to make a version for two people, then make verse 2 emptier than verse 1. Then draw a map like Figure 13 for a song of your own, starting with the fullest section. In this song, how many bars have all six tracks playing?
+
+### 33. The Finished Lead Sheet, the MIDI and the Checks
+
+#### The lead sheet
+
+A **lead sheet** is melody, words and chord symbols, and nothing else. It's enough for any band to play the song and for anyone to see what the *song* is, apart from the arrangement.
+
+![Lead sheet part 1 of Never Changed the Lock, in G major: verse 1, pre-chorus and chorus with melody, chords and words.](figures/mus_song_lead_1.svg)
+
+![Lead sheet part 2: verse 2, bridge and tag with melody, chords and words.](figures/mus_song_lead_2.svg)
+
+*Example 23. "Never Changed the Lock," complete. MIDI: `song_lead.mid` (melody only) and `song_full.mid` (full arrangement)*
+
+**Road map:** intro (G, D/F♯, Em, C) → verse 1 → pre-chorus → chorus → verse 2 → pre-chorus → chorus → bridge → chorus → tag → outro (Cm, G). The pre-chorus and chorus are printed once and sung the same way each time. The last chorus leads into the tag with another "but I" in place of the pickup to verse 2.
+
+The tag repeats the title line, over the same Cm–G. Hearing it twice in a row, with nothing else playing, is the song's way of making sure.
+
+#### Singing it
+
+The range is D4 to E5, a ninth. That suits many voices in *some* key, and possibly not in this one. To move it, find the singer's comfortable top note and shift everything so that E5 lands there. If that's C5, go down four half steps, from G to E♭: the verse becomes E♭–B♭/D–Cm–A♭. Every numeral stays the same. That's what they're for.
+
+#### Use it
+
+The song has the guide's CC BY-SA 4.0 license. You can perform, record, rearrange and share it, with credit to "Sam Posten, ProEnough LLC (proenough.com)" and the same license on adapted versions. If you make a better second verse, the repository takes suggestions.
+
+#### What the checks caught, and what they can't
+
+The build script checks that every bar has exactly four beats (after a pickup), every syllable has a note, every marked stress is on beat 1 or 3, every melody note is between D4 and E5, every chord symbol matches its numeral, and the MIDI matches the page. It caught a pickup bar with only seven eighth notes in it, for one.
+
+It can't tell you whether the song is any *good*. For that, use the oldest test there is: play it for somebody, watch their face, and notice where they look at their phone.
+
+> **Try It Yourself (30 mins):** Learn the chorus on any instrument, or sing it with the MIDI file. Change one thing you'd have done differently, and write down why. Then transpose the chorus chords (C, D, G, Em, C, D, Cm, G) into the key of D.
+
